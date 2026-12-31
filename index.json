@@ -1,7 +1,7 @@
 {
   "index_version": 1,
   "name": "gdpm-registry",
-  "generated_at": "2026-12-31T08:52:36Z",
+  "generated_at": "2026-12-31T09:08:10Z",
   "layout": "inline",
   "packages": {
     "2dlp": {
@@ -50,6 +50,17 @@
         "tools"
       ]
     },
+    "antialiased_line2d": {
+      "latest": "1.2.0",
+      "description": "Draw antialiased outlines with specialized Line2D and polygon nodes.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "2d",
+        "rendering",
+        "lines"
+      ]
+    },
     "anvil": {
       "latest": "5.0.0",
       "description": "Anvil generates GDScript and C# constants for project groups, input actions and other named settings.",
@@ -83,6 +94,17 @@
       ],
       "bridge_source": "assetlib"
     },
+    "axo_container": {
+      "latest": "0.5.0",
+      "description": "AxoContainer positions child controls along independently angled axes.",
+      "godot_versions": ">=4.5.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "ui",
+        "layout",
+        "isometric"
+      ]
+    },
     "basic_fps_controller": {
       "latest": "1.0.0",
       "description": "Basic FPS Controller combines first-person movement, sprint, jump and mouse look on CharacterBody3D.",
@@ -104,6 +126,17 @@
         "behavior-tree"
       ],
       "bridge_source": "asset_store"
+    },
+    "behavior_tree": {
+      "latest": "1.0.0",
+      "description": "Build event-driven behavior trees with a graph editor, agents and a blackboard.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "ai",
+        "behavior-tree",
+        "editor"
+      ]
     },
     "bitkiln": {
       "latest": "0.6.0",
@@ -185,6 +218,17 @@
         "diagnostics"
       ]
     },
+    "codecapture": {
+      "latest": "1.1.0",
+      "description": "Capture images of scripts directly in the Godot code editor.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "screenshot",
+        "scripts"
+      ]
+    },
     "coldrock-marketingcamera": {
       "latest": "2610.1.0",
       "description": "MarketingCamera adds free cameras for framing screenshots in 2D and 3D scenes.",
@@ -207,6 +251,17 @@
         "layout"
       ]
     },
+    "color-palette": {
+      "latest": "2.3.0",
+      "description": "Manage reusable color palettes and integrate them with the editor color picker.",
+      "godot_versions": ">=4.3.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "colors",
+        "palette"
+      ]
+    },
     "controller_icons": {
       "latest": "3.1.8",
       "description": "Controller Icons displays prompts for the active input device and supports rebinding.",
@@ -216,6 +271,28 @@
         "ui"
       ],
       "bridge_source": "asset_store"
+    },
+    "copy-full-stack-trace": {
+      "latest": "1.0.0",
+      "description": "Copy the active debugger stack trace in one action.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "debugging",
+        "clipboard"
+      ]
+    },
+    "copy_all_errors": {
+      "latest": "1.0.1",
+      "description": "Copy errors, warnings and stack traces from an individual Godot debugger session.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "debugging",
+        "clipboard"
+      ]
     },
     "copy_files_on_export": {
       "latest": "0.4.0",
@@ -295,6 +372,39 @@
         "collision"
       ]
     },
+    "custom_gravity": {
+      "latest": "0.5.0",
+      "description": "Custom gravity areas apply configurable gravity fields to supported bodies.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "3d",
+        "physics",
+        "gravity"
+      ]
+    },
+    "customizable-crosshair-lite": {
+      "latest": "1.0.2",
+      "description": "Customize a lightweight crosshair with line thickness, spacing and color settings.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "ui",
+        "hud",
+        "crosshair"
+      ]
+    },
+    "data_table_plugin": {
+      "latest": "1.0.2",
+      "description": "Edit typed table resources through a dedicated editor workspace.",
+      "godot_versions": ">=4.6.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "data",
+        "resource"
+      ]
+    },
     "debug_menu": {
       "latest": "1.3.0",
       "description": "Antz Debug Menu shows performance metrics during gameplay.",
@@ -348,6 +458,17 @@
       ],
       "bridge_source": "asset_store"
     },
+    "disable_nodes": {
+      "latest": "1.0.1",
+      "description": "Disable processing for selected scene branches from the inspector.",
+      "godot_versions": ">=4.3.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "nodes",
+        "debugging"
+      ]
+    },
     "divisi": {
       "latest": "0.1.5",
       "description": "Divisi coordinates beat signals, layered playback and bar-aligned transitions for game audio.",
@@ -357,6 +478,28 @@
         "audio",
         "timing",
         "gameplay"
+      ]
+    },
+    "draw3d": {
+      "latest": "2.0.0",
+      "description": "Draw3D displays simple wireframe primitives for spatial debugging.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "3d",
+        "debugging",
+        "geometry"
+      ]
+    },
+    "dual_cursor_ui": {
+      "latest": "0.8.0",
+      "description": "DualCursor UI supports independent local player cursors over Control nodes.",
+      "godot_versions": ">=4.6.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "ui",
+        "input",
+        "multiplayer"
       ]
     },
     "dualgrid": {
@@ -380,6 +523,28 @@
         "rendering",
         "shader",
         "vegetation"
+      ]
+    },
+    "dynamic_connection": {
+      "latest": "1.0.0",
+      "description": "DynamicConnection manages a single replaceable connection between a signal and a callable.",
+      "godot_versions": ">=4.3.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "gdscript",
+        "signals",
+        "events"
+      ]
+    },
+    "dynamic_day_night_cycles": {
+      "latest": "1.1.0",
+      "description": "Dynamic Day Night Cycles models seasonal daylight and twilight using the equation of time.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "simulation",
+        "lighting",
+        "environment"
       ]
     },
     "easing_curve": {
@@ -434,6 +599,18 @@
       "tags": [
         "gameplay",
         "state-machine"
+      ]
+    },
+    "floatable_body": {
+      "latest": "1.1.0",
+      "description": "FloatableBody provides buoyancy components for 2D and 3D scenes.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "physics",
+        "2d",
+        "3d",
+        "buoyancy"
       ]
     },
     "font_auto_size_labels": {
@@ -591,6 +768,17 @@
         "gdscript"
       ]
     },
+    "godot-dataview": {
+      "latest": "0.1.3",
+      "description": "Dataview renders only visible rows of a scrollable data table.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "ui",
+        "data",
+        "table"
+      ]
+    },
     "godot-plugin-refresher": {
       "latest": "1.2.0",
       "description": "Godot Plugin Refresher toggles a selected editor plugin from the toolbar.",
@@ -646,6 +834,17 @@
       ],
       "bridge_source": "asset_store"
     },
+    "godot_tree_table": {
+      "latest": "0.3.0",
+      "description": "Display tabular data with helper methods and column sorting in a Godot Tree.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "ui",
+        "data",
+        "sorting"
+      ]
+    },
     "godot_xml": {
       "latest": "2.1.2",
       "description": "GodotXML reads and writes XML documents through files, strings and byte buffers.",
@@ -655,6 +854,17 @@
         "library",
         "xml",
         "data"
+      ]
+    },
+    "godotwind_ui_animator": {
+      "latest": "2.0.0",
+      "description": "GodotWind UI Animator configures interface animation presets.",
+      "godot_versions": ">=4.7.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "ui",
+        "animation",
+        "editor"
       ]
     },
     "goshapes": {
@@ -702,6 +912,17 @@
         "grid"
       ]
     },
+    "gsom_loader": {
+      "latest": "1.0.1",
+      "description": "GsomLoader supports concurrent and queued threaded resource loading.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "resources",
+        "loading",
+        "async"
+      ]
+    },
     "guide": {
       "latest": "0.15.1",
       "description": "G.U.I.D.E. maps multiple input devices to actions with contextual bindings.",
@@ -711,6 +932,17 @@
         "gameplay"
       ],
       "bridge_source": "asset_store"
+    },
+    "health_bar_2d": {
+      "latest": "0.2.0",
+      "description": "HealthBar2D displays health with a textured progress bar.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "2d",
+        "ui",
+        "health"
+      ]
     },
     "health_hitbox_hurtbox": {
       "latest": "5.0.4",
@@ -812,6 +1044,28 @@
         "items"
       ]
     },
+    "jbs_hitzone_node": {
+      "latest": "0.1.0",
+      "description": "Hit zones apply damage, healing and status effects through dedicated nodes.",
+      "godot_versions": ">=4.1.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "gameplay",
+        "combat",
+        "effects"
+      ]
+    },
+    "jodotai": {
+      "latest": "1.0.0",
+      "description": "Jodotai tracks dependencies between reactive atoms and derived values.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "state",
+        "data",
+        "reactive"
+      ]
+    },
     "juicee": {
       "latest": "1.2.0",
       "description": "Juicee combines camera shake, hit stops and other feedback effects in a visual graph.",
@@ -865,6 +1119,17 @@
         "level-design"
       ],
       "bridge_source": "assetlib"
+    },
+    "levelshot": {
+      "latest": "4.3.0",
+      "description": "Levelshot captures configurable regions of 2D levels as images.",
+      "godot_versions": ">=4.3.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "2d",
+        "screenshots"
+      ]
     },
     "light_sensor_3d": {
       "latest": "1.1.0",
@@ -974,6 +1239,17 @@
         "palette"
       ]
     },
+    "lowbit_ps1_look": {
+      "latest": "1.0.0",
+      "description": "Lowbit PS1 Look combines low-resolution rendering, palette reduction and ordered dithering.",
+      "godot_versions": ">=4.3.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "3d",
+        "rendering",
+        "retro"
+      ]
+    },
     "lowpolyterrain": {
       "latest": "1.1.4",
       "description": "Low Poly Terrain Builder sculpts stylized terrain meshes in the editor.",
@@ -1028,6 +1304,28 @@
       ],
       "bridge_source": "assetlib"
     },
+    "massimo": {
+      "latest": "0.1.0",
+      "description": "Massimo estimates rigid body mass from collision shapes in a selected scene branch.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "3d",
+        "physics"
+      ]
+    },
+    "material_generator": {
+      "latest": "1.0.0",
+      "description": "Generate material resources from texture folders with merge and overwrite options.",
+      "godot_versions": ">=4.5.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "3d",
+        "materials"
+      ]
+    },
     "mesh_to_scene": {
       "latest": "2.0.0",
       "description": "Mesh to Scene converts model folders into Godot scenes with collision shapes and GridMap mesh libraries.",
@@ -1037,6 +1335,17 @@
         "editor",
         "3d",
         "importer"
+      ]
+    },
+    "modular-settings-menu": {
+      "latest": "1.0.0",
+      "description": "Modular Settings Menu builds configurable settings screens with persistent options.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "ui",
+        "settings",
+        "menus"
       ]
     },
     "modular_sprite_animation_factory": {
@@ -1095,6 +1404,17 @@
         "importer"
       ]
     },
+    "nexus_forge": {
+      "latest": "1.0.3",
+      "description": "Nexus Forge manages modular game data for characters, items and dialogue using signals.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "data",
+        "dialogue"
+      ]
+    },
     "nhb_functions_on_the_fly": {
       "latest": "1.0.4",
       "description": "NHB Functions On The Fly inserts function stubs and variable accessors from the script editor.",
@@ -1140,6 +1460,17 @@
         "ui"
       ]
     },
+    "obj_origin_tool": {
+      "latest": "1.0.0",
+      "description": "Adjust OBJ mesh origins and write the result to a separate file.",
+      "godot_versions": ">=4.3.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "3d",
+        "mesh"
+      ]
+    },
     "object_state_machine": {
       "latest": "1.0.0",
       "description": "Object State Machine coordinates object-based states from a single scene node.",
@@ -1173,6 +1504,17 @@
       ],
       "bridge_source": "asset_store"
     },
+    "pivot_tool": {
+      "latest": "1.0.0",
+      "description": "Preview and bake pivot changes for MeshInstance3D nodes in the editor.",
+      "godot_versions": ">=4.7.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "3d",
+        "mesh"
+      ]
+    },
     "pixel_art_renderer": {
       "latest": "0.1.0",
       "description": "Pixel Art Renderer renders Godot scenes as pixel art using a control node and presets.",
@@ -1193,6 +1535,17 @@
         "3d",
         "procedural",
         "maze"
+      ]
+    },
+    "procedural-recoil": {
+      "latest": "0.1.0",
+      "description": "ProceduralRecoil applies configurable recoil motion to 3D objects.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "3d",
+        "camera",
+        "effects"
       ]
     },
     "procedural_textures": {
@@ -1216,6 +1569,17 @@
       ],
       "bridge_source": "asset_store"
     },
+    "project_file_search": {
+      "latest": "0.2.0",
+      "description": "Search project files with configurable formats and character limits.",
+      "godot_versions": ">=4.3.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "search",
+        "files"
+      ]
+    },
     "project_statistics": {
       "latest": "1.2.0",
       "description": "Godot Project Statistics summarizes project files and script metrics in the editor.",
@@ -1236,6 +1600,17 @@
         "editor",
         "3d",
         "prototyping"
+      ]
+    },
+    "psx_texture_prep": {
+      "latest": "1.0.0",
+      "description": "Prepare low-resolution retro textures and save processed PNG files to a destination folder.",
+      "godot_versions": ">=4.7.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "textures",
+        "pixel-art"
       ]
     },
     "puzzle_dependencies": {
@@ -1269,6 +1644,17 @@
         "editor"
       ]
     },
+    "quick_audio": {
+      "latest": "1.0.0",
+      "description": "Quick Audio provides a shared interface for controlling audio playback.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "audio",
+        "gdscript",
+        "playback"
+      ]
+    },
     "quick_layout_changer": {
       "latest": "1.3.0",
       "description": "Quick Layout Changer switches saved editor layouts from the toolbar.",
@@ -1278,6 +1664,17 @@
         "editor",
         "layout",
         "productivity"
+      ]
+    },
+    "quick_licenses": {
+      "latest": "1.0.0",
+      "description": "QuickLicenses displays engine credits and custom component notices from JSON data.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "ui",
+        "credits"
       ]
     },
     "quill-ide": {
@@ -1312,6 +1709,17 @@
         "ui"
       ]
     },
+    "range_slider": {
+      "latest": "1.0.0",
+      "description": "RangeSlider edits a pair of bounds with a two-handle slider.",
+      "godot_versions": ">=4.6.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "ui",
+        "editor",
+        "slider"
+      ]
+    },
     "raytraced_audio": {
       "latest": "1.0.0",
       "description": "Raytraced Audio uses scene geometry to shape spatial audio effects.",
@@ -1322,6 +1730,39 @@
       ],
       "bridge_source": "assetlib"
     },
+    "rebind_kit": {
+      "latest": "1.1.0",
+      "description": "Rebind Kit manages keyboard and gamepad bindings with per-device schemes.",
+      "godot_versions": ">=4.6.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "input",
+        "controls",
+        "gamepad"
+      ]
+    },
+    "reeboo_vfx": {
+      "latest": "1.2.0",
+      "description": "Reeboo VFX provides configurable particle scenes for impacts, slashes and pickups.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "vfx",
+        "particles"
+      ]
+    },
+    "rename_on_create": {
+      "latest": "1.0.0",
+      "description": "Start renaming a new node immediately after creation in the scene dock.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "workflow",
+        "nodes"
+      ]
+    },
     "replay_recorder": {
       "latest": "1.1.2",
       "description": "Replay Recorder buffers recent gameplay frames and exports trimmed GIF clips.",
@@ -1331,6 +1772,17 @@
         "debug",
         "capture",
         "replay"
+      ]
+    },
+    "res_inspector": {
+      "latest": "0.4.0",
+      "description": "Res Inspector reports asset sizes and potential unused textures, audio and fonts.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "assets",
+        "diagnostics"
       ]
     },
     "resource_remaps": {
@@ -1376,6 +1828,28 @@
         "procedural"
       ],
       "bridge_source": "asset_store"
+    },
+    "rope3d": {
+      "latest": "0.4.0",
+      "description": "Rope3D simulates a dynamic rope interacting with rigid bodies.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "3d",
+        "physics",
+        "rope"
+      ]
+    },
+    "rumblepak": {
+      "latest": "1.1.0",
+      "description": "RumblePak applies reusable vibration presets to game controllers.",
+      "godot_versions": ">=4.6.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "input",
+        "haptics",
+        "gamepad"
+      ]
     },
     "save_shape_check": {
       "latest": "0.2.0",
@@ -1531,6 +2005,28 @@
         "physics"
       ]
     },
+    "shipkit_public_demo_readiness": {
+      "latest": "0.1.0",
+      "description": "ShipKit provides a checklist and inspector scene for reviewing public game demos.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "testing",
+        "release"
+      ]
+    },
+    "signals": {
+      "latest": "1.0.2",
+      "description": "Signals provides helpers for awaiting all or any of a group of signals.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "gdscript",
+        "signals",
+        "async"
+      ]
+    },
     "simple_dependency_injection": {
       "latest": "1.0.4",
       "description": "Simple Dependency Injection registers and resolves dependencies through scene tree nodes.",
@@ -1561,6 +2057,28 @@
         "environment"
       ],
       "bridge_source": "asset_store"
+    },
+    "slidergamepad": {
+      "latest": "1.0.0",
+      "description": "Horizontal and vertical sliders support smooth and stepped gamepad input.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "ui",
+        "input",
+        "gamepad"
+      ]
+    },
+    "smart_planar_reflector": {
+      "latest": "1.1.0",
+      "description": "Smart Planar Reflector renders scene reflections on flat surfaces.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "3d",
+        "reflection",
+        "rendering"
+      ]
     },
     "softbody2d": {
       "latest": "1.7.1",
@@ -1625,6 +2143,17 @@
         "rendering",
         "shader",
         "mesh"
+      ]
+    },
+    "sprite_juice_lite": {
+      "latest": "1.0.0",
+      "description": "Sprite Juice Lite adds hit flashes, screen shake and brief hit stops to 2D scenes.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "2d",
+        "feedback",
+        "effects"
       ]
     },
     "sprite_sheet_builder_importer": {
@@ -1741,6 +2270,17 @@
         "resources"
       ]
     },
+    "time_day_night": {
+      "latest": "1.0.0",
+      "description": "Manage an in-game clock, seasons and time-dependent lighting with DayCycle.",
+      "godot_versions": ">=4.1.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "2d",
+        "lighting",
+        "simulation"
+      ]
+    },
     "toml": {
       "latest": "1.0.2",
       "description": "Parse TOML configuration in GDScript with a resource loader and date-time support.",
@@ -1751,6 +2291,28 @@
         "data",
         "config",
         "toml"
+      ]
+    },
+    "transform_variance": {
+      "latest": "1.0.1",
+      "description": "Apply controlled random variation to object positions, rotations and scales.",
+      "godot_versions": ">=4.1.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "transforms",
+        "randomization"
+      ]
+    },
+    "translations_from_json": {
+      "latest": "2.0.0",
+      "description": "Import JSON message catalogs as translations for Godot projects.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "localization",
+        "json"
       ]
     },
     "tween_orchestrator": {
@@ -1764,6 +2326,17 @@
         "gameplay"
       ]
     },
+    "type_writer_label": {
+      "latest": "1.0.1",
+      "description": "TypeWriterLabel adds adjustable text reveal and pause controls to RichTextLabel.",
+      "godot_versions": ">=4.1.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "ui",
+        "dialogue",
+        "text"
+      ]
+    },
     "undo_redo_service": {
       "latest": "1.1.0",
       "description": "UndoRedo Service wraps the editor undo history for custom tooling through a GDScript singleton.",
@@ -1773,6 +2346,28 @@
         "editor",
         "undo",
         "tools"
+      ]
+    },
+    "vector2_array_resource_editor": {
+      "latest": "1.0.0",
+      "description": "Edit PackedVector2Array resources as polygons directly in the 2D viewport.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "2d",
+        "resource"
+      ]
+    },
+    "vectorpad": {
+      "latest": "1.0.0",
+      "description": "VectorPad provides a draggable grid for editing Vector2 values.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "inspector",
+        "vectors"
       ]
     },
     "vest": {
@@ -1929,6 +2524,17 @@
         "resources"
       ],
       "bridge_source": "asset_store"
+    },
+    "zig_zag_container": {
+      "latest": "0.5.0",
+      "description": "ZigZag containers arrange controls in alternating rows with optional interaction effects.",
+      "godot_versions": ">=4.5.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "ui",
+        "layout",
+        "animation"
+      ]
     }
   },
   "package_details": {
@@ -2026,6 +2632,28 @@
         }
       }
     },
+    "antialiased_line2d": {
+      "schema_version": 1,
+      "name": "antialiased_line2d",
+      "description": "Draw antialiased outlines with specialized Line2D and polygon nodes.",
+      "latest": "1.2.0",
+      "license": "MIT",
+      "homepage": "https://github.com/godot-extended-libraries/godot-antialiased-line2d",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3103,
+        "asset_url": "https://godotengine.org/asset-library/asset/3103"
+      },
+      "versions": {
+        "1.2.0": {
+          "download_url": "https://codeload.github.com/godot-extended-libraries/godot-antialiased-line2d/zip/0bd18d40e30230b951e41f674de0d0b67dd4cc08",
+          "archive_sha256": "d35fdda85c4a363897b6691262bdc552808e84d1a04c6bb59add4d67179fb71e",
+          "strip_single_root": true,
+          "subfolder": "addons/antialiased_line2d",
+          "godot_version": ">=4.2.0 <5.0.0"
+        }
+      }
+    },
     "anvil": {
       "schema_version": 1,
       "name": "anvil",
@@ -2099,6 +2727,28 @@
         }
       }
     },
+    "axo_container": {
+      "schema_version": 1,
+      "name": "axo_container",
+      "description": "AxoContainer positions child controls along independently angled axes.",
+      "latest": "0.5.0",
+      "license": "MIT",
+      "homepage": "https://github.com/sebastianpennino/axo_container",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4594,
+        "asset_url": "https://godotengine.org/asset-library/asset/4594"
+      },
+      "versions": {
+        "0.5.0": {
+          "download_url": "https://codeload.github.com/sebastianpennino/axo_container/zip/a1087ef3563fcee0f282e459e6b92629b8c9103e",
+          "archive_sha256": "69d431877fb57df83d11ed194fbe3bc4935f2412e729da19a4345858c327091e",
+          "strip_single_root": true,
+          "subfolder": "addons/axo_container",
+          "godot_version": ">=4.5.0 <5.0.0"
+        }
+      }
+    },
     "basic_fps_controller": {
       "schema_version": 1,
       "name": "basic_fps_controller",
@@ -2143,6 +2793,29 @@
           "strip_single_root": true,
           "subfolder": "addons/beehave",
           "godot_version": ">=4.2.0 <5.0.0"
+        }
+      }
+    },
+    "behavior_tree": {
+      "schema_version": 1,
+      "name": "behavior_tree",
+      "description": "Build event-driven behavior trees with a graph editor, agents and a blackboard.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/mboqui/event-driven-behavior-tree",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 1962,
+        "asset_url": "https://godotengine.org/asset-library/asset/1962"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/mboqui/event-driven-behavior-tree/zip/9483ff7720721f9f561186ead2278f16e42deb92",
+          "archive_sha256": "876ea9baa8d2d7ba07fa725b26710cf7d11c9d61a60fc259c33680cff95bc292",
+          "strip_single_root": true,
+          "subfolder": "addons/behavior_tree",
+          "godot_version": ">=4.0.0 <5.0.0",
+          "requires_editor": true
         }
       }
     },
@@ -2311,6 +2984,29 @@
         }
       }
     },
+    "codecapture": {
+      "schema_version": 1,
+      "name": "codecapture",
+      "description": "Capture images of scripts directly in the Godot code editor.",
+      "latest": "1.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/1maxson/code-capture",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4072,
+        "asset_url": "https://godotengine.org/asset-library/asset/4072"
+      },
+      "versions": {
+        "1.1.0": {
+          "download_url": "https://codeload.github.com/1maxson/code-capture/zip/e3e917c91ff7c2b3d1d1005e903ae4edff55d0c6",
+          "archive_sha256": "9caa1a53522e58b3cd6c079f41950cbafd7e68c190aee31ead5ace67e6b8f64c",
+          "strip_single_root": true,
+          "subfolder": "addons/codecapture",
+          "godot_version": ">=4.4.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
     "coldrock-marketingcamera": {
       "schema_version": 1,
       "name": "coldrock-marketingcamera",
@@ -2358,6 +3054,29 @@
         }
       }
     },
+    "color-palette": {
+      "schema_version": 1,
+      "name": "color-palette",
+      "description": "Manage reusable color palettes and integrate them with the editor color picker.",
+      "latest": "2.3.0",
+      "license": "MIT",
+      "homepage": "https://github.com/thelvm/godot-color-palette",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3716,
+        "asset_url": "https://godotengine.org/asset-library/asset/3716"
+      },
+      "versions": {
+        "2.3.0": {
+          "download_url": "https://codeload.github.com/thelvm/godot-color-palette/zip/ba64ef3c31c6eb295266f0278840f66ecbe3eab4",
+          "archive_sha256": "04f561dfce1bb536922a4a174fb811288b03ededbfb9bce75ca25074d811c7cd",
+          "strip_single_root": true,
+          "subfolder": "addons/color-palette",
+          "godot_version": ">=4.3.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
     "controller_icons": {
       "name": "controller_icons",
       "schema_version": 1,
@@ -2380,6 +3099,52 @@
           "strip_single_root": true,
           "subfolder": "addons/controller_icons",
           "godot_version": ">=4.1.2 <5.0.0"
+        }
+      }
+    },
+    "copy-full-stack-trace": {
+      "schema_version": 1,
+      "name": "copy-full-stack-trace",
+      "description": "Copy the active debugger stack trace in one action.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/yongminparks/godot-copy-full-stack-trace",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5356,
+        "asset_url": "https://godotengine.org/asset-library/asset/5356"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/yongminparks/godot-copy-full-stack-trace/zip/f9b09236ded3f6e146211553b17072d61e90022a",
+          "archive_sha256": "f8f236dbb3d48bd46acb7e8b1950c887a1dd435c0053279f815e30d9fe08c027",
+          "strip_single_root": true,
+          "subfolder": "addons/copy-full-stack-trace",
+          "godot_version": ">=4.2.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
+    "copy_all_errors": {
+      "schema_version": 1,
+      "name": "copy_all_errors",
+      "description": "Copy errors, warnings and stack traces from an individual Godot debugger session.",
+      "latest": "1.0.1",
+      "license": "MIT",
+      "homepage": "https://github.com/smartmita/godot-copy-all-errors",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4872,
+        "asset_url": "https://godotengine.org/asset-library/asset/4872"
+      },
+      "versions": {
+        "1.0.1": {
+          "download_url": "https://codeload.github.com/smartmita/godot-copy-all-errors/zip/6d0ea8e2927a7fe1d96d4e708453869d4cfcf422",
+          "archive_sha256": "dfb76a793f42999d906611b6bd58257b32e0c3bb49c60c5eb9473dedc1a77b66",
+          "strip_single_root": true,
+          "subfolder": "addons/copy_all_errors",
+          "godot_version": ">=4.2.0 <5.0.0",
+          "requires_editor": true
         }
       }
     },
@@ -2557,6 +3322,73 @@
       },
       "store_url": "https://store.godotengine.org/asset/seina369/godot-curve2collision/"
     },
+    "custom_gravity": {
+      "schema_version": 1,
+      "name": "custom_gravity",
+      "description": "Custom gravity areas apply configurable gravity fields to supported bodies.",
+      "latest": "0.5.0",
+      "license": "MIT",
+      "homepage": "https://github.com/rsandfield/gravity",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4604,
+        "asset_url": "https://godotengine.org/asset-library/asset/4604"
+      },
+      "versions": {
+        "0.5.0": {
+          "download_url": "https://codeload.github.com/rsandfield/gravity/zip/3bfd489e2c2eed590c3904d6f07ca28d2cf9fccf",
+          "archive_sha256": "6099c42e03e233466df8515dfec72463109c4b74f43fc74d5a8d7224936d4d76",
+          "strip_single_root": true,
+          "subfolder": "addons/custom_gravity",
+          "godot_version": ">=4.0.0 <5.0.0"
+        }
+      }
+    },
+    "customizable-crosshair-lite": {
+      "schema_version": 1,
+      "name": "customizable-crosshair-lite",
+      "description": "Customize a lightweight crosshair with line thickness, spacing and color settings.",
+      "latest": "1.0.2",
+      "license": "MIT",
+      "homepage": "https://github.com/markvelez/godot-customizable-crosshair-lite",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2707,
+        "asset_url": "https://godotengine.org/asset-library/asset/2707"
+      },
+      "versions": {
+        "1.0.2": {
+          "download_url": "https://codeload.github.com/markvelez/godot-customizable-crosshair-lite/zip/22ea4b4a0f81d8b687dd7b24d37f93fb8330eac4",
+          "archive_sha256": "836b8ee3d91a19efd1ea48f0f30044e809a5808dc1c4a204c9b057cef7dfa2d7",
+          "strip_single_root": true,
+          "subfolder": "addons/customizable-crosshair-lite",
+          "godot_version": ">=4.2.0 <5.0.0"
+        }
+      }
+    },
+    "data_table_plugin": {
+      "schema_version": 1,
+      "name": "data_table_plugin",
+      "description": "Edit typed table resources through a dedicated editor workspace.",
+      "latest": "1.0.2",
+      "license": "MIT",
+      "homepage": "https://github.com/pupil1337/godot-data_table_plugin",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4941,
+        "asset_url": "https://godotengine.org/asset-library/asset/4941"
+      },
+      "versions": {
+        "1.0.2": {
+          "download_url": "https://codeload.github.com/pupil1337/godot-data_table_plugin/zip/091efe7497bd6a6a7e2b76b0839da78cec638580",
+          "archive_sha256": "dc592ae45ea6c7f84560af01f29fb290a0438c40f57fb615df8454493545aab3",
+          "strip_single_root": true,
+          "subfolder": "addons/data_table_plugin",
+          "godot_version": ">=4.6.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
     "debug_menu": {
       "name": "debug_menu",
       "schema_version": 1,
@@ -2678,6 +3510,29 @@
         }
       }
     },
+    "disable_nodes": {
+      "schema_version": 1,
+      "name": "disable_nodes",
+      "description": "Disable processing for selected scene branches from the inspector.",
+      "latest": "1.0.1",
+      "license": "MIT",
+      "homepage": "https://github.com/donatillogit/disable_nodes",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3677,
+        "asset_url": "https://godotengine.org/asset-library/asset/3677"
+      },
+      "versions": {
+        "1.0.1": {
+          "download_url": "https://codeload.github.com/donatillogit/disable_nodes/zip/bd21e29b36b3d8c924b9f22c571b922dfc369714",
+          "archive_sha256": "0dafb566f970f0e0afa0f7b24cc6a60c94b42082ed48b2663cbf548d37e75a9b",
+          "strip_single_root": true,
+          "subfolder": "addons/disable_nodes",
+          "godot_version": ">=4.3.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
     "divisi": {
       "schema_version": 1,
       "name": "divisi",
@@ -2702,6 +3557,50 @@
         }
       },
       "store_url": "https://store.godotengine.org/asset/hyprtuna/divisi/"
+    },
+    "draw3d": {
+      "schema_version": 1,
+      "name": "draw3d",
+      "description": "Draw3D displays simple wireframe primitives for spatial debugging.",
+      "latest": "2.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/nyxkn/godot-draw3d",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 1741,
+        "asset_url": "https://godotengine.org/asset-library/asset/1741"
+      },
+      "versions": {
+        "2.0.0": {
+          "download_url": "https://codeload.github.com/nyxkn/godot-draw3d/zip/0254656a50264914c18c6cab6a410d2da6ed000a",
+          "archive_sha256": "7c90aa5f98c7d3194e721d8b0273642fde8a499754de0c256672f4ef611fd8fe",
+          "strip_single_root": true,
+          "subfolder": "addons/draw3d",
+          "godot_version": ">=4.0.0 <5.0.0"
+        }
+      }
+    },
+    "dual_cursor_ui": {
+      "schema_version": 1,
+      "name": "dual_cursor_ui",
+      "description": "DualCursor UI supports independent local player cursors over Control nodes.",
+      "latest": "0.8.0",
+      "license": "MIT",
+      "homepage": "https://github.com/abhikhasnain1/dual-cursor-ui",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5168,
+        "asset_url": "https://godotengine.org/asset-library/asset/5168"
+      },
+      "versions": {
+        "0.8.0": {
+          "download_url": "https://codeload.github.com/abhikhasnain1/dual-cursor-ui/zip/1fd99b45e96364aa6f781c0e4bd89f06a1071f69",
+          "archive_sha256": "978a9aed3f08bb3f14da4a2a0269cd327699e3d495a36e48fca426e932e45332",
+          "strip_single_root": true,
+          "subfolder": "addons/dual_cursor_ui",
+          "godot_version": ">=4.6.0 <5.0.0"
+        }
+      }
     },
     "dualgrid": {
       "schema_version": 1,
@@ -2747,6 +3646,50 @@
           "strip_single_root": true,
           "subfolder": "addons/dynamic_2d_grass",
           "godot_version": ">=4.5.0 <5.0.0"
+        }
+      }
+    },
+    "dynamic_connection": {
+      "schema_version": 1,
+      "name": "dynamic_connection",
+      "description": "DynamicConnection manages a single replaceable connection between a signal and a callable.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/tamersoup625/godot-dynamic-connection",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3109,
+        "asset_url": "https://godotengine.org/asset-library/asset/3109"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/tamersoup625/godot-dynamic-connection/zip/e14357a372849f8a8cbd4658484f2e88fd9e7370",
+          "archive_sha256": "b0fb7457f498ad43bbacaeb642653fe5767b533608484e85b57230291be45384",
+          "strip_single_root": true,
+          "subfolder": "addons/dynamic_connection",
+          "godot_version": ">=4.3.0 <5.0.0"
+        }
+      }
+    },
+    "dynamic_day_night_cycles": {
+      "schema_version": 1,
+      "name": "dynamic_day_night_cycles",
+      "description": "Dynamic Day Night Cycles models seasonal daylight and twilight using the equation of time.",
+      "latest": "1.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/eisclimber/dynamicdaynightcycles",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 1693,
+        "asset_url": "https://godotengine.org/asset-library/asset/1693"
+      },
+      "versions": {
+        "1.1.0": {
+          "download_url": "https://codeload.github.com/eisclimber/dynamicdaynightcycles/zip/9c7dce6ae6bb79b7888742536981a8d6f127ef2f",
+          "archive_sha256": "a2e6ffacb872921e0ab829e25e86e219102861c9ddfa4ac8910b8f1c80d0a340",
+          "strip_single_root": true,
+          "subfolder": "addons/dynamic_day_night_cycles",
+          "godot_version": ">=4.0.0 <5.0.0"
         }
       }
     },
@@ -2864,6 +3807,28 @@
         }
       },
       "store_url": "https://store.godotengine.org/asset/iamyoki/finite-state-machine/"
+    },
+    "floatable_body": {
+      "schema_version": 1,
+      "name": "floatable_body",
+      "description": "FloatableBody provides buoyancy components for 2D and 3D scenes.",
+      "latest": "1.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/ueshita/godot-floatable-body",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2345,
+        "asset_url": "https://godotengine.org/asset-library/asset/2345"
+      },
+      "versions": {
+        "1.1.0": {
+          "download_url": "https://codeload.github.com/ueshita/godot-floatable-body/zip/9669a2c2d5cc34ee85d9543e80f998c5a0899361",
+          "archive_sha256": "0f5dc71b8922dc685f759f7ebdc5f1657ae6e150dd423435adadf9f024c596ae",
+          "strip_single_root": true,
+          "subfolder": "addons/floatable_body",
+          "godot_version": ">=4.2.0 <5.0.0"
+        }
+      }
     },
     "font_auto_size_labels": {
       "schema_version": 1,
@@ -3200,6 +4165,28 @@
       },
       "store_url": "https://store.godotengine.org/asset/njs-guy/glog/"
     },
+    "godot-dataview": {
+      "schema_version": 1,
+      "name": "godot-dataview",
+      "description": "Dataview renders only visible rows of a scrollable data table.",
+      "latest": "0.1.3",
+      "license": "MIT",
+      "homepage": "https://github.com/karlak/godot-dataview",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3045,
+        "asset_url": "https://godotengine.org/asset-library/asset/3045"
+      },
+      "versions": {
+        "0.1.3": {
+          "download_url": "https://codeload.github.com/karlak/godot-dataview/zip/0630d48f65914702ce958839929b49631962a21a",
+          "archive_sha256": "a8c851ca52d09dec48b56fc7735a7e0b91259af8b5391efd4a1f993f7d614d49",
+          "strip_single_root": true,
+          "subfolder": "addons/godot-dataview",
+          "godot_version": ">=4.2.0 <5.0.0"
+        }
+      }
+    },
     "godot-plugin-refresher": {
       "schema_version": 1,
       "name": "godot-plugin-refresher",
@@ -3319,6 +4306,28 @@
         }
       }
     },
+    "godot_tree_table": {
+      "schema_version": 1,
+      "name": "godot_tree_table",
+      "description": "Display tabular data with helper methods and column sorting in a Godot Tree.",
+      "latest": "0.3.0",
+      "license": "MIT",
+      "homepage": "https://github.com/einrainerzufall/godot_tree_table",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3120,
+        "asset_url": "https://godotengine.org/asset-library/asset/3120"
+      },
+      "versions": {
+        "0.3.0": {
+          "download_url": "https://codeload.github.com/einrainerzufall/godot_tree_table/zip/2e851440988d99fc6294835d7d2574dafa10480f",
+          "archive_sha256": "c40449b9b3dde65fb4486329d8704b80ad9d8248b25f47ee52306759f85d175f",
+          "strip_single_root": true,
+          "subfolder": "addons/godot_tree_table",
+          "godot_version": ">=4.2.0 <5.0.0"
+        }
+      }
+    },
     "godot_xml": {
       "schema_version": 1,
       "name": "godot_xml",
@@ -3338,6 +4347,29 @@
           "strip_single_root": true,
           "subfolder": "addons/godot_xml",
           "godot_version": ">=4.0.0 <5.0.0"
+        }
+      }
+    },
+    "godotwind_ui_animator": {
+      "schema_version": 1,
+      "name": "godotwind_ui_animator",
+      "description": "GodotWind UI Animator configures interface animation presets.",
+      "latest": "2.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/vimayer/godotwind-ui-animator",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4866,
+        "asset_url": "https://godotengine.org/asset-library/asset/4866"
+      },
+      "versions": {
+        "2.0.0": {
+          "download_url": "https://codeload.github.com/vimayer/godotwind-ui-animator/zip/1b1dc092b5b5e77fe62d147c6231c3877f5c596f",
+          "archive_sha256": "de1fa78d13ec501c5fb36b26b80ed2efa491d8e13e55e093f3ecea390e971734",
+          "strip_single_root": true,
+          "subfolder": "addons/godotwind_ui_animator",
+          "godot_version": ">=4.7.0 <5.0.0",
+          "requires_editor": true
         }
       }
     },
@@ -3432,6 +4464,28 @@
         }
       }
     },
+    "gsom_loader": {
+      "schema_version": 1,
+      "name": "gsom_loader",
+      "description": "GsomLoader supports concurrent and queued threaded resource loading.",
+      "latest": "1.0.1",
+      "license": "MIT",
+      "homepage": "https://github.com/raub/gsom_loader",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3056,
+        "asset_url": "https://godotengine.org/asset-library/asset/3056"
+      },
+      "versions": {
+        "1.0.1": {
+          "download_url": "https://codeload.github.com/raub/gsom_loader/zip/b07e46d21b77a97b01407c0d2bc09b4eb7813677",
+          "archive_sha256": "e2488e7b89b7a5e4e78f933dc0b4d0eec9fc04aef55ac504d52db51f34ccd03c",
+          "strip_single_root": true,
+          "subfolder": "addons/gsom_loader",
+          "godot_version": ">=4.2.0 <5.0.0"
+        }
+      }
+    },
     "guide": {
       "name": "guide",
       "schema_version": 1,
@@ -3454,6 +4508,28 @@
           "strip_single_root": true,
           "subfolder": "addons/guide",
           "godot_version": ">=4.2.0 <5.0.0"
+        }
+      }
+    },
+    "health_bar_2d": {
+      "schema_version": 1,
+      "name": "health_bar_2d",
+      "description": "HealthBar2D displays health with a textured progress bar.",
+      "latest": "0.2.0",
+      "license": "MIT",
+      "homepage": "https://github.com/vi4hu/godot_health_bar_2d",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 1945,
+        "asset_url": "https://godotengine.org/asset-library/asset/1945"
+      },
+      "versions": {
+        "0.2.0": {
+          "download_url": "https://codeload.github.com/vi4hu/godot_health_bar_2d/zip/c3b71d513a35ce4e0bb3928a1c42e42899ecd048",
+          "archive_sha256": "9d5fefa7f442070318289de516c52750eae60905e8d457bc8b323840c4438e7c",
+          "strip_single_root": true,
+          "subfolder": "addons/health_bar_2d",
+          "godot_version": ">=4.0.0 <5.0.0"
         }
       }
     },
@@ -3667,6 +4743,50 @@
         }
       }
     },
+    "jbs_hitzone_node": {
+      "schema_version": 1,
+      "name": "jbs_hitzone_node",
+      "description": "Hit zones apply damage, healing and status effects through dedicated nodes.",
+      "latest": "0.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/jbsnippets/godot4-hitzone-status-effects",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3288,
+        "asset_url": "https://godotengine.org/asset-library/asset/3288"
+      },
+      "versions": {
+        "0.1.0": {
+          "download_url": "https://codeload.github.com/jbsnippets/godot4-hitzone-status-effects/zip/ec011abe1aab9e0866b91eae4ae25e86b4f31af9",
+          "archive_sha256": "e956a472b4c181f36635b45bedec80ec0c94c8cb375d2a612939c5272f523e77",
+          "strip_single_root": true,
+          "subfolder": "addons/jbs_hitzone_node",
+          "godot_version": ">=4.1.0 <5.0.0"
+        }
+      }
+    },
+    "jodotai": {
+      "schema_version": 1,
+      "name": "jodotai",
+      "description": "Jodotai tracks dependencies between reactive atoms and derived values.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/spelled-ayayron/jodotai",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5191,
+        "asset_url": "https://godotengine.org/asset-library/asset/5191"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/spelled-ayayron/jodotai/zip/8a777c59fad8dd779f54ee1ad045947e4813893a",
+          "archive_sha256": "6471cc74ebb52740c6316a3cd97ae6e7c39d4278027a9db82e5ca76b2a883d8c",
+          "strip_single_root": true,
+          "subfolder": "addons/jodotai",
+          "godot_version": ">=4.0.0 <5.0.0"
+        }
+      }
+    },
     "juicee": {
       "name": "juicee",
       "schema_version": 1,
@@ -3778,6 +4898,29 @@
           "strip_single_root": true,
           "subfolder": "addons/level_block",
           "godot_version": ">=4.3.0 <5.0.0"
+        }
+      }
+    },
+    "levelshot": {
+      "schema_version": 1,
+      "name": "levelshot",
+      "description": "Levelshot captures configurable regions of 2D levels as images.",
+      "latest": "4.3.0",
+      "license": "MIT",
+      "homepage": "https://github.com/jhlothamer/godot_levelshot_addon",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4014,
+        "asset_url": "https://godotengine.org/asset-library/asset/4014"
+      },
+      "versions": {
+        "4.3.0": {
+          "download_url": "https://codeload.github.com/jhlothamer/godot_levelshot_addon/zip/e4d3ce7b38bcc27bf48dc35e8f853d663928726f",
+          "archive_sha256": "0bf748d159386bc581fb2b4046d027461eb9f1df5c9ea7a471730404022888cd",
+          "strip_single_root": true,
+          "subfolder": "addons/levelshot",
+          "godot_version": ">=4.3.0 <5.0.0",
+          "requires_editor": true
         }
       }
     },
@@ -4017,6 +5160,28 @@
       },
       "store_url": "https://store.godotengine.org/asset/voidmoose/lospec-pallet-importer/"
     },
+    "lowbit_ps1_look": {
+      "schema_version": 1,
+      "name": "lowbit_ps1_look",
+      "description": "Lowbit PS1 Look combines low-resolution rendering, palette reduction and ordered dithering.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/lowbitlab/godot-ps1-look",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5622,
+        "asset_url": "https://godotengine.org/asset-library/asset/5622"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/lowbitlab/godot-ps1-look/zip/a0c92b1f9c29f4c4daae0de09957f0cb6c7c0712",
+          "archive_sha256": "65ba617274db3fee24e1749c7f069a1d522839ba044a28b7a78a901c4fb2a8d6",
+          "strip_single_root": true,
+          "subfolder": "addons/lowbit_ps1_look",
+          "godot_version": ">=4.3.0 <5.0.0"
+        }
+      }
+    },
     "lowpolyterrain": {
       "schema_version": 1,
       "name": "lowpolyterrain",
@@ -4131,6 +5296,52 @@
         }
       }
     },
+    "massimo": {
+      "schema_version": 1,
+      "name": "massimo",
+      "description": "Massimo estimates rigid body mass from collision shapes in a selected scene branch.",
+      "latest": "0.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/jdarc/godot-mass-calculator",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4371,
+        "asset_url": "https://godotengine.org/asset-library/asset/4371"
+      },
+      "versions": {
+        "0.1.0": {
+          "download_url": "https://codeload.github.com/jdarc/godot-mass-calculator/zip/fadc3df27228f61acdc85ee4b0f446eefa3cd7a5",
+          "archive_sha256": "4acc1e07432fe4e1d5011a57d04d81b6d734ca5e1cf6c86ee74a1f6b1ed1ead5",
+          "strip_single_root": true,
+          "subfolder": "addons/massimo",
+          "godot_version": ">=4.4.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
+    "material_generator": {
+      "schema_version": 1,
+      "name": "material_generator",
+      "description": "Generate material resources from texture folders with merge and overwrite options.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/iocron/godot-material-generator",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4460,
+        "asset_url": "https://godotengine.org/asset-library/asset/4460"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/iocron/godot-material-generator/zip/e0d6d6cfb3063e90d20a0a3f235413bd71c6488e",
+          "archive_sha256": "31d0de3b95449bbcd29a3e3f72a18f9d04dae20f148465bbdd60dfd738074b14",
+          "strip_single_root": true,
+          "subfolder": "addons/material_generator",
+          "godot_version": ">=4.5.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
     "mesh_to_scene": {
       "schema_version": 1,
       "name": "mesh_to_scene",
@@ -4156,6 +5367,28 @@
         }
       },
       "store_url": "https://store.godotengine.org/asset/wakedk/mesh-to-scene/"
+    },
+    "modular-settings-menu": {
+      "schema_version": 1,
+      "name": "modular-settings-menu",
+      "description": "Modular Settings Menu builds configurable settings screens with persistent options.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/markvelez/godot-modular-settings-menu",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3305,
+        "asset_url": "https://godotengine.org/asset-library/asset/3305"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/markvelez/godot-modular-settings-menu/zip/adc5da94e802cdea7e68b4a2e0e7210f42aadfd7",
+          "archive_sha256": "f2c7da7dde6f4b7352c5640183a4eea15d1a73b61e91c6a45f32056950e8322a",
+          "strip_single_root": true,
+          "subfolder": "addons/modular-settings-menu",
+          "godot_version": ">=4.2.0 <5.0.0"
+        }
+      }
     },
     "modular_sprite_animation_factory": {
       "schema_version": 1,
@@ -4275,6 +5508,29 @@
       },
       "store_url": "https://store.godotengine.org/asset/1hue/multimesh-import/"
     },
+    "nexus_forge": {
+      "schema_version": 1,
+      "name": "nexus_forge",
+      "description": "Nexus Forge manages modular game data for characters, items and dialogue using signals.",
+      "latest": "1.0.3",
+      "license": "MIT",
+      "homepage": "https://github.com/ketei/nexus-forge",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5687,
+        "asset_url": "https://godotengine.org/asset-library/asset/5687"
+      },
+      "versions": {
+        "1.0.3": {
+          "download_url": "https://codeload.github.com/ketei/nexus-forge/zip/7d4b2362f554d3d3cd3cb92bc12e72578108b3d4",
+          "archive_sha256": "729f3a41a720a5d385f12e8c82f316c9192250e81fa30b35a1aa2bae5a872642",
+          "strip_single_root": true,
+          "subfolder": "addons/nexus_forge",
+          "godot_version": ">=4.4.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
     "nhb_functions_on_the_fly": {
       "schema_version": 1,
       "name": "nhb_functions_on_the_fly",
@@ -4374,6 +5630,29 @@
       },
       "store_url": "https://store.godotengine.org/asset/vanquyt-games/npc-talkkit/"
     },
+    "obj_origin_tool": {
+      "schema_version": 1,
+      "name": "obj_origin_tool",
+      "description": "Adjust OBJ mesh origins and write the result to a separate file.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/redplanetgames/godot-obj-origin-tool",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3559,
+        "asset_url": "https://godotengine.org/asset-library/asset/3559"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/redplanetgames/godot-obj-origin-tool/zip/45aa81354299e3353fea8d85e8aefdc26a17a8d0",
+          "archive_sha256": "b36af0b0a041218130f98078929efb2d1962c355794c9902d95ee9667f6e99b9",
+          "strip_single_root": true,
+          "subfolder": "addons/obj_origin_tool",
+          "godot_version": ">=4.3.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
     "object_state_machine": {
       "schema_version": 1,
       "name": "object_state_machine",
@@ -4446,6 +5725,29 @@
         }
       }
     },
+    "pivot_tool": {
+      "schema_version": 1,
+      "name": "pivot_tool",
+      "description": "Preview and bake pivot changes for MeshInstance3D nodes in the editor.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/zeroskew/pivot_tool",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5408,
+        "asset_url": "https://godotengine.org/asset-library/asset/5408"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/zeroskew/pivot_tool/zip/93f5d93687078c5293a3d54e1fd74ba3b8df69e1",
+          "archive_sha256": "93518dd7e9e5eb18883c21c84054181e5040b2f4ede2d666b6120940586b995c",
+          "strip_single_root": true,
+          "subfolder": "addons/pivot_tool",
+          "godot_version": ">=4.7.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
     "pixel_art_renderer": {
       "schema_version": 1,
       "name": "pixel_art_renderer",
@@ -4490,6 +5792,28 @@
           "strip_single_root": true,
           "subfolder": "addons/polyrinthe",
           "godot_version": ">=4.1.0 <5.0.0"
+        }
+      }
+    },
+    "procedural-recoil": {
+      "schema_version": 1,
+      "name": "procedural-recoil",
+      "description": "ProceduralRecoil applies configurable recoil motion to 3D objects.",
+      "latest": "0.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/vi4hu/godot-procedural-recoil",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3240,
+        "asset_url": "https://godotengine.org/asset-library/asset/3240"
+      },
+      "versions": {
+        "0.1.0": {
+          "download_url": "https://codeload.github.com/vi4hu/godot-procedural-recoil/zip/5767a0edfb8a37c6ce379921c2cfee5b869105d8",
+          "archive_sha256": "12e19eee406e0fc2981cdc390b7045deafcc324251a2446f9a0c33114e4104ad",
+          "strip_single_root": true,
+          "subfolder": "addons/procedural-recoil",
+          "godot_version": ">=4.2.0 <5.0.0"
         }
       }
     },
@@ -4541,6 +5865,29 @@
         }
       }
     },
+    "project_file_search": {
+      "schema_version": 1,
+      "name": "project_file_search",
+      "description": "Search project files with configurable formats and character limits.",
+      "latest": "0.2.0",
+      "license": "MIT",
+      "homepage": "https://github.com/hauntedbees/godot-project-file-search-addon",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3403,
+        "asset_url": "https://godotengine.org/asset-library/asset/3403"
+      },
+      "versions": {
+        "0.2.0": {
+          "download_url": "https://codeload.github.com/hauntedbees/godot-project-file-search-addon/zip/837a1436a432ca13079395408b1e6e73e472a80d",
+          "archive_sha256": "bbb2fccaea830bf77423c6bd458a221d2ba519b059007696ab2059682ea03ea3",
+          "strip_single_root": true,
+          "subfolder": "addons/project_file_search",
+          "godot_version": ">=4.3.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
     "project_statistics": {
       "schema_version": 1,
       "name": "project_statistics",
@@ -4585,6 +5932,29 @@
           "archive_sha256": "0cdc42777980c698d6d9e062ab7ceb413446eb555f18dd8f1688210968e9322d",
           "strip_single_root": true,
           "subfolder": "addons/proto_shape",
+          "godot_version": ">=4.7.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
+    "psx_texture_prep": {
+      "schema_version": 1,
+      "name": "psx_texture_prep",
+      "description": "Prepare low-resolution retro textures and save processed PNG files to a destination folder.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/caleblunaxd123/psx-texture-prep-lite",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5607,
+        "asset_url": "https://godotengine.org/asset-library/asset/5607"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/caleblunaxd123/psx-texture-prep-lite/zip/c372b7b853bedd0e1d6b5d5db08f2a3d4c868ce0",
+          "archive_sha256": "9a2ac8238cd8c8d36e841955ee3dc25f8bc71bfe6fce9082a4d5743ed3185284",
+          "strip_single_root": true,
+          "subfolder": "addons/psx_texture_prep",
           "godot_version": ">=4.7.0 <5.0.0",
           "requires_editor": true
         }
@@ -4658,6 +6028,28 @@
         }
       }
     },
+    "quick_audio": {
+      "schema_version": 1,
+      "name": "quick_audio",
+      "description": "Quick Audio provides a shared interface for controlling audio playback.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/bthedestroyer/godot_quickaudio",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2383,
+        "asset_url": "https://godotengine.org/asset-library/asset/2383"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/bthedestroyer/godot_quickaudio/zip/323e556dea53adb0cbcd049e9f0ebc98c9e07b56",
+          "archive_sha256": "4e700665682c25cf191502733f7c1e8687e4e20dee3a6d6120d670ceefa6b7ed",
+          "strip_single_root": true,
+          "subfolder": "addons/quick_audio",
+          "godot_version": ">=4.2.0 <5.0.0"
+        }
+      }
+    },
     "quick_layout_changer": {
       "schema_version": 1,
       "name": "quick_layout_changer",
@@ -4678,6 +6070,28 @@
           "subfolder": "addons/quick_layout_changer",
           "godot_version": ">=4.2.0 <5.0.0",
           "requires_editor": true
+        }
+      }
+    },
+    "quick_licenses": {
+      "schema_version": 1,
+      "name": "quick_licenses",
+      "description": "QuickLicenses displays engine credits and custom component notices from JSON data.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/programmeroncoffee/quick-licenses",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4474,
+        "asset_url": "https://godotengine.org/asset-library/asset/4474"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/programmeroncoffee/quick-licenses/zip/2adc0eb4fe8333a1f12d198f37e84a2967ad6243",
+          "archive_sha256": "4474a2a189321724668e66d5a679f00fe897c78f65c7fe2990f488c7729057a5",
+          "strip_single_root": true,
+          "subfolder": "addons/quick_licenses",
+          "godot_version": ">=4.0.0 <5.0.0"
         }
       }
     },
@@ -4750,6 +6164,32 @@
         }
       }
     },
+    "range_slider": {
+      "schema_version": 1,
+      "name": "range_slider",
+      "description": "RangeSlider edits a pair of bounds with a two-handle slider.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/skar0ps/range_slider_plugin",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "range-slider",
+        "publisher": "skar0ps",
+        "release_id": 2428,
+        "store_url": "https://store.godotengine.org/asset/skar0ps/range-slider/"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/skar0ps/range_slider_plugin/zip/4065719a0a6237d8658c2f4aba88fb61f3044b59",
+          "archive_sha256": "dbe28a5c7a6ef1a37b85fdd2f1151bd1ff43c3a2c9a7dd7c4df72865ca06fb76",
+          "strip_single_root": true,
+          "subfolder": "addons/range_slider",
+          "godot_version": ">=4.6.0 <5.0.0",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/skar0ps/range-slider/"
+    },
     "raytraced_audio": {
       "name": "raytraced_audio",
       "schema_version": 1,
@@ -4769,6 +6209,73 @@
           "strip_single_root": true,
           "subfolder": "addons/raytraced_audio",
           "godot_version": ">=4.4.0 <5.0.0"
+        }
+      }
+    },
+    "rebind_kit": {
+      "schema_version": 1,
+      "name": "rebind_kit",
+      "description": "Rebind Kit manages keyboard and gamepad bindings with per-device schemes.",
+      "latest": "1.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/lautz97/godot-rebind-kit",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5606,
+        "asset_url": "https://godotengine.org/asset-library/asset/5606"
+      },
+      "versions": {
+        "1.1.0": {
+          "download_url": "https://codeload.github.com/lautz97/godot-rebind-kit/zip/e2769681bbd6318e53a8875a806824e95b86eab6",
+          "archive_sha256": "76dc02efeb8689b6724cfb493804868aa5335f3043159fd5e0acf1be50e93576",
+          "strip_single_root": true,
+          "subfolder": "addons/rebind_kit",
+          "godot_version": ">=4.6.0 <5.0.0"
+        }
+      }
+    },
+    "reeboo_vfx": {
+      "schema_version": 1,
+      "name": "reeboo_vfx",
+      "description": "Reeboo VFX provides configurable particle scenes for impacts, slashes and pickups.",
+      "latest": "1.2.0",
+      "license": "MIT",
+      "homepage": "https://github.com/reebo0/reeboo-stylized-vfx-free",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5561,
+        "asset_url": "https://godotengine.org/asset-library/asset/5561"
+      },
+      "versions": {
+        "1.2.0": {
+          "download_url": "https://codeload.github.com/reebo0/reeboo-stylized-vfx-free/zip/ffefd60e07467234ab448cba10475afb35ff4626",
+          "archive_sha256": "3b9c633e0133afecf9be11c5e62a54323a113c84c5e656acc441ad8f0a32d07a",
+          "strip_single_root": true,
+          "subfolder": "addons/reeboo_vfx",
+          "godot_version": ">=4.4.0 <5.0.0"
+        }
+      }
+    },
+    "rename_on_create": {
+      "schema_version": 1,
+      "name": "rename_on_create",
+      "description": "Start renaming a new node immediately after creation in the scene dock.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/heekwankim0401-collab/godot-rename-on-create",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5631,
+        "asset_url": "https://godotengine.org/asset-library/asset/5631"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/heekwankim0401-collab/godot-rename-on-create/zip/545569affdb19c6873d6972f69821e47388832c4",
+          "archive_sha256": "646f66fe0fbf4269a3b2bfc9e5efc2e59382e366fd810b84010f5c495d33c55f",
+          "strip_single_root": true,
+          "subfolder": "addons/rename_on_create",
+          "godot_version": ">=4.2.0 <5.0.0",
+          "requires_editor": true
         }
       }
     },
@@ -4796,6 +6303,29 @@
         }
       },
       "store_url": "https://store.godotengine.org/asset/punch-up-games/gif-recorder/"
+    },
+    "res_inspector": {
+      "schema_version": 1,
+      "name": "res_inspector",
+      "description": "Res Inspector reports asset sizes and potential unused textures, audio and fonts.",
+      "latest": "0.4.0",
+      "license": "MIT",
+      "homepage": "https://github.com/zxcykd/godot-res-inspector",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5574,
+        "asset_url": "https://godotengine.org/asset-library/asset/5574"
+      },
+      "versions": {
+        "0.4.0": {
+          "download_url": "https://codeload.github.com/zxcykd/godot-res-inspector/zip/5ea029946d4c0f8c6dfe3c9a87c2145da53b2398",
+          "archive_sha256": "462cb58d417018de32ab64871f2d1c3fa2df4d5aeee88393e45282e0b5296abd",
+          "strip_single_root": true,
+          "subfolder": "addons/res_inspector",
+          "godot_version": ">=4.4.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
     },
     "resource_remaps": {
       "schema_version": 1,
@@ -4895,6 +6425,50 @@
           "strip_single_root": true,
           "subfolder": "addons/road-generator",
           "godot_version": ">=4.4.0 <5.0.0"
+        }
+      }
+    },
+    "rope3d": {
+      "schema_version": 1,
+      "name": "rope3d",
+      "description": "Rope3D simulates a dynamic rope interacting with rigid bodies.",
+      "latest": "0.4.0",
+      "license": "MIT",
+      "homepage": "https://github.com/skyquakers/godot-rope3d",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2384,
+        "asset_url": "https://godotengine.org/asset-library/asset/2384"
+      },
+      "versions": {
+        "0.4.0": {
+          "download_url": "https://codeload.github.com/skyquakers/godot-rope3d/zip/0d96de977ec9edd5497516b1961ad3f511f52d12",
+          "archive_sha256": "a4a181587c6debdbac798f3b42f6fabae07657515fa4dcb06c0f29c55cc433a9",
+          "strip_single_root": true,
+          "subfolder": "addons/rope3d",
+          "godot_version": ">=4.0.0 <5.0.0"
+        }
+      }
+    },
+    "rumblepak": {
+      "schema_version": 1,
+      "name": "rumblepak",
+      "description": "RumblePak applies reusable vibration presets to game controllers.",
+      "latest": "1.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/cellos51/rumblepak",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5263,
+        "asset_url": "https://godotengine.org/asset-library/asset/5263"
+      },
+      "versions": {
+        "1.1.0": {
+          "download_url": "https://github.com/cellos51/rumblepak/releases/download/v1.1/rumblepack.zip",
+          "archive_sha256": "0d8fe93a710d40aee81c7375cf785e6350a7e870eaae563118c9e0a4ed012522",
+          "strip_single_root": false,
+          "subfolder": "addons/rumblepak",
+          "godot_version": ">=4.6.0 <5.0.0"
         }
       }
     },
@@ -5231,6 +6805,51 @@
       },
       "store_url": "https://store.godotengine.org/asset/kakoii-hito/shift-advanced-vehicle-physics/"
     },
+    "shipkit_public_demo_readiness": {
+      "schema_version": 1,
+      "name": "shipkit_public_demo_readiness",
+      "description": "ShipKit provides a checklist and inspector scene for reviewing public game demos.",
+      "latest": "0.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/AI-Vibing-AI/shipkit-public-demo-readiness",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5206,
+        "asset_url": "https://godotengine.org/asset-library/asset/5206"
+      },
+      "versions": {
+        "0.1.0": {
+          "download_url": "https://github.com/AI-Vibing-AI/shipkit-public-demo-readiness/releases/download/v0.1.0/shipkit-public-demo-readiness-v0.1.0.zip",
+          "archive_sha256": "cb7697f1ab26f941a9b67f5ffc12c9653b54b44450a47692189b4eeb70c4a71a",
+          "strip_single_root": true,
+          "subfolder": "addons/shipkit_public_demo_readiness",
+          "godot_version": ">=4.2.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
+    "signals": {
+      "schema_version": 1,
+      "name": "signals",
+      "description": "Signals provides helpers for awaiting all or any of a group of signals.",
+      "latest": "1.0.2",
+      "license": "MIT",
+      "homepage": "https://github.com/ava-cassiopeia/gdscript-signals",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 1967,
+        "asset_url": "https://godotengine.org/asset-library/asset/1967"
+      },
+      "versions": {
+        "1.0.2": {
+          "download_url": "https://codeload.github.com/ava-cassiopeia/gdscript-signals/zip/ec05d7b9ba0820444e938e5794e0c63281e21f76",
+          "archive_sha256": "96d9f4c0d3d12e67084abe3058b0fba50017ddb114ff950249db3bf12aa65091",
+          "strip_single_root": true,
+          "subfolder": "addons/signals",
+          "godot_version": ">=4.0.0 <5.0.0"
+        }
+      }
+    },
     "simple_dependency_injection": {
       "schema_version": 1,
       "name": "simple_dependency_injection",
@@ -5300,6 +6919,50 @@
           "strip_single_root": true,
           "subfolder": "addons/sky_3d",
           "godot_version": ">=4.3.0 <5.0.0"
+        }
+      }
+    },
+    "slidergamepad": {
+      "schema_version": 1,
+      "name": "slidergamepad",
+      "description": "Horizontal and vertical sliders support smooth and stepped gamepad input.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/mreliptik/slider_gamepad",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2699,
+        "asset_url": "https://godotengine.org/asset-library/asset/2699"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/mreliptik/slider_gamepad/zip/f75cd50bbb25c0550cdf5c7a76cac3338037a88b",
+          "archive_sha256": "f1f372c86c4ce9edcfccf87305ee7f7824c59c18379377e038c416d871ea6eac",
+          "strip_single_root": true,
+          "subfolder": "addons/slidergamepad",
+          "godot_version": ">=4.2.0 <5.0.0"
+        }
+      }
+    },
+    "smart_planar_reflector": {
+      "schema_version": 1,
+      "name": "smart_planar_reflector",
+      "description": "Smart Planar Reflector renders scene reflections on flat surfaces.",
+      "latest": "1.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/kipjm/smart_planar_reflector",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4191,
+        "asset_url": "https://godotengine.org/asset-library/asset/4191"
+      },
+      "versions": {
+        "1.1.0": {
+          "download_url": "https://codeload.github.com/kipjm/smart_planar_reflector/zip/38df2bbf84c9ad1982dc7758e66f9809467ed973",
+          "archive_sha256": "bdb41f4a1d455747b4ea358043e4e077da4300c4d5a7ec059a6ee5a3aece07d2",
+          "strip_single_root": true,
+          "subfolder": "addons/smart_planar_reflector",
+          "godot_version": ">=4.0.0 <5.0.0"
         }
       }
     },
@@ -5436,6 +7099,28 @@
           "strip_single_root": true,
           "subfolder": "addons/spring_visual_3d",
           "godot_version": ">=4.2.0 <5.0.0"
+        }
+      }
+    },
+    "sprite_juice_lite": {
+      "schema_version": 1,
+      "name": "sprite_juice_lite",
+      "description": "Sprite Juice Lite adds hit flashes, screen shake and brief hit stops to 2D scenes.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/reebo0/sprite-juice-kit-lite",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5558,
+        "asset_url": "https://godotengine.org/asset-library/asset/5558"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/reebo0/sprite-juice-kit-lite/zip/3e2e4ce3a8816cc28cfcfdd8a367e4944da8a445",
+          "archive_sha256": "1ae6395c2740de62d2d35c66df5ee1b3b41b4b7caef9df5f7598819805e077b7",
+          "strip_single_root": true,
+          "subfolder": "addons/sprite_juice_lite",
+          "godot_version": ">=4.4.0 <5.0.0"
         }
       }
     },
@@ -5678,6 +7363,28 @@
         }
       }
     },
+    "time_day_night": {
+      "schema_version": 1,
+      "name": "time_day_night",
+      "description": "Manage an in-game clock, seasons and time-dependent lighting with DayCycle.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/msumri/day_night_system",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5416,
+        "asset_url": "https://godotengine.org/asset-library/asset/5416"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/msumri/day_night_system/zip/6e3843f4d87ff3bd8255ef30d60b58e4189107bc",
+          "archive_sha256": "579914a1d776c2a3483c8b0ffc6189d3164ad583229073b22fb21f43e7aeafbb",
+          "strip_single_root": true,
+          "subfolder": "addons/time_day_night",
+          "godot_version": ">=4.1.0 <5.0.0"
+        }
+      }
+    },
     "toml": {
       "schema_version": 1,
       "name": "toml",
@@ -5702,6 +7409,52 @@
         }
       },
       "store_url": "https://store.godotengine.org/asset/darthpapalo/godot-toml/"
+    },
+    "transform_variance": {
+      "schema_version": 1,
+      "name": "transform_variance",
+      "description": "Apply controlled random variation to object positions, rotations and scales.",
+      "latest": "1.0.1",
+      "license": "MIT",
+      "homepage": "https://github.com/robbyhunt/godot-transform-variance",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 1942,
+        "asset_url": "https://godotengine.org/asset-library/asset/1942"
+      },
+      "versions": {
+        "1.0.1": {
+          "download_url": "https://codeload.github.com/robbyhunt/godot-transform-variance/zip/466fafbf496bd23596731ed170ec9f367162d229",
+          "archive_sha256": "6fa8f5d47e48a9f62185d5dde7cb2df58e4eebeb29024d99afcab70e20efac0e",
+          "strip_single_root": true,
+          "subfolder": "addons/transform_variance",
+          "godot_version": ">=4.1.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
+    "translations_from_json": {
+      "schema_version": 1,
+      "name": "translations_from_json",
+      "description": "Import JSON message catalogs as translations for Godot projects.",
+      "latest": "2.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/aliyil/translationsfromjson",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 1729,
+        "asset_url": "https://godotengine.org/asset-library/asset/1729"
+      },
+      "versions": {
+        "2.0.0": {
+          "download_url": "https://codeload.github.com/aliyil/translationsfromjson/zip/518cfecad567a2133359dbe41b3f115789ba6f6c",
+          "archive_sha256": "33221ec882720a89c09a86cbc0625ffa9706dd8e1ed3283680e1aa812f6c0d1a",
+          "strip_single_root": true,
+          "subfolder": "addons/translations_from_json",
+          "godot_version": ">=4.0.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
     },
     "tween_orchestrator": {
       "schema_version": 1,
@@ -5728,6 +7481,28 @@
       },
       "store_url": "https://store.godotengine.org/asset/darkalardev/tween-orchestrator/"
     },
+    "type_writer_label": {
+      "schema_version": 1,
+      "name": "type_writer_label",
+      "description": "TypeWriterLabel adds adjustable text reveal and pause controls to RichTextLabel.",
+      "latest": "1.0.1",
+      "license": "MIT",
+      "homepage": "https://github.com/pignomaster/simple-type-writer",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4420,
+        "asset_url": "https://godotengine.org/asset-library/asset/4420"
+      },
+      "versions": {
+        "1.0.1": {
+          "download_url": "https://codeload.github.com/pignomaster/simple-type-writer/zip/fd51fa0029d2e81b0a90a189e1499b637927e004",
+          "archive_sha256": "c443d190845e21bec5a2d47c1cf7098560ad1606825cc331f098779750115d1c",
+          "strip_single_root": true,
+          "subfolder": "addons/type_writer_label",
+          "godot_version": ">=4.1.0 <5.0.0"
+        }
+      }
+    },
     "undo_redo_service": {
       "schema_version": 1,
       "name": "undo_redo_service",
@@ -5753,6 +7528,52 @@
         }
       },
       "store_url": "https://store.godotengine.org/asset/comfymitten/undoredoservice/"
+    },
+    "vector2_array_resource_editor": {
+      "schema_version": 1,
+      "name": "vector2_array_resource_editor",
+      "description": "Edit PackedVector2Array resources as polygons directly in the 2D viewport.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/bugwan91/vector2_array_resource_editor",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2373,
+        "asset_url": "https://godotengine.org/asset-library/asset/2373"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/bugwan91/vector2_array_resource_editor/zip/e05b23bf2fec921988382a1d31e32a4b969ea83e",
+          "archive_sha256": "19b8c1b2328f8fdb7f45b4796e9df8b49f5d4a38c599359445a6afd50e1dd4a5",
+          "strip_single_root": true,
+          "subfolder": "addons/vector2_array_resource_editor",
+          "godot_version": ">=4.0.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
+    "vectorpad": {
+      "schema_version": 1,
+      "name": "vectorpad",
+      "description": "VectorPad provides a draggable grid for editing Vector2 values.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/stovoy/vectorpad",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4207,
+        "asset_url": "https://godotengine.org/asset-library/asset/4207"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/stovoy/vectorpad/zip/5e6474a89ee2516fb794cd40393399010439400d",
+          "archive_sha256": "72a63b4e78bbbce94e45eb7e51820f1d3043adf1f51bd59a31d69dda41ebe7b8",
+          "strip_single_root": true,
+          "subfolder": "addons/vectorpad",
+          "godot_version": ">=4.0.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
     },
     "vest": {
       "schema_version": 1,
@@ -6081,6 +7902,28 @@
           "strip_single_root": true,
           "subfolder": "addons/yard",
           "godot_version": ">=4.4.0 <=4.8.99"
+        }
+      }
+    },
+    "zig_zag_container": {
+      "schema_version": 1,
+      "name": "zig_zag_container",
+      "description": "ZigZag containers arrange controls in alternating rows with optional interaction effects.",
+      "latest": "0.5.0",
+      "license": "MIT",
+      "homepage": "https://github.com/sebastianpennino/zig_zag_container",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4596,
+        "asset_url": "https://godotengine.org/asset-library/asset/4596"
+      },
+      "versions": {
+        "0.5.0": {
+          "download_url": "https://codeload.github.com/sebastianpennino/zig_zag_container/zip/f5bfc55df8fc6b8e3deff31e55b813df3e20dc24",
+          "archive_sha256": "92f6fe0db9e00dbbace32ab5752156e339246a428cb99039872e5a597d007aa3",
+          "strip_single_root": true,
+          "subfolder": "addons/zig_zag_container",
+          "godot_version": ">=4.5.0 <5.0.0"
         }
       }
     }
