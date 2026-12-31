@@ -1,9 +1,21 @@
 {
   "index_version": 1,
   "name": "gdpm-registry",
-  "generated_at": "2026-12-31T08:12:37Z",
+  "generated_at": "2026-12-31T08:36:12Z",
   "layout": "inline",
   "packages": {
+    "active_ragdoll": {
+      "latest": "0.7.0",
+      "description": "Active Ragdoll drives physical bones toward animated poses for impacts and recovery.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "3d",
+        "physics",
+        "animation",
+        "character"
+      ]
+    },
     "advanced_model_import": {
       "latest": "0.2.1",
       "description": "Advanced Model Import extracts meshes and materials and replaces materials in batches.",
@@ -13,6 +25,17 @@
         "editor",
         "3d",
         "importer"
+      ]
+    },
+    "animation_group": {
+      "latest": "1.2.0",
+      "description": "Animation Group organizes AnimationNodeBlendTree nodes into named groups.",
+      "godot_versions": ">=4.7.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "animation",
+        "tools"
       ]
     },
     "anvil": {
@@ -93,6 +116,17 @@
         "gameplay"
       ]
     },
+    "clog": {
+      "latest": "1.3.0",
+      "description": "CLog adds formatted logging, stack context and timers to GDScript.",
+      "godot_versions": ">=4.5.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "debug",
+        "logging",
+        "diagnostics"
+      ]
+    },
     "coldrock-marketingcamera": {
       "latest": "2610.1.0",
       "description": "MarketingCamera adds free cameras for framing screenshots in 2D and 3D scenes.",
@@ -125,6 +159,28 @@
       ],
       "bridge_source": "asset_store"
     },
+    "copy_files_on_export": {
+      "latest": "0.4.0",
+      "description": "Copy Files On Export includes selected companion files and folders beside exported builds.",
+      "godot_versions": ">=4.7.0 <=4.7.99",
+      "bridge_source": "asset_store",
+      "tags": [
+        "editor",
+        "export",
+        "files"
+      ]
+    },
+    "copy_scene_tree": {
+      "latest": "1.2.0",
+      "description": "Copy Scene Tree copies a selected node hierarchy to the clipboard as formatted text.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "scene",
+        "clipboard"
+      ]
+    },
     "cosmo_tree_gen": {
       "latest": "1.1.1",
       "description": "Cosmo Tree Gen generates trees in the editor and saves reusable presets.",
@@ -134,6 +190,17 @@
         "procedural"
       ],
       "bridge_source": "asset_store"
+    },
+    "crypt_props": {
+      "latest": "1.0.0",
+      "description": "Crypt Props builds 34 procedural cemetery props with bundled materials and textures.",
+      "godot_versions": ">=4.7.2 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "3d",
+        "procedural",
+        "environment"
+      ]
     },
     "curve2collision": {
       "latest": "1.0.0",
@@ -167,6 +234,17 @@
         "console"
       ]
     },
+    "diagnosticlist": {
+      "latest": "1.1.1",
+      "description": "Diagnostic List gathers GDScript errors and warnings across a project using the language server.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "diagnostics",
+        "gdscript"
+      ]
+    },
     "dialogue_manager": {
       "latest": "4.3.0",
       "description": "Dialogue Manager edits branching conversations and runs dialogue with game state.",
@@ -177,6 +255,17 @@
       ],
       "bridge_source": "asset_store"
     },
+    "divisi": {
+      "latest": "0.1.5",
+      "description": "Divisi coordinates beat signals, layered playback and bar-aligned transitions for game audio.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "audio",
+        "timing",
+        "gameplay"
+      ]
+    },
     "dualgrid": {
       "latest": "2.2.0",
       "description": "DualGrid uses adjacent terrain cells to select transition tiles.",
@@ -186,6 +275,17 @@
         "2d",
         "tilemap",
         "terrain"
+      ]
+    },
+    "easing_curve": {
+      "latest": "1.0.8",
+      "description": "Easing Curve provides custom easing curves for tween interpolation.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "animation",
+        "tween"
       ]
     },
     "finite_state_machine": {
@@ -207,6 +307,18 @@
         "ui",
         "typography",
         "layout"
+      ]
+    },
+    "font_baker": {
+      "latest": "0.1.2",
+      "description": "Font Baker creates MSDF glyph caches from selected font files and character sets.",
+      "godot_versions": ">=4.1.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "font",
+        "ui",
+        "localization"
       ]
     },
     "func_godot": {
@@ -363,6 +475,18 @@
         "painting"
       ]
     },
+    "grid_base_inventory_system": {
+      "latest": "2.2.1",
+      "description": "Grid Base Inventory System separates inventory models, item rules and grid views.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "inventory",
+        "gameplay",
+        "grid"
+      ]
+    },
     "guide": {
       "latest": "0.15.1",
       "description": "G.U.I.D.E. maps multiple input devices to actions with contextual bindings.",
@@ -406,6 +530,17 @@
         "2d",
         "3d",
         "grid"
+      ]
+    },
+    "input_controller": {
+      "latest": "1.0.2",
+      "description": "Input Controller distinguishes taps, double taps, presses and holds for input actions.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "input",
+        "gameplay",
+        "controls"
       ]
     },
     "input_helper": {
@@ -472,6 +607,18 @@
       ],
       "bridge_source": "assetlib"
     },
+    "layer_namer": {
+      "latest": "1.0.0",
+      "description": "Layer Namer assigns readable names to collision and rendering layers.",
+      "godot_versions": ">=4.5.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "physics",
+        "rendering",
+        "layers"
+      ]
+    },
     "lazy_list_box": {
       "latest": "3.2.0",
       "description": "LazyListBox displays large scrollable lists by reusing visible item controls.",
@@ -492,6 +639,17 @@
         "level-design"
       ],
       "bridge_source": "assetlib"
+    },
+    "light_sensor_3d": {
+      "latest": "1.1.0",
+      "description": "Light Sensor 3D measures light at a point by rendering a small surface through a viewport.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "3d",
+        "lighting",
+        "rendering"
+      ]
     },
     "lightmap_probe_grid": {
       "latest": "2.2.1",
@@ -533,6 +691,29 @@
         "3d",
         "terrain",
         "procedural"
+      ]
+    },
+    "location_graph_editor": {
+      "latest": "1.0.3",
+      "description": "Location Graph Editor builds connected locations and transitions for narrative games.",
+      "godot_versions": ">=4.5.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "narrative",
+        "graph",
+        "rpg"
+      ]
+    },
+    "locguard_lite": {
+      "latest": "1.0.2",
+      "description": "LocGuard Lite flags missing translation keys and empty translations in CSV-based projects.",
+      "godot_versions": ">=4.3.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "localization",
+        "testing"
       ]
     },
     "log": {
@@ -642,6 +823,17 @@
       ],
       "bridge_source": "assetlib"
     },
+    "mqtt": {
+      "latest": "1.4.0",
+      "description": "MQTT Client implements MQTT 3.1.1 publish and subscribe over TCP or WebSocket in GDScript.",
+      "godot_versions": ">=4.1.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "library",
+        "messaging",
+        "networking"
+      ]
+    },
     "multimesh_import": {
       "latest": "1.1.0",
       "description": "MultiMesh Import builds MultiMesh instances when importing glTF scenes with repeated models.",
@@ -652,6 +844,17 @@
         "3d",
         "gltf",
         "importer"
+      ]
+    },
+    "nhb_functions_on_the_fly": {
+      "latest": "1.0.4",
+      "description": "NHB Functions On The Fly inserts function stubs and variable accessors from the script editor.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "gdscript",
+        "productivity"
       ]
     },
     "nojoule-energy-shield": {
@@ -805,6 +1008,17 @@
       ],
       "bridge_source": "asset_store"
     },
+    "radial_progress": {
+      "latest": "2.1.2",
+      "description": "Radial Progress renders configurable circular progress indicators as a Control.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "ui",
+        "controls",
+        "progress"
+      ]
+    },
     "raytraced_audio": {
       "latest": "1.0.0",
       "description": "Raytraced Audio uses scene geometry to shape spatial audio effects.",
@@ -848,6 +1062,18 @@
         "ui"
       ]
     },
+    "riichi_mahjong": {
+      "latest": "0.2.1",
+      "description": "Riichi Mahjong calculates shanten, winning hands, waits, yaku and scores in GDScript.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "library",
+        "gameplay",
+        "rules",
+        "board"
+      ]
+    },
     "road-generator": {
       "latest": "0.9.5",
       "description": "Road Generator constructs road networks with intersections and lane paths.",
@@ -866,6 +1092,17 @@
       "tags": [
         "editor",
         "testing",
+        "saves"
+      ]
+    },
+    "save_value_viewer": {
+      "latest": "0.1.10",
+      "description": "Save Value Viewer inspects ConfigFile and JSON values in a read-only editor tab.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "debugging",
         "saves"
       ]
     },
@@ -923,6 +1160,17 @@
       ],
       "bridge_source": "asset_store"
     },
+    "script_dependency_inspector": {
+      "latest": "0.4.0",
+      "description": "Script Dependency Inspector maps static script dependencies and exports project snapshots.",
+      "godot_versions": ">=4.3.0 <=4.7.99",
+      "bridge_source": "asset_store",
+      "tags": [
+        "editor",
+        "diagnostics",
+        "graph"
+      ]
+    },
     "script_panel_plus": {
       "latest": "1.9.1",
       "description": "Script Panel Plus adds custom navigation and organization to the script editor.",
@@ -932,6 +1180,18 @@
         "editor",
         "productivity",
         "scripts"
+      ]
+    },
+    "settings_menus": {
+      "latest": "1.9.0",
+      "description": "Settings and Menus provides persistent audio, video, input and accessibility preferences with menu scenes.",
+      "godot_versions": ">=4.5.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "ui",
+        "settings",
+        "accessibility"
       ]
     },
     "shift": {
@@ -1007,6 +1267,29 @@
         "multiplayer"
       ]
     },
+    "split_script_view": {
+      "latest": "0.1.0",
+      "description": "Split Script View places the script editor beside the 2D or 3D viewport in a resizable split.",
+      "godot_versions": ">=4.7.0 <=4.7.99",
+      "bridge_source": "asset_store",
+      "tags": [
+        "editor",
+        "gdscript",
+        "layout"
+      ]
+    },
+    "spring_visual_3d": {
+      "latest": "2.0.0",
+      "description": "SpringVisual3D deforms a procedural spring mesh using a vertex shader.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "3d",
+        "rendering",
+        "shader",
+        "mesh"
+      ]
+    },
     "sprouty_dialogs": {
       "latest": "1.3.1",
       "description": "Sprouty Dialogs authors branching conversations in a visual graph.",
@@ -1016,6 +1299,17 @@
         "narrative"
       ],
       "bridge_source": "asset_store"
+    },
+    "switch_manager": {
+      "latest": "2.1.0",
+      "description": "Switch Manager tracks one-time events such as encounters or branching dialogue choices.",
+      "godot_versions": ">=4.6.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "gameplay",
+        "events",
+        "state"
+      ]
     },
     "talo": {
       "latest": "1.4.0",
@@ -1027,6 +1321,18 @@
         "leaderboards"
       ],
       "bridge_source": "asset_store"
+    },
+    "tile_bit_tools": {
+      "latest": "1.1.0",
+      "description": "TileBitTools edits terrain bits in batches and applies reusable autotile templates.",
+      "godot_versions": ">=4.1.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "tilemap",
+        "terrain",
+        "2d"
+      ]
     },
     "tile_to_gridmap": {
       "latest": "1.1.0",
@@ -1052,6 +1358,29 @@
         "collision"
       ]
     },
+    "tilemap_layer_baker": {
+      "latest": "0.1.2",
+      "description": "TileMapLayer Baker renders static tile layers to PNG backgrounds and hides the original layers at runtime.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "2d",
+        "tilemap",
+        "optimization"
+      ]
+    },
+    "tileprops_plugin": {
+      "latest": "1.0.0",
+      "description": "TileProps adds resource-based custom tile properties including enum choices.",
+      "godot_versions": ">=4.5.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "tilemap",
+        "resources"
+      ]
+    },
     "tween_orchestrator": {
       "latest": "1.0.2",
       "description": "Tween Orchestrator coordinates reusable tween animations for Godot nodes.",
@@ -1061,6 +1390,39 @@
         "animation",
         "tween",
         "gameplay"
+      ]
+    },
+    "undo_redo_service": {
+      "latest": "1.1.0",
+      "description": "UndoRedo Service wraps the editor undo history for custom tooling through a GDScript singleton.",
+      "godot_versions": ">=4.5.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "editor",
+        "undo",
+        "tools"
+      ]
+    },
+    "virtual_joystick_cf": {
+      "latest": "2.0.0",
+      "description": "Virtual Joystick CF provides a configurable touch joystick with directional input helpers.",
+      "godot_versions": ">=4.5.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "ui",
+        "mobile",
+        "input"
+      ]
+    },
+    "visibility_collision_shape_editor": {
+      "latest": "1.0.2",
+      "description": "Visibility Collision Shape Editor toggles collision shape overlays by layer in the editor.",
+      "godot_versions": ">=4.3.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "physics",
+        "collision"
       ]
     },
     "vision_cone_2d": {
@@ -1094,6 +1456,40 @@
         "editor",
         "3d",
         "levels"
+      ]
+    },
+    "wall_sculpt": {
+      "latest": "1.3.0",
+      "description": "Wall Sculpt edits static meshes with brush tools in the Godot inspector.",
+      "godot_versions": ">=4.7.1 <=4.8.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "editor",
+        "3d",
+        "modeling"
+      ]
+    },
+    "web_export_guard": {
+      "latest": "0.1.1",
+      "description": "Web Export Guard checks the Web entry filename and companion WASM, JavaScript and PCK files.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "editor",
+        "web",
+        "export",
+        "validation"
+      ]
+    },
+    "whumpkit_lite": {
+      "latest": "2.0.0",
+      "description": "Whumpkit Lite provides seeded camera shake and short hit stops in 2D and 3D scenes.",
+      "godot_versions": ">=4.7.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "gameplay",
+        "camera",
+        "effects"
       ]
     },
     "world_brush": {
@@ -1131,6 +1527,28 @@
     }
   },
   "package_details": {
+    "active_ragdoll": {
+      "schema_version": 1,
+      "name": "active_ragdoll",
+      "description": "Active Ragdoll drives physical bones toward animated poses for impacts and recovery.",
+      "latest": "0.7.0",
+      "license": "MIT",
+      "homepage": "https://github.com/danilkhmyrov/godot-active-ragdoll",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5575,
+        "asset_url": "https://godotengine.org/asset-library/asset/5575"
+      },
+      "versions": {
+        "0.7.0": {
+          "download_url": "https://codeload.github.com/danilkhmyrov/godot-active-ragdoll/zip/385857bfcb208920ab4b091921253de62110d2b3",
+          "archive_sha256": "6f4c8adf90a5b1be12bee50d026289592e1fc9c36bb09f93a61d4aada33060c8",
+          "strip_single_root": true,
+          "subfolder": "addons/active_ragdoll",
+          "godot_version": ">=4.4.0 <5.0.0"
+        }
+      }
+    },
     "advanced_model_import": {
       "schema_version": 1,
       "name": "advanced_model_import",
@@ -1156,6 +1574,29 @@
         }
       },
       "store_url": "https://store.godotengine.org/asset/syvies/advanced-model-import/"
+    },
+    "animation_group": {
+      "schema_version": 1,
+      "name": "animation_group",
+      "description": "Animation Group organizes AnimationNodeBlendTree nodes into named groups.",
+      "latest": "1.2.0",
+      "license": "MIT",
+      "homepage": "https://github.com/mhyt-commits/animation-group",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5446,
+        "asset_url": "https://godotengine.org/asset-library/asset/5446"
+      },
+      "versions": {
+        "1.2.0": {
+          "download_url": "https://codeload.github.com/mhyt-commits/animation-group/zip/bbc25d84410df87b5dea66a97292dbf849162ecb",
+          "archive_sha256": "47ffe60880e1b8c330601728cc88ab79c36442ca41811f99c9f0574373eab426",
+          "strip_single_root": true,
+          "subfolder": "addons/animation_group",
+          "godot_version": ">=4.7.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
     },
     "anvil": {
       "schema_version": 1,
@@ -1324,6 +1765,28 @@
         }
       }
     },
+    "clog": {
+      "schema_version": 1,
+      "name": "clog",
+      "description": "CLog adds formatted logging, stack context and timers to GDScript.",
+      "latest": "1.3.0",
+      "license": "MIT",
+      "homepage": "https://github.com/anchork/CLog_for_Godot4",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4635,
+        "asset_url": "https://godotengine.org/asset-library/asset/4635"
+      },
+      "versions": {
+        "1.3.0": {
+          "download_url": "https://github.com/anchork/CLog_for_Godot4/releases/download/v1.3.0/clog-v1.3.0.zip",
+          "archive_sha256": "3a2b4ca7bb0e0859210e3eaf764935fa3f29426bcd9679f2a527d33687cdbb4f",
+          "strip_single_root": false,
+          "subfolder": "addons/clog",
+          "godot_version": ">=4.5.0 <5.0.0"
+        }
+      }
+    },
     "coldrock-marketingcamera": {
       "schema_version": 1,
       "name": "coldrock-marketingcamera",
@@ -1396,6 +1859,55 @@
         }
       }
     },
+    "copy_files_on_export": {
+      "schema_version": 1,
+      "name": "copy_files_on_export",
+      "description": "Copy Files On Export includes selected companion files and folders beside exported builds.",
+      "latest": "0.4.0",
+      "license": "MIT",
+      "homepage": "https://github.com/paskausks/gd-copy-files-on-export",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "copy-files-on-export",
+        "publisher": "rihards",
+        "release_id": 4347,
+        "store_url": "https://store.godotengine.org/asset/rihards/copy-files-on-export/"
+      },
+      "versions": {
+        "0.4.0": {
+          "download_url": "https://codeload.github.com/paskausks/gd-copy-files-on-export/zip/cc9ac7199c99f036edb1e75c86d83c4cc948f94b",
+          "archive_sha256": "817ad94032f8304b9f492b859093675190a5c3aa9521e66883c6e6388c9b4db7",
+          "strip_single_root": true,
+          "subfolder": "addons/copy_files_on_export",
+          "godot_version": ">=4.7.0 <=4.7.99",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/rihards/copy-files-on-export/"
+    },
+    "copy_scene_tree": {
+      "schema_version": 1,
+      "name": "copy_scene_tree",
+      "description": "Copy Scene Tree copies a selected node hierarchy to the clipboard as formatted text.",
+      "latest": "1.2.0",
+      "license": "MIT",
+      "homepage": "https://github.com/creative-banda/copy_scene_tree",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5351,
+        "asset_url": "https://godotengine.org/asset-library/asset/5351"
+      },
+      "versions": {
+        "1.2.0": {
+          "download_url": "https://codeload.github.com/creative-banda/copy_scene_tree/zip/8c8654afa35ee1e650e7d98bc89297b6b67dd1d4",
+          "archive_sha256": "9ded948e0fa7e562a84b50daaabf9a8259ccb349c68da8ea3d2b81230ce5f789",
+          "strip_single_root": true,
+          "subfolder": "addons/copy_scene_tree",
+          "godot_version": ">=4.0.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
     "cosmo_tree_gen": {
       "name": "cosmo_tree_gen",
       "schema_version": 1,
@@ -1420,6 +1932,31 @@
           "godot_version": ">=4.6.0 <5.0.0"
         }
       }
+    },
+    "crypt_props": {
+      "schema_version": 1,
+      "name": "crypt_props",
+      "description": "Crypt Props builds 34 procedural cemetery props with bundled materials and textures.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/lemonhall/godot-crypt-props",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "crypt-graveyard-props-kit",
+        "publisher": "lemonhall",
+        "release_id": 9813,
+        "store_url": "https://store.godotengine.org/asset/lemonhall/crypt-graveyard-props-kit/"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/lemonhall/godot-crypt-props/zip/a300c407e39cadb921a5546172897ed4a8dad22f",
+          "archive_sha256": "f0217563dfc50140e453f02c17087ec0824609db8a0e6821bf8a2ae9c856212d",
+          "strip_single_root": true,
+          "subfolder": "addons/crypt_props",
+          "godot_version": ">=4.7.2 <5.0.0"
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/lemonhall/crypt-graveyard-props-kit/"
     },
     "curve2collision": {
       "schema_version": 1,
@@ -1497,6 +2034,29 @@
       },
       "store_url": "https://store.godotengine.org/asset/cherttov/developer-game-console/"
     },
+    "diagnosticlist": {
+      "schema_version": 1,
+      "name": "diagnosticlist",
+      "description": "Diagnostic List gathers GDScript errors and warnings across a project using the language server.",
+      "latest": "1.1.1",
+      "license": "MIT",
+      "homepage": "https://github.com/mphe/godot-diagnostic-list",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2482,
+        "asset_url": "https://godotengine.org/asset-library/asset/2482"
+      },
+      "versions": {
+        "1.1.1": {
+          "download_url": "https://github.com/mphe/godot-diagnostic-list/releases/download/v1.1.1/godot-diagnostic-list-v1.1.1.zip",
+          "archive_sha256": "36d29119f0850b2eec63f40b492aa827cd79b7ea30bf38cbf21bdc9c56eb1239",
+          "strip_single_root": false,
+          "subfolder": "addons/diagnosticlist",
+          "godot_version": ">=4.2.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
     "dialogue_manager": {
       "name": "dialogue_manager",
       "schema_version": 1,
@@ -1522,6 +2082,31 @@
         }
       }
     },
+    "divisi": {
+      "schema_version": 1,
+      "name": "divisi",
+      "description": "Divisi coordinates beat signals, layered playback and bar-aligned transitions for game audio.",
+      "latest": "0.1.5",
+      "license": "MIT",
+      "homepage": "https://github.com/hyprtuna/divisi",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "divisi",
+        "publisher": "hyprtuna",
+        "release_id": 5682,
+        "store_url": "https://store.godotengine.org/asset/hyprtuna/divisi/"
+      },
+      "versions": {
+        "0.1.5": {
+          "download_url": "https://codeload.github.com/hyprtuna/divisi/zip/860b3ac8b76ae3d9494db3ef6c5582c753b04308",
+          "archive_sha256": "77d2f336efd12d924f940de32ef76404723bd51d8d126bdb8db9839a955a6c04",
+          "strip_single_root": true,
+          "subfolder": "addons/divisi",
+          "godot_version": ">=4.4.0 <5.0.0"
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/hyprtuna/divisi/"
+    },
     "dualgrid": {
       "schema_version": 1,
       "name": "dualgrid",
@@ -1546,6 +2131,29 @@
         }
       },
       "store_url": "https://store.godotengine.org/asset/exonfang/dual-grid/"
+    },
+    "easing_curve": {
+      "schema_version": 1,
+      "name": "easing_curve",
+      "description": "Easing Curve provides custom easing curves for tween interpolation.",
+      "latest": "1.0.8",
+      "license": "MIT",
+      "homepage": "https://github.com/BaconEggsRL/easing_curve",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4843,
+        "asset_url": "https://godotengine.org/asset-library/asset/4843"
+      },
+      "versions": {
+        "1.0.8": {
+          "download_url": "https://github.com/BaconEggsRL/easing_curve/releases/download/v1.0.8/easing_curve_v1.0.8.zip",
+          "archive_sha256": "d81b7a8e3874984cc7c3cd95e77626621827afe3405729fa084825c18d9c0ebc",
+          "strip_single_root": false,
+          "subfolder": "addons/easing_curve",
+          "godot_version": ">=4.4.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
     },
     "finite_state_machine": {
       "schema_version": 1,
@@ -1591,6 +2199,29 @@
           "strip_single_root": true,
           "subfolder": "addons/font_auto_size_labels",
           "godot_version": ">=4.6.0 <5.0.0"
+        }
+      }
+    },
+    "font_baker": {
+      "schema_version": 1,
+      "name": "font_baker",
+      "description": "Font Baker creates MSDF glyph caches from selected font files and character sets.",
+      "latest": "0.1.2",
+      "license": "MIT",
+      "homepage": "https://github.com/shiena/godot-font-baker",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4914,
+        "asset_url": "https://godotengine.org/asset-library/asset/4914"
+      },
+      "versions": {
+        "0.1.2": {
+          "download_url": "https://github.com/shiena/godot-font-baker/releases/download/v0.1.2/godot-font-baker-v0.1.2.zip",
+          "archive_sha256": "e9b97027abb2ae4e49b8938a6fd841407e60cabf13210787bd4784b97290871b",
+          "strip_single_root": true,
+          "subfolder": "addons/font_baker",
+          "godot_version": ">=4.1.0 <5.0.0",
+          "requires_editor": true
         }
       }
     },
@@ -1928,6 +2559,28 @@
         }
       }
     },
+    "grid_base_inventory_system": {
+      "schema_version": 1,
+      "name": "grid_base_inventory_system",
+      "description": "Grid Base Inventory System separates inventory models, item rules and grid views.",
+      "latest": "2.2.1",
+      "license": "MIT",
+      "homepage": "https://github.com/cabbage0211/grid-base-inventory-system",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4128,
+        "asset_url": "https://godotengine.org/asset-library/asset/4128"
+      },
+      "versions": {
+        "2.2.1": {
+          "download_url": "https://codeload.github.com/cabbage0211/grid-base-inventory-system/zip/901410fdfda00f8dfc536eeb52c4e07e288ec2c3",
+          "archive_sha256": "4f0d393002c3152e8b05c621317a003ede966b5285fa4b9dac5d8cfb7154a413",
+          "strip_single_root": true,
+          "subfolder": "addons/grid_base_inventory_system",
+          "godot_version": ">=4.0.0 <5.0.0"
+        }
+      }
+    },
     "guide": {
       "name": "guide",
       "schema_version": 1,
@@ -2021,6 +2674,28 @@
         }
       },
       "store_url": "https://store.godotengine.org/asset/hardpixel/infinite-grid/"
+    },
+    "input_controller": {
+      "schema_version": 1,
+      "name": "input_controller",
+      "description": "Input Controller distinguishes taps, double taps, presses and holds for input actions.",
+      "latest": "1.0.2",
+      "license": "MIT",
+      "homepage": "https://github.com/sscovil/godot-input-controller-addon",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2973,
+        "asset_url": "https://godotengine.org/asset-library/asset/2973"
+      },
+      "versions": {
+        "1.0.2": {
+          "download_url": "https://codeload.github.com/sscovil/godot-input-controller-addon/zip/fef097e4be65af3b64308be6390d815e505abb7a",
+          "archive_sha256": "1004bd764fdeb6da3d899fbe2ee53b3fb546fe18fc308277c7cfcea6f80064ba",
+          "strip_single_root": true,
+          "subfolder": "addons/input_controller",
+          "godot_version": ">=4.2.0 <5.0.0"
+        }
+      }
     },
     "input_helper": {
       "name": "input_helper",
@@ -2160,6 +2835,29 @@
         }
       }
     },
+    "layer_namer": {
+      "schema_version": 1,
+      "name": "layer_namer",
+      "description": "Layer Namer assigns readable names to collision and rendering layers.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/williamgcode/godot-layer-namer",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4865,
+        "asset_url": "https://godotengine.org/asset-library/asset/4865"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/williamgcode/godot-layer-namer/zip/38fe7e46ccdd26c33a3553550a6087e5aeb6093c",
+          "archive_sha256": "ab10ec2e1706e894f342ab41015087aa047925182bfecf4b24ef5f1168a5d494",
+          "strip_single_root": true,
+          "subfolder": "addons/layer_namer",
+          "godot_version": ">=4.5.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
     "lazy_list_box": {
       "schema_version": 1,
       "name": "lazy_list_box",
@@ -2204,6 +2902,28 @@
           "strip_single_root": true,
           "subfolder": "addons/level_block",
           "godot_version": ">=4.3.0 <5.0.0"
+        }
+      }
+    },
+    "light_sensor_3d": {
+      "schema_version": 1,
+      "name": "light_sensor_3d",
+      "description": "Light Sensor 3D measures light at a point by rendering a small surface through a viewport.",
+      "latest": "1.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/nanodeath/godot-light-sensor",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2410,
+        "asset_url": "https://godotengine.org/asset-library/asset/2410"
+      },
+      "versions": {
+        "1.1.0": {
+          "download_url": "https://codeload.github.com/nanodeath/godot-light-sensor/zip/a61df6b8c45f8923ff7280577d7af479c1350e7c",
+          "archive_sha256": "80214d4e7b7c8cf6185dc1ed72cba5917977e3adf7a3cf30802c2f368675bf89",
+          "strip_single_root": true,
+          "subfolder": "addons/light_sensor_3d",
+          "godot_version": ">=4.2.0 <5.0.0"
         }
       }
     },
@@ -2296,6 +3016,52 @@
           "strip_single_root": true,
           "subfolder": "addons/lite_terrain",
           "godot_version": ">=4.6.0 <5.0.0"
+        }
+      }
+    },
+    "location_graph_editor": {
+      "schema_version": 1,
+      "name": "location_graph_editor",
+      "description": "Location Graph Editor builds connected locations and transitions for narrative games.",
+      "latest": "1.0.3",
+      "license": "MIT",
+      "homepage": "https://github.com/pedlargames/location-graph-editor",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4444,
+        "asset_url": "https://godotengine.org/asset-library/asset/4444"
+      },
+      "versions": {
+        "1.0.3": {
+          "download_url": "https://codeload.github.com/pedlargames/location-graph-editor/zip/70285fa1133cdd88a36fd6896893faf29eccf23d",
+          "archive_sha256": "d9fba4afa0fe4bc31fe74f3df62188922b5c04e88efce461ff161e40b922f267",
+          "strip_single_root": true,
+          "subfolder": "addons/location_graph_editor",
+          "godot_version": ">=4.5.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
+    "locguard_lite": {
+      "schema_version": 1,
+      "name": "locguard_lite",
+      "description": "LocGuard Lite flags missing translation keys and empty translations in CSV-based projects.",
+      "latest": "1.0.2",
+      "license": "MIT",
+      "homepage": "https://github.com/leobaray/locguard-lite",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5378,
+        "asset_url": "https://godotengine.org/asset-library/asset/5378"
+      },
+      "versions": {
+        "1.0.2": {
+          "download_url": "https://codeload.github.com/leobaray/locguard-lite/zip/37fe538720f0852162ca234edc28cd8d88273ff7",
+          "archive_sha256": "7df0d5e9d7e0827edf4dfc6bc443a287605056844559feb7082a6a451259c4ad",
+          "strip_single_root": true,
+          "subfolder": "addons/locguard_lite",
+          "godot_version": ">=4.3.0 <5.0.0",
+          "requires_editor": true
         }
       }
     },
@@ -2537,6 +3303,31 @@
         }
       }
     },
+    "mqtt": {
+      "schema_version": 1,
+      "name": "mqtt",
+      "description": "MQTT Client implements MQTT 3.1.1 publish and subscribe over TCP or WebSocket in GDScript.",
+      "latest": "1.4.0",
+      "license": "MIT",
+      "homepage": "https://github.com/goatchurchprime/godot-mqtt",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "mqtt-client",
+        "publisher": "goatchurch",
+        "release_id": 6389,
+        "store_url": "https://store.godotengine.org/asset/goatchurch/mqtt-client/"
+      },
+      "versions": {
+        "1.4.0": {
+          "download_url": "https://codeload.github.com/goatchurchprime/godot-mqtt/zip/597a6ca5fc8c170471615ba5a1e4a434feddf205",
+          "archive_sha256": "7a7f28f8dfbfa152b51e319c5705a956ce82d7ba27a64b005892f5214d192225",
+          "strip_single_root": true,
+          "subfolder": "addons/mqtt",
+          "godot_version": ">=4.1.0 <5.0.0"
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/goatchurch/mqtt-client/"
+    },
     "multimesh_import": {
       "schema_version": 1,
       "name": "multimesh_import",
@@ -2562,6 +3353,29 @@
         }
       },
       "store_url": "https://store.godotengine.org/asset/1hue/multimesh-import/"
+    },
+    "nhb_functions_on_the_fly": {
+      "schema_version": 1,
+      "name": "nhb_functions_on_the_fly",
+      "description": "NHB Functions On The Fly inserts function stubs and variable accessors from the script editor.",
+      "latest": "1.0.4",
+      "license": "MIT",
+      "homepage": "https://github.com/nickhatboecker/nhb_functions_on_the_fly",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4230,
+        "asset_url": "https://godotengine.org/asset-library/asset/4230"
+      },
+      "versions": {
+        "1.0.4": {
+          "download_url": "https://codeload.github.com/nickhatboecker/nhb_functions_on_the_fly/zip/fc9e97e1539de17b95d25641ab8707bc50d37ef5",
+          "archive_sha256": "3fe32f32974b5f4e3526e83886914de589467c43e6b43b81f76120286fc3eb38",
+          "strip_single_root": true,
+          "subfolder": "addons/nhb_functions_on_the_fly",
+          "godot_version": ">=4.4.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
     },
     "nojoule-energy-shield": {
       "schema_version": 1,
@@ -2895,6 +3709,28 @@
         }
       }
     },
+    "radial_progress": {
+      "schema_version": 1,
+      "name": "radial_progress",
+      "description": "Radial Progress renders configurable circular progress indicators as a Control.",
+      "latest": "2.1.2",
+      "license": "MIT",
+      "homepage": "https://github.com/davetheoldcoder/godot-radial-progress-indicator",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2193,
+        "asset_url": "https://godotengine.org/asset-library/asset/2193"
+      },
+      "versions": {
+        "2.1.2": {
+          "download_url": "https://codeload.github.com/davetheoldcoder/godot-radial-progress-indicator/zip/b9a5263bd41c72cc396344a98a8f11a19e3312bb",
+          "archive_sha256": "9fc20f1fecdc046fdc4a8092f536823974b648574eac0a58993af30c5d44ab4e",
+          "strip_single_root": true,
+          "subfolder": "addons/radial_progress",
+          "godot_version": ">=4.0.0 <5.0.0"
+        }
+      }
+    },
     "raytraced_audio": {
       "name": "raytraced_audio",
       "schema_version": 1,
@@ -2993,6 +3829,31 @@
       },
       "store_url": "https://store.godotengine.org/asset/mszylkowski/richtext3d/"
     },
+    "riichi_mahjong": {
+      "schema_version": 1,
+      "name": "riichi_mahjong",
+      "description": "Riichi Mahjong calculates shanten, winning hands, waits, yaku and scores in GDScript.",
+      "latest": "0.2.1",
+      "license": "MIT",
+      "homepage": "https://github.com/kou050223/gdriichimahjong",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "gdriichimahjong",
+        "publisher": "kou050223",
+        "release_id": 9116,
+        "store_url": "https://store.godotengine.org/asset/kou050223/gdriichimahjong/"
+      },
+      "versions": {
+        "0.2.1": {
+          "download_url": "https://codeload.github.com/kou050223/gdriichimahjong/zip/78d22c898b45596c232fccc9ca2cfd63b73a54e0",
+          "archive_sha256": "b76653d8e099486d2c757fba94295e92a401db9bb5c51cbce82ee397ac3c9f33",
+          "strip_single_root": true,
+          "subfolder": "addons/riichi_mahjong",
+          "godot_version": ">=4.2.0 <5.0.0"
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/kou050223/gdriichimahjong/"
+    },
     "road-generator": {
       "name": "road-generator",
       "schema_version": 1,
@@ -3043,6 +3904,29 @@
         }
       },
       "store_url": "https://store.godotengine.org/asset/karrden/godot-save-shape-check/"
+    },
+    "save_value_viewer": {
+      "schema_version": 1,
+      "name": "save_value_viewer",
+      "description": "Save Value Viewer inspects ConfigFile and JSON values in a read-only editor tab.",
+      "latest": "0.1.10",
+      "license": "MIT",
+      "homepage": "https://github.com/onpont/save-value-viewer-addon",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5552,
+        "asset_url": "https://godotengine.org/asset-library/asset/5552"
+      },
+      "versions": {
+        "0.1.10": {
+          "download_url": "https://github.com/onpont/save-value-viewer-addon/releases/download/v0.1.10/save-value-viewer-0.1.10-library.zip",
+          "archive_sha256": "92a76bd41a1c5e64060c84b9f3bee243718b78b24774c452b0439ae9918fe93d",
+          "strip_single_root": false,
+          "subfolder": "addons/save_value_viewer",
+          "godot_version": ">=4.4.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
     },
     "scene_kit_2d": {
       "schema_version": 1,
@@ -3162,6 +4046,32 @@
         }
       }
     },
+    "script_dependency_inspector": {
+      "schema_version": 1,
+      "name": "script_dependency_inspector",
+      "description": "Script Dependency Inspector maps static script dependencies and exports project snapshots.",
+      "latest": "0.4.0",
+      "license": "MIT",
+      "homepage": "https://github.com/iananich/godot-project-tree",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "class-tree",
+        "publisher": "illia-ananich",
+        "release_id": 5609,
+        "store_url": "https://store.godotengine.org/asset/illia-ananich/class-tree/"
+      },
+      "versions": {
+        "0.4.0": {
+          "download_url": "https://codeload.github.com/iananich/godot-project-tree/zip/56f91d6d04d14f22024a750cb33e1058849e39a3",
+          "archive_sha256": "38dccbf53d2beab7e96eccba65fa55cd5cff613a3a00af63d9e6c92a94ad9635",
+          "strip_single_root": true,
+          "subfolder": "addons/script_dependency_inspector",
+          "godot_version": ">=4.3.0 <=4.7.99",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/illia-ananich/class-tree/"
+    },
     "script_panel_plus": {
       "schema_version": 1,
       "name": "script_panel_plus",
@@ -3181,6 +4091,29 @@
           "strip_single_root": true,
           "subfolder": "addons/script_panel_plus",
           "godot_version": ">=4.3.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
+    "settings_menus": {
+      "schema_version": 1,
+      "name": "settings_menus",
+      "description": "Settings and Menus provides persistent audio, video, input and accessibility preferences with menu scenes.",
+      "latest": "1.9.0",
+      "license": "MIT",
+      "homepage": "https://github.com/seloc0des/godot-settings-menus",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5346,
+        "asset_url": "https://godotengine.org/asset-library/asset/5346"
+      },
+      "versions": {
+        "1.9.0": {
+          "download_url": "https://codeload.github.com/seloc0des/godot-settings-menus/zip/ae448556b154a71ee63661fbca4141546db356d4",
+          "archive_sha256": "36e913ef8c7dbed5dcc13d990e17aa4d091b5e468f0d103ff4bddb1f22408a1d",
+          "strip_single_root": true,
+          "subfolder": "addons/settings_menus",
+          "godot_version": ">=4.5.0 <5.0.0",
           "requires_editor": true
         }
       }
@@ -3348,6 +4281,54 @@
         }
       }
     },
+    "split_script_view": {
+      "schema_version": 1,
+      "name": "split_script_view",
+      "description": "Split Script View places the script editor beside the 2D or 3D viewport in a resizable split.",
+      "latest": "0.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/tefdesign/godot-split-view",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "split-script-view",
+        "publisher": "tefdesign",
+        "release_id": 9244,
+        "store_url": "https://store.godotengine.org/asset/tefdesign/split-script-view/"
+      },
+      "versions": {
+        "0.1.0": {
+          "download_url": "https://codeload.github.com/tefdesign/godot-split-view/zip/9851a854205f521ce19e5c91302157dfcd131d26",
+          "archive_sha256": "8ec8d103bb742eedbddcdcc2897a9b0b822b93a0ecda0ea803e4e7997f02d8ed",
+          "strip_single_root": true,
+          "subfolder": "addons/split_script_view",
+          "godot_version": ">=4.7.0 <=4.7.99",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/tefdesign/split-script-view/"
+    },
+    "spring_visual_3d": {
+      "schema_version": 1,
+      "name": "spring_visual_3d",
+      "description": "SpringVisual3D deforms a procedural spring mesh using a vertex shader.",
+      "latest": "2.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/jdarc/springvisual3d",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5357,
+        "asset_url": "https://godotengine.org/asset-library/asset/5357"
+      },
+      "versions": {
+        "2.0.0": {
+          "download_url": "https://codeload.github.com/jdarc/springvisual3d/zip/2b8dec0237705aeef1f5e0f03b9d134d6046b1bf",
+          "archive_sha256": "bff378ce2dfbbd0b39e586b8ebe9c205b717dfdaa3ce7b9d4aa8eeb75193c1f4",
+          "strip_single_root": true,
+          "subfolder": "addons/spring_visual_3d",
+          "godot_version": ">=4.2.0 <5.0.0"
+        }
+      }
+    },
     "sprouty_dialogs": {
       "name": "sprouty_dialogs",
       "schema_version": 1,
@@ -3373,6 +4354,28 @@
         }
       }
     },
+    "switch_manager": {
+      "schema_version": 1,
+      "name": "switch_manager",
+      "description": "Switch Manager tracks one-time events such as encounters or branching dialogue choices.",
+      "latest": "2.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/alecsouthward/switch-manager",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2634,
+        "asset_url": "https://godotengine.org/asset-library/asset/2634"
+      },
+      "versions": {
+        "2.1.0": {
+          "download_url": "https://codeload.github.com/alecsouthward/switch-manager/zip/4c423d7db0c1e0566329ff82e6b2d4c910104255",
+          "archive_sha256": "986737f561f2313d7eba69266456b7b56adf3c6d7addee7be6636f1d2bb8aff8",
+          "strip_single_root": true,
+          "subfolder": "addons/switch_manager",
+          "godot_version": ">=4.6.0 <5.0.0"
+        }
+      }
+    },
     "talo": {
       "name": "talo",
       "schema_version": 1,
@@ -3395,6 +4398,29 @@
           "strip_single_root": true,
           "subfolder": "addons/talo",
           "godot_version": ">=4.7.0 <5.0.0"
+        }
+      }
+    },
+    "tile_bit_tools": {
+      "schema_version": 1,
+      "name": "tile_bit_tools",
+      "description": "TileBitTools edits terrain bits in batches and applies reusable autotile templates.",
+      "latest": "1.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/dandeliondino/tile_bit_tools",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 1757,
+        "asset_url": "https://godotengine.org/asset-library/asset/1757"
+      },
+      "versions": {
+        "1.1.0": {
+          "download_url": "https://codeload.github.com/dandeliondino/tile_bit_tools/zip/ce02df35d7afe5fd0dabbec1ed7927c01c55d5c9",
+          "archive_sha256": "029335a245f623cecddba6043a72b8988be26a748341431b31652c816206134f",
+          "strip_single_root": true,
+          "subfolder": "addons/tile_bit_tools",
+          "godot_version": ">=4.1.0 <5.0.0",
+          "requires_editor": true
         }
       }
     },
@@ -3447,6 +4473,52 @@
       },
       "store_url": "https://store.godotengine.org/asset/nickotato/tilemap-collision-baker/"
     },
+    "tilemap_layer_baker": {
+      "schema_version": 1,
+      "name": "tilemap_layer_baker",
+      "description": "TileMapLayer Baker renders static tile layers to PNG backgrounds and hides the original layers at runtime.",
+      "latest": "0.1.2",
+      "license": "MIT",
+      "homepage": "https://github.com/huluntuntao/tilemap_layer_baker",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5151,
+        "asset_url": "https://godotengine.org/asset-library/asset/5151"
+      },
+      "versions": {
+        "0.1.2": {
+          "download_url": "https://codeload.github.com/huluntuntao/tilemap_layer_baker/zip/c96939e0f2216217793a855e54202ecaeeedc953",
+          "archive_sha256": "2f10302a4e8f24dd67e0ad9829abda3980b88a631aa102eea7610fc8400c2d6d",
+          "strip_single_root": true,
+          "subfolder": "addons/tilemap_layer_baker",
+          "godot_version": ">=4.4.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
+    "tileprops_plugin": {
+      "schema_version": 1,
+      "name": "tileprops_plugin",
+      "description": "TileProps adds resource-based custom tile properties including enum choices.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/chrisseadon/godot-tileprops",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4636,
+        "asset_url": "https://godotengine.org/asset-library/asset/4636"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/chrisseadon/godot-tileprops/zip/9035e4ba60afa299338ed30ed7e1063d4e84cd1b",
+          "archive_sha256": "b47e357dabad20f70033ccca0f2d901a2e1ce0527487abeebeb9fe8482dd54c4",
+          "strip_single_root": true,
+          "subfolder": "addons/tileprops_plugin",
+          "godot_version": ">=4.5.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
     "tween_orchestrator": {
       "schema_version": 1,
       "name": "tween_orchestrator",
@@ -3471,6 +4543,77 @@
         }
       },
       "store_url": "https://store.godotengine.org/asset/darkalardev/tween-orchestrator/"
+    },
+    "undo_redo_service": {
+      "schema_version": 1,
+      "name": "undo_redo_service",
+      "description": "UndoRedo Service wraps the editor undo history for custom tooling through a GDScript singleton.",
+      "latest": "1.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/comfymitten/undo-redo-service",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "undoredoservice",
+        "publisher": "comfymitten",
+        "release_id": 5465,
+        "store_url": "https://store.godotengine.org/asset/comfymitten/undoredoservice/"
+      },
+      "versions": {
+        "1.1.0": {
+          "download_url": "https://codeload.github.com/comfymitten/undo-redo-service/zip/0cc65f44c64d6418b7d6a90f6041bf7b3e2435ff",
+          "archive_sha256": "a16e6030a4db1be808f115494fa4369caaf5653171eceae082849cea70c27203",
+          "strip_single_root": true,
+          "subfolder": "addons/undo_redo_service",
+          "godot_version": ">=4.5.0 <5.0.0",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/comfymitten/undoredoservice/"
+    },
+    "virtual_joystick_cf": {
+      "schema_version": 1,
+      "name": "virtual_joystick_cf",
+      "description": "Virtual Joystick CF provides a configurable touch joystick with directional input helpers.",
+      "latest": "2.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/cfstudiosdev/virtual_joystick_cf",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4891,
+        "asset_url": "https://godotengine.org/asset-library/asset/4891"
+      },
+      "versions": {
+        "2.0.0": {
+          "download_url": "https://codeload.github.com/cfstudiosdev/virtual_joystick_cf/zip/381e19ac07678deea178ea55b40189890d82ccc0",
+          "archive_sha256": "29eaef45ab4c281cdd71f42aa032cbce83bd4d8e5cf97fc4c9b25670ac0f03f4",
+          "strip_single_root": true,
+          "subfolder": "addons/virtual_joystick_cf",
+          "godot_version": ">=4.5.0 <5.0.0"
+        }
+      }
+    },
+    "visibility_collision_shape_editor": {
+      "schema_version": 1,
+      "name": "visibility_collision_shape_editor",
+      "description": "Visibility Collision Shape Editor toggles collision shape overlays by layer in the editor.",
+      "latest": "1.0.2",
+      "license": "MIT",
+      "homepage": "https://github.com/pattyhoswell/visibility-collision-shape-editor",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3516,
+        "asset_url": "https://godotengine.org/asset-library/asset/3516"
+      },
+      "versions": {
+        "1.0.2": {
+          "download_url": "https://codeload.github.com/pattyhoswell/visibility-collision-shape-editor/zip/efae8a47c492afd7039ceda48a5024be0e1ab547",
+          "archive_sha256": "1c9e27f4df6220673e25c47612076b216fdc172070b6298077702d00380674cf",
+          "strip_single_root": true,
+          "subfolder": "addons/visibility_collision_shape_editor",
+          "godot_version": ">=4.3.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
     },
     "vision_cone_2d": {
       "name": "vision_cone_2d",
@@ -3541,6 +4684,80 @@
         }
       },
       "store_url": "https://store.godotengine.org/asset/nikolatec/voxigen-level-importer/"
+    },
+    "wall_sculpt": {
+      "schema_version": 1,
+      "name": "wall_sculpt",
+      "description": "Wall Sculpt edits static meshes with brush tools in the Godot inspector.",
+      "latest": "1.3.0",
+      "license": "MIT",
+      "homepage": "https://github.com/shadialsahli/godot-wall-sculpt",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "wall-sculpt",
+        "publisher": "alsahly",
+        "release_id": 10441,
+        "store_url": "https://store.godotengine.org/asset/alsahly/wall-sculpt/"
+      },
+      "versions": {
+        "1.3.0": {
+          "download_url": "https://codeload.github.com/shadialsahli/godot-wall-sculpt/zip/27e03a208d9c609b79562c73ef2530f14911d0eb",
+          "archive_sha256": "3cc0bc65560c944f9c82ed5f438a6c0b7c190d359dbfcd2959d125d055432a50",
+          "strip_single_root": true,
+          "subfolder": "addons/wall_sculpt",
+          "godot_version": ">=4.7.1 <=4.8.0",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/alsahly/wall-sculpt/"
+    },
+    "web_export_guard": {
+      "schema_version": 1,
+      "name": "web_export_guard",
+      "description": "Web Export Guard checks the Web entry filename and companion WASM, JavaScript and PCK files.",
+      "latest": "0.1.1",
+      "license": "MIT",
+      "homepage": "https://github.com/bhs1983/web-export-guard",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "web-export-guard",
+        "publisher": "brandon-smith",
+        "release_id": 5552,
+        "store_url": "https://store.godotengine.org/asset/brandon-smith/web-export-guard/"
+      },
+      "versions": {
+        "0.1.1": {
+          "download_url": "https://codeload.github.com/bhs1983/web-export-guard/zip/c9195a9b6c0cfaa055f6e99f31bebb8a7bdae860",
+          "archive_sha256": "927d2da65b4a9d57522106a7303282dabca2a29544b49388a3919aeb976eda0b",
+          "strip_single_root": true,
+          "subfolder": "addons/web_export_guard",
+          "godot_version": ">=4.0.0 <5.0.0",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/brandon-smith/web-export-guard/"
+    },
+    "whumpkit_lite": {
+      "schema_version": 1,
+      "name": "whumpkit_lite",
+      "description": "Whumpkit Lite provides seeded camera shake and short hit stops in 2D and 3D scenes.",
+      "latest": "2.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/pnscripts/godot-whumpkit-lite",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5526,
+        "asset_url": "https://godotengine.org/asset-library/asset/5526"
+      },
+      "versions": {
+        "2.0.0": {
+          "download_url": "https://codeload.github.com/pnscripts/godot-whumpkit-lite/zip/b3dedb52558904d055d74c685660c7a92592d45d",
+          "archive_sha256": "8577fe3d90b080c94faf7a746c3b04be03629ab956df802a6c0b14b50140155b",
+          "strip_single_root": true,
+          "subfolder": "addons/whumpkit_lite",
+          "godot_version": ">=4.7.0 <5.0.0"
+        }
+      }
     },
     "world_brush": {
       "schema_version": 1,
