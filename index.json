@@ -1,7 +1,7 @@
 {
   "index_version": 1,
   "name": "gdpm-registry",
-  "generated_at": "2026-12-31T11:17:51Z",
+  "generated_at": "2026-12-31T12:03:29Z",
   "layout": "inline",
   "packages": {
     "2d_shapes": {
@@ -92,6 +92,18 @@
         "editor",
         "animation",
         "curves"
+      ]
+    },
+    "animated_sprite2d_merger": {
+      "latest": "1.0.0",
+      "description": "Combine animations from selected AnimatedSprite2D nodes in a new node and rename duplicate animations.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "2d",
+        "animation",
+        "sprites"
       ]
     },
     "animation_group": {
@@ -1321,6 +1333,18 @@
         "combat"
       ]
     },
+    "hex_grid": {
+      "latest": "1.0.1",
+      "description": "Store hexagonal tiles, convert coordinates and find paths with breadth-first search, Dijkstra or A*.",
+      "godot_versions": ">=4.5.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "grid",
+        "pathfinding",
+        "strategy"
+      ]
+    },
     "hexagon_tilemaplayer": {
       "latest": "2.6.0",
       "description": "Hexagon TileMapLayer adds cube coordinates and A* navigation to hex grids.",
@@ -1802,6 +1826,18 @@
         "importer"
       ]
     },
+    "nested_inventories": {
+      "latest": "1.0.1",
+      "description": "Build nested inventories with irregular slots, item rotation, stacking and drag-and-drop controls.",
+      "godot_versions": ">=4.5.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "inventory",
+        "ui",
+        "gameplay"
+      ]
+    },
     "nexus_forge": {
       "latest": "1.0.3",
       "description": "Nexus Forge manages modular game data for characters, items and dialogue using signals.",
@@ -1911,6 +1947,18 @@
         "library",
         "screenshots",
         "viewport"
+      ]
+    },
+    "parallax_node": {
+      "latest": "0.0.4",
+      "description": "Move a 2D node relative to the active camera with independent horizontal and vertical parallax factors.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "2d",
+        "camera",
+        "parallax"
       ]
     },
     "perspective_quads": {
@@ -3438,6 +3486,29 @@
           "archive_sha256": "fb06efa78cc36f7fd79e8722c7887e7675aeb22b6a4b7bdebecc6f16893e2d6a",
           "strip_single_root": true,
           "subfolder": "addons/anim_track_converter",
+          "godot_version": ">=4.2.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
+    "animated_sprite2d_merger": {
+      "schema_version": 1,
+      "name": "animated_sprite2d_merger",
+      "description": "Combine animations from selected AnimatedSprite2D nodes in a new node and rename duplicate animations.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/umutfarukdilli/animated_sprite2d_merger",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4231,
+        "asset_url": "https://godotengine.org/asset-library/asset/4231"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/umutfarukdilli/animated_sprite2d_merger/zip/e1d9ab81d8049ef05fea1b8aa9223ca16942365a",
+          "archive_sha256": "944969cd1af7b54d4d39885e7c35fb66b5ba3f01c45f5c669e174ebe00c72eb1",
+          "strip_single_root": true,
+          "subfolder": "addons/animated_sprite2d_merger",
           "godot_version": ">=4.2.0 <5.0.0",
           "requires_editor": true
         }
@@ -6034,6 +6105,28 @@
         }
       }
     },
+    "hex_grid": {
+      "schema_version": 1,
+      "name": "hex_grid",
+      "description": "Store hexagonal tiles, convert coordinates and find paths with breadth-first search, Dijkstra or A*.",
+      "latest": "1.0.1",
+      "license": "MIT",
+      "homepage": "https://github.com/david-bambi/godot-hexgrid",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5586,
+        "asset_url": "https://godotengine.org/asset-library/asset/5586"
+      },
+      "versions": {
+        "1.0.1": {
+          "download_url": "https://codeload.github.com/david-bambi/godot-hexgrid/zip/fb0e464665f7ec861ad5d42e642ef4e74ef08232",
+          "archive_sha256": "0f3010f99617e5c7b4259926e29a110ed8d071ce9679b3573269366809aba3cc",
+          "strip_single_root": true,
+          "subfolder": "addons/hex_grid",
+          "godot_version": ">=4.5.0 <5.0.0"
+        }
+      }
+    },
     "hexagon_tilemaplayer": {
       "schema_version": 1,
       "name": "hexagon_tilemaplayer",
@@ -7058,6 +7151,29 @@
       },
       "store_url": "https://store.godotengine.org/asset/1hue/multimesh-import/"
     },
+    "nested_inventories": {
+      "schema_version": 1,
+      "name": "nested_inventories",
+      "description": "Build nested inventories with irregular slots, item rotation, stacking and drag-and-drop controls.",
+      "latest": "1.0.1",
+      "license": "MIT",
+      "homepage": "https://github.com/cookiecherith0969/nestedinventories",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4628,
+        "asset_url": "https://godotengine.org/asset-library/asset/4628"
+      },
+      "versions": {
+        "1.0.1": {
+          "download_url": "https://codeload.github.com/cookiecherith0969/nestedinventories/zip/62ee2d00cacf6a17f5c5136fd1787cc8a166fad1",
+          "archive_sha256": "770205bf3c2609998520cfd57a9a23d4a4729b341754462a07d8ecc5c284e4b0",
+          "strip_single_root": true,
+          "subfolder": "addons/nested_inventories",
+          "godot_version": ">=4.5.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
     "nexus_forge": {
       "schema_version": 1,
       "name": "nexus_forge",
@@ -7289,6 +7405,28 @@
           "strip_single_root": true,
           "subfolder": "addons/papershot",
           "godot_version": ">=4.3.0 <5.0.0"
+        }
+      }
+    },
+    "parallax_node": {
+      "schema_version": 1,
+      "name": "parallax_node",
+      "description": "Move a 2D node relative to the active camera with independent horizontal and vertical parallax factors.",
+      "latest": "0.0.4",
+      "license": "Unlicense",
+      "homepage": "https://github.com/midnightbloxxer/parallax-node",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 1997,
+        "asset_url": "https://godotengine.org/asset-library/asset/1997"
+      },
+      "versions": {
+        "0.0.4": {
+          "download_url": "https://codeload.github.com/midnightbloxxer/parallax-node/zip/42062b86f346464e41136632b85854821ccc0aff",
+          "archive_sha256": "755fb58dc5b4297c201b722d4dd75c0d8a53bfe6824a7c969269745aaafcd232",
+          "strip_single_root": true,
+          "subfolder": "addons/parallax_node",
+          "godot_version": ">=4.2.0 <5.0.0"
         }
       }
     },
