@@ -1,7 +1,7 @@
 {
   "index_version": 1,
   "name": "gdpm-registry",
-  "generated_at": "2026-12-31T10:18:58Z",
+  "generated_at": "2026-12-31T11:17:51Z",
   "layout": "inline",
   "packages": {
     "2d_shapes": {
@@ -270,6 +270,17 @@
         "physics",
         "water",
         "3d"
+      ]
+    },
+    "button-audio-player": {
+      "latest": "1.0.1",
+      "description": "Assign separate audio streams to button presses, toggles, pointer and focus events.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "ui",
+        "audio"
       ]
     },
     "card-framework": {
@@ -679,6 +690,17 @@
         "docking"
       ]
     },
+    "double_shift_quick_open": {
+      "latest": "1.0.1",
+      "description": "Double-tap Shift to find and open scenes, scripts and resources from the editor.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "editor",
+        "navigation",
+        "shortcuts"
+      ]
+    },
     "draw3d": {
       "latest": "2.0.0",
       "description": "Draw3D displays simple wireframe primitives for spatial debugging.",
@@ -832,6 +854,17 @@
       "tags": [
         "gameplay",
         "state-machine"
+      ]
+    },
+    "flex_container": {
+      "latest": "1.1.0",
+      "description": "Arrange controls in rows or columns with wrapping, adjustable gaps, margins and reverse filling.",
+      "godot_versions": ">=4.6.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "ui",
+        "layout"
       ]
     },
     "floatable_body": {
@@ -1869,6 +1902,17 @@
         "architecture"
       ]
     },
+    "papershot": {
+      "latest": "1.1.0",
+      "description": "Capture a viewport to timestamped PNG or JPEG files by method call or shortcut.",
+      "godot_versions": ">=4.3.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "screenshots",
+        "viewport"
+      ]
+    },
     "perspective_quads": {
       "latest": "1.0.1",
       "description": "Perspective Quads maps sprites onto convex quadrilaterals for four-point perspective effects.",
@@ -2591,6 +2635,18 @@
         "nodes"
       ]
     },
+    "simple_health_bar": {
+      "latest": "1.0.0",
+      "description": "Show current health and a delayed damage indicator in a reusable progress bar scene.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "ui",
+        "2d",
+        "health"
+      ]
+    },
     "simple_multimesh": {
       "latest": "1.0.0",
       "description": "Manage 2D and 3D MultiMesh instances through dedicated scene nodes.",
@@ -2611,6 +2667,18 @@
         "vegetation"
       ],
       "bridge_source": "asset_store"
+    },
+    "sk_fly_camera": {
+      "latest": "0.1.0",
+      "description": "Navigate a 3D scene at runtime with a configurable fly camera and optional collision handling.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "3d",
+        "camera",
+        "prototyping"
+      ]
     },
     "sky_3d": {
       "latest": "2.1.0",
@@ -3748,6 +3816,28 @@
       },
       "store_url": "https://store.godotengine.org/asset/valeriex/bounded-buoyancy/"
     },
+    "button-audio-player": {
+      "schema_version": 1,
+      "name": "button-audio-player",
+      "description": "Assign separate audio streams to button presses, toggles, pointer and focus events.",
+      "latest": "1.0.1",
+      "license": "MIT",
+      "homepage": "https://github.com/xisage/godot-button-audio-player",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4277,
+        "asset_url": "https://godotengine.org/asset-library/asset/4277"
+      },
+      "versions": {
+        "1.0.1": {
+          "download_url": "https://codeload.github.com/xisage/godot-button-audio-player/zip/c4a819e0fc5d02b99dc143a7a070e425efdfa1a1",
+          "archive_sha256": "1e6ecfe1df392285c4c136d41b8338a8205db97721c9273b45e43dafff2b7750",
+          "strip_single_root": true,
+          "subfolder": "addons/button-audio-player",
+          "godot_version": ">=4.0.0 <5.0.0"
+        }
+      }
+    },
     "card-framework": {
       "schema_version": 1,
       "name": "card-framework",
@@ -4625,6 +4715,32 @@
       },
       "store_url": "https://store.godotengine.org/asset/gilzoide/dockable-container/"
     },
+    "double_shift_quick_open": {
+      "schema_version": 1,
+      "name": "double_shift_quick_open",
+      "description": "Double-tap Shift to find and open scenes, scripts and resources from the editor.",
+      "latest": "1.0.1",
+      "license": "MIT",
+      "homepage": "https://github.com/opensourceame/godot-double-shift-plugin",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "double-shift-quick-open",
+        "publisher": "the-vervet-machine",
+        "release_id": 8429,
+        "store_url": "https://store.godotengine.org/asset/the-vervet-machine/double-shift-quick-open/"
+      },
+      "versions": {
+        "1.0.1": {
+          "download_url": "https://codeload.github.com/opensourceame/godot-double-shift-plugin/zip/b92e866355670e3dbb9b2a7b06b2619bcf060c8e",
+          "archive_sha256": "b8102750733080e0b39b71125fdabc0a14573362947c8d4aaaffb2130febbe8c",
+          "strip_single_root": true,
+          "subfolder": "addons/double_shift_quick_open",
+          "godot_version": ">=4.4.0 <5.0.0",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/the-vervet-machine/double-shift-quick-open/"
+    },
     "draw3d": {
       "schema_version": 1,
       "name": "draw3d",
@@ -4942,6 +5058,28 @@
         }
       },
       "store_url": "https://store.godotengine.org/asset/iamyoki/finite-state-machine/"
+    },
+    "flex_container": {
+      "schema_version": 1,
+      "name": "flex_container",
+      "description": "Arrange controls in rows or columns with wrapping, adjustable gaps, margins and reverse filling.",
+      "latest": "1.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/lefrec/flexcontainer",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5069,
+        "asset_url": "https://godotengine.org/asset-library/asset/5069"
+      },
+      "versions": {
+        "1.1.0": {
+          "download_url": "https://codeload.github.com/lefrec/flexcontainer/zip/43d2d4f8a759a6848f6d07859aadd23fff525579",
+          "archive_sha256": "c67073ba710b2660fe1327aa1a415ce6749eaaebd7aebe53b2b54e405b256d5f",
+          "strip_single_root": true,
+          "subfolder": "addons/flex_container",
+          "godot_version": ">=4.6.0 <5.0.0"
+        }
+      }
     },
     "floatable_body": {
       "schema_version": 1,
@@ -7132,6 +7270,28 @@
         }
       }
     },
+    "papershot": {
+      "schema_version": 1,
+      "name": "papershot",
+      "description": "Capture a viewport to timestamped PNG or JPEG files by method call or shortcut.",
+      "latest": "1.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/anniryynanen/papershot",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3180,
+        "asset_url": "https://godotengine.org/asset-library/asset/3180"
+      },
+      "versions": {
+        "1.1.0": {
+          "download_url": "https://codeload.github.com/anniryynanen/papershot/zip/6bec788fd17ce92486f281676ebb9dc9f1d8ccb3",
+          "archive_sha256": "5de015307f357f37c1515f75c18223aa990a7d7e8e44aca651cda1c7f9a37639",
+          "strip_single_root": true,
+          "subfolder": "addons/papershot",
+          "godot_version": ">=4.3.0 <5.0.0"
+        }
+      }
+    },
     "perspective_quads": {
       "schema_version": 1,
       "name": "perspective_quads",
@@ -8675,6 +8835,28 @@
         }
       }
     },
+    "simple_health_bar": {
+      "schema_version": 1,
+      "name": "simple_health_bar",
+      "description": "Show current health and a delayed damage indicator in a reusable progress bar scene.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/kakaoiscocoa/simplehealthbar",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3791,
+        "asset_url": "https://godotengine.org/asset-library/asset/3791"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/kakaoiscocoa/simplehealthbar/zip/3ed7e5a3acea4bf89ee9cb64b09908c7decc1aeb",
+          "archive_sha256": "6ee7ce3f8fe605b9170fd509a41b9323ae7e4b78f74632f590c2d3f802b38cca",
+          "strip_single_root": true,
+          "subfolder": "addons/simple_health_bar",
+          "godot_version": ">=4.4.0 <5.0.0"
+        }
+      }
+    },
     "simple_multimesh": {
       "schema_version": 1,
       "name": "simple_multimesh",
@@ -8719,6 +8901,28 @@
           "strip_single_root": true,
           "subfolder": "addons/simplegrasstextured",
           "godot_version": ">=4.0.0 <5.0.0"
+        }
+      }
+    },
+    "sk_fly_camera": {
+      "schema_version": 1,
+      "name": "sk_fly_camera",
+      "description": "Navigate a 3D scene at runtime with a configurable fly camera and optional collision handling.",
+      "latest": "0.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/skaruts/fly_camera_addon",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4138,
+        "asset_url": "https://godotengine.org/asset-library/asset/4138"
+      },
+      "versions": {
+        "0.1.0": {
+          "download_url": "https://codeload.github.com/skaruts/fly_camera_addon/zip/3edfff3f3039981c288333c05bc06635fd4a3195",
+          "archive_sha256": "341489bb40ca984212f2ccc514b8524edac89396ead432006284dc1b2150486d",
+          "strip_single_root": true,
+          "subfolder": "addons/sk_fly_camera",
+          "godot_version": ">=4.4.0 <5.0.0"
         }
       }
     },
