@@ -1,9 +1,20 @@
 {
   "index_version": 1,
   "name": "gdpm-registry",
-  "generated_at": "2026-12-31T08:01:37Z",
+  "generated_at": "2026-12-31T08:12:37Z",
   "layout": "inline",
   "packages": {
+    "advanced_model_import": {
+      "latest": "0.2.1",
+      "description": "Advanced Model Import extracts meshes and materials and replaces materials in batches.",
+      "godot_versions": ">=4.6.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "editor",
+        "3d",
+        "importer"
+      ]
+    },
     "anvil": {
       "latest": "5.0.0",
       "description": "Anvil generates GDScript and C# constants for project groups, input actions and other named settings.",
@@ -58,6 +69,42 @@
         "3d"
       ]
     },
+    "card-framework": {
+      "latest": "1.4.0",
+      "description": "Card Framework supplies reusable 2D cards, containers and drop zones for card games.",
+      "godot_versions": ">=4.6.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "2d",
+        "cards",
+        "gameplay"
+      ]
+    },
+    "card_3d": {
+      "latest": "4.0.0",
+      "description": "Card3D manages 3D cards, hands and piles with drag and drop. No editor plugin is needed.",
+      "godot_versions": ">=4.7.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "3d",
+        "cards",
+        "gameplay"
+      ]
+    },
+    "coldrock-marketingcamera": {
+      "latest": "2610.1.0",
+      "description": "MarketingCamera adds free cameras for framing screenshots in 2D and 3D scenes.",
+      "godot_versions": ">=4.6.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "library",
+        "3d",
+        "camera",
+        "capture"
+      ]
+    },
     "collapsible_container": {
       "latest": "1.2.0",
       "description": "CollapsibleContainer adds expandable sections to Godot interfaces.",
@@ -87,6 +134,17 @@
         "procedural"
       ],
       "bridge_source": "asset_store"
+    },
+    "curve2collision": {
+      "latest": "1.0.0",
+      "description": "Curve2Collision generates thick CollisionPolygon2D shapes that follow a Path2D curve.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "editor",
+        "2d",
+        "collision"
+      ]
     },
     "debug_menu": {
       "latest": "1.3.0",
@@ -261,6 +319,18 @@
         "testing"
       ]
     },
+    "godot_scml_importer": {
+      "latest": "1.0.5",
+      "description": "SCML Importer converts Spriter SCML projects to Godot scenes and animations.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "importer",
+        "animation",
+        "2d"
+      ]
+    },
     "godot_state_charts": {
       "latest": "0.22.5",
       "description": "Godot State Charts models hierarchical states and event-driven transitions.",
@@ -280,6 +350,17 @@
         "3d",
         "modeling",
         "level-design"
+      ]
+    },
+    "gpu_texture_painter": {
+      "latest": "1.4.0",
+      "description": "GPU Texture Painter paints directly onto mesh textures for drawing and surface effects.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "3d",
+        "rendering",
+        "painting"
       ]
     },
     "guide": {
@@ -315,6 +396,18 @@
         "tilemap"
       ]
     },
+    "infinite_grid": {
+      "latest": "1.1.0",
+      "description": "Infinite Grid provides reusable 2D and 3D grid scenes for world-space guides.",
+      "godot_versions": ">=4.6.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "library",
+        "2d",
+        "3d",
+        "grid"
+      ]
+    },
     "input_helper": {
       "latest": "4.8.0",
       "description": "Input Helper detects device changes and remaps input actions.",
@@ -325,6 +418,17 @@
       ],
       "bridge_source": "asset_store"
     },
+    "input_prompts": {
+      "latest": "2.3.0",
+      "description": "Input Prompts displays action hints for keyboard, mouse and controllers using Kenney CC0 prompt icons.",
+      "godot_versions": ">=4.1.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "ui",
+        "input",
+        "controllers"
+      ]
+    },
     "instance_log": {
       "latest": "1.0.0",
       "description": "Instance Log distinguishes messages from multiple concurrent game instances in the Godot editor.",
@@ -334,6 +438,17 @@
         "debug",
         "logs",
         "multiplayer"
+      ]
+    },
+    "inventory_lite": {
+      "latest": "1.4.5",
+      "description": "Inventory Lite manages item slots, stacking and queries within a single inventory.",
+      "godot_versions": ">=4.5.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "inventory",
+        "gameplay",
+        "items"
       ]
     },
     "juicee": {
@@ -357,6 +472,17 @@
       ],
       "bridge_source": "assetlib"
     },
+    "lazy_list_box": {
+      "latest": "3.2.0",
+      "description": "LazyListBox displays large scrollable lists by reusing visible item controls.",
+      "godot_versions": ">=4.5.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "library",
+        "ui",
+        "lists"
+      ]
+    },
     "level_block": {
       "latest": "3.0.3",
       "description": "Level Block builds grid-based 3D levels for dungeon crawlers.",
@@ -366,6 +492,17 @@
         "level-design"
       ],
       "bridge_source": "assetlib"
+    },
+    "lightmap_probe_grid": {
+      "latest": "2.2.1",
+      "description": "Lightmap Probe Grid places grids of light probes and trims probes outside the desired volume.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "lighting",
+        "3d"
+      ]
     },
     "limbo_console": {
       "latest": "0.9.0",
@@ -387,6 +524,17 @@
       ],
       "bridge_source": "asset_store"
     },
+    "lite_terrain": {
+      "latest": "2.0.0",
+      "description": "Lite Terrain builds seed-based terrain chunks with streaming and level of detail for mobile projects.",
+      "godot_versions": ">=4.6.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "3d",
+        "terrain",
+        "procedural"
+      ]
+    },
     "log": {
       "latest": "0.3.1",
       "description": "Log.gd formats GDScript log messages with colors and source context.",
@@ -396,6 +544,17 @@
         "logging"
       ],
       "bridge_source": "asset_store"
+    },
+    "lorehub_dialogue": {
+      "latest": "0.3.1",
+      "description": "LoreHub Dialogue Player plays exported branching dialogue and Open Story Format files.",
+      "godot_versions": ">=4.3.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "dialogue",
+        "narrative",
+        "json"
+      ]
     },
     "lospec_palette_importer": {
       "latest": "1.0.0",
@@ -441,6 +600,17 @@
         "ui"
       ]
     },
+    "maaacks_ui_sound_controller": {
+      "latest": "1.8.0",
+      "description": "Maaack's UI Sound Controller attaches audio feedback to buttons, sliders and other controls.",
+      "godot_versions": ">=4.3.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "ui",
+        "audio",
+        "controls"
+      ]
+    },
     "markdownlabel": {
       "latest": "1.4.0",
       "description": "MarkdownLabel renders Markdown in a Godot RichTextLabel.",
@@ -451,6 +621,17 @@
       ],
       "bridge_source": "assetlib"
     },
+    "mesh_to_scene": {
+      "latest": "2.0.0",
+      "description": "Mesh to Scene converts model folders into Godot scenes with collision shapes and GridMap mesh libraries.",
+      "godot_versions": ">=4.3.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "editor",
+        "3d",
+        "importer"
+      ]
+    },
     "monitor_overlay": {
       "latest": "1.1.0",
       "description": "Monitor Overlay displays live performance counters in the game window.",
@@ -460,6 +641,41 @@
         "performance"
       ],
       "bridge_source": "assetlib"
+    },
+    "multimesh_import": {
+      "latest": "1.1.0",
+      "description": "MultiMesh Import builds MultiMesh instances when importing glTF scenes with repeated models.",
+      "godot_versions": ">=4.5.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "editor",
+        "3d",
+        "gltf",
+        "importer"
+      ]
+    },
+    "nojoule-energy-shield": {
+      "latest": "1.1.0",
+      "description": "Energy Shield provides planar and spherical energy shield scenes with shader effects.",
+      "godot_versions": ">=4.5.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "library",
+        "3d",
+        "shaders",
+        "effects"
+      ]
+    },
+    "object_state_machine": {
+      "latest": "1.0.0",
+      "description": "Object State Machine coordinates object-based states from a single scene node.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "gameplay",
+        "state-machine",
+        "architecture"
+      ]
     },
     "perspective_quads": {
       "latest": "1.0.1",
@@ -482,6 +698,28 @@
         "3d"
       ],
       "bridge_source": "asset_store"
+    },
+    "polyrinthe": {
+      "latest": "1.3.0",
+      "description": "Polyrinthe generates 3D mazes and visualizes room connections.",
+      "godot_versions": ">=4.1.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "3d",
+        "procedural",
+        "maze"
+      ]
+    },
+    "procedural_textures": {
+      "latest": "0.94.0",
+      "description": "Procedural Textures builds seamless textures with a visual editor in Godot.",
+      "godot_versions": ">=4.3.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "textures",
+        "procedural"
+      ]
     },
     "project-time-tracker": {
       "latest": "3.0.1",
@@ -546,6 +784,17 @@
         "editor"
       ]
     },
+    "quick_layout_changer": {
+      "latest": "1.3.0",
+      "description": "Quick Layout Changer switches saved editor layouts from the toolbar.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "layout",
+        "productivity"
+      ]
+    },
     "quill-ide": {
       "latest": "4.0.0",
       "description": "Quill IDE adds tabs, navigation and a code outline to the script editor.",
@@ -577,6 +826,17 @@
         "replay"
       ]
     },
+    "resource_remaps": {
+      "latest": "1.1.4",
+      "description": "Resource Remaps selects alternative resources by feature tag for platform-specific exports.",
+      "godot_versions": ">=4.3.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "editor",
+        "resources",
+        "export"
+      ]
+    },
     "rich_text_3d": {
       "latest": "0.1.3",
       "description": "Rich Text 3D renders BBCode-formatted labels in 3D scenes.",
@@ -598,6 +858,29 @@
       ],
       "bridge_source": "asset_store"
     },
+    "save_shape_check": {
+      "latest": "0.2.0",
+      "description": "Save Shape Check compares JSON save samples to flag missing fields and type changes.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "editor",
+        "testing",
+        "saves"
+      ]
+    },
+    "scene_kit_2d": {
+      "latest": "0.1.0",
+      "description": "Scene Kit 2D inspects map layers and tile sets for missing tiles, terrain and collision issues.",
+      "godot_versions": ">=4.5.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "editor",
+        "tilemap",
+        "2d",
+        "validation"
+      ]
+    },
     "scene_manager": {
       "latest": "3.10.0",
       "description": "Scene Manager controls scene changes, transition effects, pause and resume.",
@@ -606,6 +889,17 @@
       "tags": [
         "scenes",
         "transitions"
+      ]
+    },
+    "scene_texture": {
+      "latest": "0.7.0",
+      "description": "Scene Texture renders a 3D scene into a texture for icons and previews.",
+      "godot_versions": ">=4.3.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "3d",
+        "ui",
+        "textures"
       ]
     },
     "scene_tools": {
@@ -651,6 +945,17 @@
         "physics"
       ]
     },
+    "simple_dependency_injection": {
+      "latest": "1.0.4",
+      "description": "Simple Dependency Injection registers and resolves dependencies through scene tree nodes.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "architecture",
+        "dependency-injection",
+        "nodes"
+      ]
+    },
     "simplegrasstextured": {
       "latest": "2.1.2",
       "description": "SimpleGrassTextured scatters textured grass and other vegetation in 3D scenes.",
@@ -691,6 +996,17 @@
         "playback"
       ]
     },
+    "split_screen_2d": {
+      "latest": "0.4.0",
+      "description": "Split Screen 2D builds local multiplayer views for up to eight players.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "2d",
+        "split-screen",
+        "multiplayer"
+      ]
+    },
     "sprouty_dialogs": {
       "latest": "1.3.1",
       "description": "Sprouty Dialogs authors branching conversations in a visual graph.",
@@ -711,6 +1027,41 @@
         "leaderboards"
       ],
       "bridge_source": "asset_store"
+    },
+    "tile_to_gridmap": {
+      "latest": "1.1.0",
+      "description": "Tile to Gridmap maps terrain tiles to 3D meshes using Godot's tile painting tools.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "3d",
+        "gridmap",
+        "terrain"
+      ]
+    },
+    "tilemap_baker": {
+      "latest": "1.0.0",
+      "description": "TileMap Collision Baker merges tile physics into StaticBody2D collision shapes.",
+      "godot_versions": ">=4.7.0 <=4.7.99",
+      "bridge_source": "asset_store",
+      "tags": [
+        "editor",
+        "2d",
+        "tilemap",
+        "collision"
+      ]
+    },
+    "tween_orchestrator": {
+      "latest": "1.0.2",
+      "description": "Tween Orchestrator coordinates reusable tween animations for Godot nodes.",
+      "godot_versions": ">=4.5.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "animation",
+        "tween",
+        "gameplay"
+      ]
     },
     "vision_cone_2d": {
       "latest": "0.2.0",
@@ -734,6 +1085,17 @@
         "visual-novel"
       ]
     },
+    "voxigen_level": {
+      "latest": "1.0.1",
+      "description": "VoxiGen Level Importer builds Godot scenes from VoxiGen Studio levels using chunked modules.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "editor",
+        "3d",
+        "levels"
+      ]
+    },
     "world_brush": {
       "latest": "0.4.0",
       "description": "World Brush paints and scatters objects in 3D scenes.",
@@ -743,6 +1105,17 @@
         "3d",
         "editor",
         "level-design"
+      ]
+    },
+    "xr_debug_console": {
+      "latest": "2.2.0",
+      "description": "XR Debug Console displays diagnostic labels in front of an XR camera.",
+      "godot_versions": ">=4.1.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "debug",
+        "xr",
+        "3d"
       ]
     },
     "yard": {
@@ -758,6 +1131,32 @@
     }
   },
   "package_details": {
+    "advanced_model_import": {
+      "schema_version": 1,
+      "name": "advanced_model_import",
+      "description": "Advanced Model Import extracts meshes and materials and replaces materials in batches.",
+      "latest": "0.2.1",
+      "license": "MIT",
+      "homepage": "https://github.com/syvies/godot-plugin-advanced-model-import",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "advanced-model-import",
+        "publisher": "syvies",
+        "release_id": 1004,
+        "store_url": "https://store.godotengine.org/asset/syvies/advanced-model-import/"
+      },
+      "versions": {
+        "0.2.1": {
+          "download_url": "https://codeload.github.com/syvies/godot-plugin-advanced-model-import/zip/39d0044966cfe8acbcdeb091206708e09506b80f",
+          "archive_sha256": "a54d6dd04c8a9ad777f2c990ffaf96b1c98090f68e1605598030f5f1d8dbc81d",
+          "strip_single_root": true,
+          "subfolder": "addons/advanced_model_import",
+          "godot_version": ">=4.6.0 <5.0.0",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/syvies/advanced-model-import/"
+    },
     "anvil": {
       "schema_version": 1,
       "name": "anvil",
@@ -881,6 +1280,75 @@
       },
       "store_url": "https://store.godotengine.org/asset/valeriex/bounded-buoyancy/"
     },
+    "card-framework": {
+      "schema_version": 1,
+      "name": "card-framework",
+      "description": "Card Framework supplies reusable 2D cards, containers and drop zones for card games.",
+      "latest": "1.4.0",
+      "license": "MIT",
+      "homepage": "https://github.com/chun92/card-framework",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3616,
+        "asset_url": "https://godotengine.org/asset-library/asset/3616"
+      },
+      "versions": {
+        "1.4.0": {
+          "download_url": "https://codeload.github.com/chun92/card-framework/zip/a74b713863adb27a22965a8e6ed039d0c4016791",
+          "archive_sha256": "9b1218c526c9e88cd636ce4cdd87a9d5d825ae5e10708a46a92a63863c2af0dc",
+          "strip_single_root": true,
+          "subfolder": "addons/card-framework",
+          "godot_version": ">=4.6.0 <5.0.0"
+        }
+      }
+    },
+    "card_3d": {
+      "schema_version": 1,
+      "name": "card_3d",
+      "description": "Card3D manages 3D cards, hands and piles with drag and drop. No editor plugin is needed.",
+      "latest": "4.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/tdecker91/card3d",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3031,
+        "asset_url": "https://godotengine.org/asset-library/asset/3031"
+      },
+      "versions": {
+        "4.0.0": {
+          "download_url": "https://codeload.github.com/tdecker91/card3d/zip/32cec54d183da7ad9890977b388ccc53185235b1",
+          "archive_sha256": "ea21be751b271ffa9551ea4ae34abe2cfb4c15cdd2c3139fc72ca228543d8c1b",
+          "strip_single_root": true,
+          "subfolder": "addons/card_3d",
+          "godot_version": ">=4.7.0 <5.0.0"
+        }
+      }
+    },
+    "coldrock-marketingcamera": {
+      "schema_version": 1,
+      "name": "coldrock-marketingcamera",
+      "description": "MarketingCamera adds free cameras for framing screenshots in 2D and 3D scenes.",
+      "latest": "2610.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/coldrockgames/coldrock-marketingcamera",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "marketingcamera3d",
+        "publisher": "coldrock-games",
+        "release_id": 6773,
+        "store_url": "https://store.godotengine.org/asset/coldrock-games/marketingcamera3d/"
+      },
+      "versions": {
+        "2610.1.0": {
+          "download_url": "https://codeload.github.com/coldrockgames/coldrock-marketingcamera/zip/bf83959dc0dba20ce45db3c42be78e01c7a32945",
+          "archive_sha256": "c1edc08d68af5a68954e8a6a94061fd61f7ad13ed5f4c9994f531f33425afcf5",
+          "strip_single_root": true,
+          "subfolder": "addons/coldrock-marketingcamera",
+          "godot_version": ">=4.6.0 <5.0.0"
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/coldrock-games/marketingcamera3d/"
+    },
     "collapsible_container": {
       "schema_version": 1,
       "name": "collapsible_container",
@@ -952,6 +1420,32 @@
           "godot_version": ">=4.6.0 <5.0.0"
         }
       }
+    },
+    "curve2collision": {
+      "schema_version": 1,
+      "name": "curve2collision",
+      "description": "Curve2Collision generates thick CollisionPolygon2D shapes that follow a Path2D curve.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/seina369/godot-curve2collision",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "godot-curve2collision",
+        "publisher": "seina369",
+        "release_id": 5227,
+        "store_url": "https://store.godotengine.org/asset/seina369/godot-curve2collision/"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/seina369/godot-curve2collision/zip/6dd1fd68d0dc8095cd9a6fb62d75a6636e4a82c1",
+          "archive_sha256": "76212995c46ae62f17659c03cd4ae8b3e937d8cb44e0d938752814e5c607af94",
+          "strip_single_root": true,
+          "subfolder": "addons/curve2collision",
+          "godot_version": ">=4.4.0 <5.0.0",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/seina369/godot-curve2collision/"
     },
     "debug_menu": {
       "name": "debug_menu",
@@ -1342,6 +1836,29 @@
         }
       }
     },
+    "godot_scml_importer": {
+      "schema_version": 1,
+      "name": "godot_scml_importer",
+      "description": "SCML Importer converts Spriter SCML projects to Godot scenes and animations.",
+      "latest": "1.0.5",
+      "license": "MIT",
+      "homepage": "https://github.com/wojtossfm/godot_scml_importer",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 1742,
+        "asset_url": "https://godotengine.org/asset-library/asset/1742"
+      },
+      "versions": {
+        "1.0.5": {
+          "download_url": "https://codeload.github.com/wojtossfm/godot_scml_importer/zip/5834cefb71c74e4ff722cabee69761a5beba0922",
+          "archive_sha256": "18c26b252c941b67db72f1f6959ad0441bfc0f11cc0f06e04feb34243df1861c",
+          "strip_single_root": true,
+          "subfolder": "addons/godot_scml_importer",
+          "godot_version": ">=4.0.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
     "godot_state_charts": {
       "name": "godot_state_charts",
       "schema_version": 1,
@@ -1386,6 +1903,28 @@
           "strip_single_root": true,
           "subfolder": "addons/goshapes",
           "godot_version": ">=4.1.0 <5.0.0"
+        }
+      }
+    },
+    "gpu_texture_painter": {
+      "schema_version": 1,
+      "name": "gpu_texture_painter",
+      "description": "GPU Texture Painter paints directly onto mesh textures for drawing and surface effects.",
+      "latest": "1.4.0",
+      "license": "MIT",
+      "homepage": "https://github.com/maantho/gpu-texture-painter",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4486,
+        "asset_url": "https://godotengine.org/asset-library/asset/4486"
+      },
+      "versions": {
+        "1.4.0": {
+          "download_url": "https://codeload.github.com/maantho/gpu-texture-painter/zip/f4faff9106b51a2e95ef6d74abec774ce86cd453",
+          "archive_sha256": "6a2d7baefe2c7a0e9d85985551d1d23f90bd535b417789489bec66dbc5e647f0",
+          "strip_single_root": true,
+          "subfolder": "addons/gpu_texture_painter",
+          "godot_version": ">=4.4.0 <5.0.0"
         }
       }
     },
@@ -1458,6 +1997,31 @@
         }
       }
     },
+    "infinite_grid": {
+      "schema_version": 1,
+      "name": "infinite_grid",
+      "description": "Infinite Grid provides reusable 2D and 3D grid scenes for world-space guides.",
+      "latest": "1.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/hardalex/godot-infinite-grid",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "infinite-grid",
+        "publisher": "hardpixel",
+        "release_id": 3673,
+        "store_url": "https://store.godotengine.org/asset/hardpixel/infinite-grid/"
+      },
+      "versions": {
+        "1.1.0": {
+          "download_url": "https://codeload.github.com/hardalex/godot-infinite-grid/zip/96a0018ece968beb0c481e813da819279cf6b6c2",
+          "archive_sha256": "f559707f8bbb3800280f9f6212dfa1f23ec91c8234f82ee640e16a649d93001c",
+          "strip_single_root": true,
+          "subfolder": "addons/infinite_grid",
+          "godot_version": ">=4.6.0 <5.0.0"
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/hardpixel/infinite-grid/"
+    },
     "input_helper": {
       "name": "input_helper",
       "schema_version": 1,
@@ -1480,6 +2044,28 @@
           "strip_single_root": true,
           "subfolder": "addons/input_helper",
           "godot_version": ">=4.6.0 <5.0.0"
+        }
+      }
+    },
+    "input_prompts": {
+      "schema_version": 1,
+      "name": "input_prompts",
+      "description": "Input Prompts displays action hints for keyboard, mouse and controllers using Kenney CC0 prompt icons.",
+      "latest": "2.3.0",
+      "license": "MIT",
+      "homepage": "https://github.com/pennycook/godot-input-prompts",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2140,
+        "asset_url": "https://godotengine.org/asset-library/asset/2140"
+      },
+      "versions": {
+        "2.3.0": {
+          "download_url": "https://codeload.github.com/pennycook/godot-input-prompts/zip/5041aa3b8696dc62c0c83e2303c64c3a40d6b558",
+          "archive_sha256": "a52baaceed4de3449a44ab583f7cb99b8ac29fac2c430e36c6b8fe121367ff3b",
+          "strip_single_root": true,
+          "subfolder": "addons/input_prompts",
+          "godot_version": ">=4.1.0 <5.0.0"
         }
       }
     },
@@ -1507,6 +2093,28 @@
         }
       },
       "store_url": "https://store.godotengine.org/asset/codevogel/instance-log/"
+    },
+    "inventory_lite": {
+      "schema_version": 1,
+      "name": "inventory_lite",
+      "description": "Inventory Lite manages item slots, stacking and queries within a single inventory.",
+      "latest": "1.4.5",
+      "license": "MIT",
+      "homepage": "https://github.com/seloc0des/godot-inventory-lite",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5344,
+        "asset_url": "https://godotengine.org/asset-library/asset/5344"
+      },
+      "versions": {
+        "1.4.5": {
+          "download_url": "https://codeload.github.com/seloc0des/godot-inventory-lite/zip/ba4c730666ccecdf516fce0e747b5237c846f0c1",
+          "archive_sha256": "a964a2edcd4ea2d188ceec51a4c49c9b7f175e8bc7bfd2ce7c67b1e13bf4f7ab",
+          "strip_single_root": true,
+          "subfolder": "addons/inventory_lite",
+          "godot_version": ">=4.5.0 <5.0.0"
+        }
+      }
     },
     "juicee": {
       "name": "juicee",
@@ -1552,6 +2160,31 @@
         }
       }
     },
+    "lazy_list_box": {
+      "schema_version": 1,
+      "name": "lazy_list_box",
+      "description": "LazyListBox displays large scrollable lists by reusing visible item controls.",
+      "latest": "3.2.0",
+      "license": "MIT",
+      "homepage": "https://github.com/spinalcord/lazy-list-box-godot",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "lazy-list-box",
+        "publisher": "spinalcord",
+        "release_id": 8028,
+        "store_url": "https://store.godotengine.org/asset/spinalcord/lazy-list-box/"
+      },
+      "versions": {
+        "3.2.0": {
+          "download_url": "https://codeload.github.com/spinalcord/lazy-list-box-godot/zip/ef82671c23802b185c8bace8405924bce269d906",
+          "archive_sha256": "468b3843febda019514c8337098dc4877bb33e927cf0de0f0f55de557671edea",
+          "strip_single_root": true,
+          "subfolder": "addons/lazy_list_box",
+          "godot_version": ">=4.5.0 <5.0.0"
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/spinalcord/lazy-list-box/"
+    },
     "level_block": {
       "name": "level_block",
       "schema_version": 1,
@@ -1571,6 +2204,29 @@
           "strip_single_root": true,
           "subfolder": "addons/level_block",
           "godot_version": ">=4.3.0 <5.0.0"
+        }
+      }
+    },
+    "lightmap_probe_grid": {
+      "schema_version": 1,
+      "name": "lightmap_probe_grid",
+      "description": "Lightmap Probe Grid places grids of light probes and trims probes outside the desired volume.",
+      "latest": "2.2.1",
+      "license": "MIT",
+      "homepage": "https://github.com/spockbauru/lightmapprobegrid",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2475,
+        "asset_url": "https://godotengine.org/asset-library/asset/2475"
+      },
+      "versions": {
+        "2.2.1": {
+          "download_url": "https://codeload.github.com/spockbauru/lightmapprobegrid/zip/e38eef1cb5a7f18d887b422cfd8235b6fd2c5ff8",
+          "archive_sha256": "a12ec8b5e7efa5b543210b8dba8a0a6bf7ddb9ad046c8954dacab93f7ff09801",
+          "strip_single_root": true,
+          "subfolder": "addons/lightmap_probe_grid",
+          "godot_version": ">=4.2.0 <5.0.0",
+          "requires_editor": true
         }
       }
     },
@@ -1621,6 +2277,28 @@
         }
       }
     },
+    "lite_terrain": {
+      "schema_version": 1,
+      "name": "lite_terrain",
+      "description": "Lite Terrain builds seed-based terrain chunks with streaming and level of detail for mobile projects.",
+      "latest": "2.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/mrkrob00/liteterrain",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5316,
+        "asset_url": "https://godotengine.org/asset-library/asset/5316"
+      },
+      "versions": {
+        "2.0.0": {
+          "download_url": "https://codeload.github.com/mrkrob00/liteterrain/zip/ce0a29db960d6315255a1e72206887051204ff2e",
+          "archive_sha256": "42f73a01cc2f0fa7f755aa1ce3c7e437a03981178182454c1f7abce191c74236",
+          "strip_single_root": true,
+          "subfolder": "addons/lite_terrain",
+          "godot_version": ">=4.6.0 <5.0.0"
+        }
+      }
+    },
     "log": {
       "name": "log",
       "schema_version": 1,
@@ -1645,6 +2323,31 @@
           "godot_version": ">=4.5.0 <5.0.0"
         }
       }
+    },
+    "lorehub_dialogue": {
+      "schema_version": 1,
+      "name": "lorehub_dialogue",
+      "description": "LoreHub Dialogue Player plays exported branching dialogue and Open Story Format files.",
+      "latest": "0.3.1",
+      "license": "MIT",
+      "homepage": "https://github.com/lostwood-games/lorehub-dialogue-player-godot",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "lorehub-dialogue-player",
+        "publisher": "lostwood-games",
+        "release_id": 9821,
+        "store_url": "https://store.godotengine.org/asset/lostwood-games/lorehub-dialogue-player/"
+      },
+      "versions": {
+        "0.3.1": {
+          "download_url": "https://codeload.github.com/lostwood-games/lorehub-dialogue-player-godot/zip/7e10f5fa54545a43ea58b7001ff3c128f27346f1",
+          "archive_sha256": "83ef79efd4beda680361d03ae4ad7233ad4f1f1599551b4e1ef3b7a78466251a",
+          "strip_single_root": true,
+          "subfolder": "addons/lorehub_dialogue",
+          "godot_version": ">=4.3.0 <5.0.0"
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/lostwood-games/lorehub-dialogue-player/"
     },
     "lospec_palette_importer": {
       "schema_version": 1,
@@ -1742,6 +2445,28 @@
         }
       }
     },
+    "maaacks_ui_sound_controller": {
+      "schema_version": 1,
+      "name": "maaacks_ui_sound_controller",
+      "description": "Maaack's UI Sound Controller attaches audio feedback to buttons, sliders and other controls.",
+      "latest": "1.8.0",
+      "license": "MIT",
+      "homepage": "https://github.com/maaack/godot-ui-sound-controller",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2897,
+        "asset_url": "https://godotengine.org/asset-library/asset/2897"
+      },
+      "versions": {
+        "1.8.0": {
+          "download_url": "https://codeload.github.com/maaack/godot-ui-sound-controller/zip/495bb900aaf5f9996d270485adf59228d7aaef19",
+          "archive_sha256": "9477948c149a73b81924a306dbd1adaecabdec3e706d350217fc4e99a73b317c",
+          "strip_single_root": true,
+          "subfolder": "addons/maaacks_ui_sound_controller",
+          "godot_version": ">=4.3.0 <5.0.0"
+        }
+      }
+    },
     "markdownlabel": {
       "name": "markdownlabel",
       "schema_version": 1,
@@ -1764,6 +2489,32 @@
         }
       }
     },
+    "mesh_to_scene": {
+      "schema_version": 1,
+      "name": "mesh_to_scene",
+      "description": "Mesh to Scene converts model folders into Godot scenes with collision shapes and GridMap mesh libraries.",
+      "latest": "2.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/cosmowake/mesh-to-scene",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "mesh-to-scene",
+        "publisher": "wakedk",
+        "release_id": 9202,
+        "store_url": "https://store.godotengine.org/asset/wakedk/mesh-to-scene/"
+      },
+      "versions": {
+        "2.0.0": {
+          "download_url": "https://codeload.github.com/cosmowake/mesh-to-scene/zip/bb28a83bbeaad2fde993ef7f118c5bd066629735",
+          "archive_sha256": "606efeab1687bdbd814552288f6da45cd8794ea11158e77d26c9380152af9e4c",
+          "strip_single_root": true,
+          "subfolder": "addons/mesh_to_scene",
+          "godot_version": ">=4.3.0 <5.0.0",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/wakedk/mesh-to-scene/"
+    },
     "monitor_overlay": {
       "name": "monitor_overlay",
       "schema_version": 1,
@@ -1782,6 +2533,79 @@
           "archive_sha256": "244e899669ed6dadd684ae061bbb2aa500539937f7481cd20ef18d393f8559df",
           "strip_single_root": true,
           "subfolder": "addons/monitor_overlay",
+          "godot_version": ">=4.0.0 <5.0.0"
+        }
+      }
+    },
+    "multimesh_import": {
+      "schema_version": 1,
+      "name": "multimesh_import",
+      "description": "MultiMesh Import builds MultiMesh instances when importing glTF scenes with repeated models.",
+      "latest": "1.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/1hue/godot-multimesh-import",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "multimesh-import",
+        "publisher": "1hue",
+        "release_id": 10433,
+        "store_url": "https://store.godotengine.org/asset/1hue/multimesh-import/"
+      },
+      "versions": {
+        "1.1.0": {
+          "download_url": "https://codeload.github.com/1hue/godot-multimesh-import/zip/1fb29ee9a00f1d6970dabc7cd5a5efc5ee75c4e7",
+          "archive_sha256": "946dcb08da3840152681df3c3b499495ecc09ed71666446ec09b408b56a4c569",
+          "strip_single_root": true,
+          "subfolder": "addons/multimesh_import",
+          "godot_version": ">=4.5.0 <5.0.0",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/1hue/multimesh-import/"
+    },
+    "nojoule-energy-shield": {
+      "schema_version": 1,
+      "name": "nojoule-energy-shield",
+      "description": "Energy Shield provides planar and spherical energy shield scenes with shader effects.",
+      "latest": "1.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/nojoule/energy-shield",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "energy-shield",
+        "publisher": "nojoule",
+        "release_id": 694,
+        "store_url": "https://store.godotengine.org/asset/nojoule/energy-shield/"
+      },
+      "versions": {
+        "1.1.0": {
+          "download_url": "https://codeload.github.com/nojoule/energy-shield/zip/c6b6c47298f78c277d72beefac82246bc74c32e2",
+          "archive_sha256": "62605a4e6ab6c798c1fd2347f8325e60b87aa342c41d9a80016a9633ea72f1bc",
+          "strip_single_root": true,
+          "subfolder": "addons/nojoule-energy-shield",
+          "godot_version": ">=4.5.0 <5.0.0"
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/nojoule/energy-shield/"
+    },
+    "object_state_machine": {
+      "schema_version": 1,
+      "name": "object_state_machine",
+      "description": "Object State Machine coordinates object-based states from a single scene node.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/lowlevel-1989/object_state_machine",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 1695,
+        "asset_url": "https://godotengine.org/asset-library/asset/1695"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/lowlevel-1989/object_state_machine/zip/9bd528837c0b62ad1d540d3598fe24f8afa68a50",
+          "archive_sha256": "f9185e829134481052a5ae13b7552edbc3e3ec98dbcabae066a6f48626570c5d",
+          "strip_single_root": true,
+          "subfolder": "addons/object_state_machine",
           "godot_version": ">=4.0.0 <5.0.0"
         }
       }
@@ -1833,6 +2657,51 @@
           "strip_single_root": true,
           "subfolder": "addons/phantom_camera",
           "godot_version": ">=4.4.1 <5.0.0"
+        }
+      }
+    },
+    "polyrinthe": {
+      "schema_version": 1,
+      "name": "polyrinthe",
+      "description": "Polyrinthe generates 3D mazes and visualizes room connections.",
+      "latest": "1.3.0",
+      "license": "MIT",
+      "homepage": "https://github.com/betterblood/polyrinthes_addon",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4043,
+        "asset_url": "https://godotengine.org/asset-library/asset/4043"
+      },
+      "versions": {
+        "1.3.0": {
+          "download_url": "https://codeload.github.com/betterblood/polyrinthes_addon/zip/e8fd94ed6c30766637882315927d20f9362a767e",
+          "archive_sha256": "8c588b0cdebacba5a05769071ecf358ff94be3d329adcce66fc90627f7ce5cdc",
+          "strip_single_root": true,
+          "subfolder": "addons/polyrinthe",
+          "godot_version": ">=4.1.0 <5.0.0"
+        }
+      }
+    },
+    "procedural_textures": {
+      "schema_version": 1,
+      "name": "procedural_textures",
+      "description": "Procedural Textures builds seamless textures with a visual editor in Godot.",
+      "latest": "0.94.0",
+      "license": "MIT",
+      "homepage": "https://github.com/wakeofluna/godot-procedural-textures",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3335,
+        "asset_url": "https://godotengine.org/asset-library/asset/3335"
+      },
+      "versions": {
+        "0.94.0": {
+          "download_url": "https://codeload.github.com/wakeofluna/godot-procedural-textures/zip/f3916b6659d37ca922f655e70701f87383236558",
+          "archive_sha256": "af3f3a12c60729c92022c5a9e7b9bc9082405716329ff3b5895fe44134e76942",
+          "strip_single_root": true,
+          "subfolder": "addons/procedural_textures",
+          "godot_version": ">=4.3.0 <5.0.0",
+          "requires_editor": true
         }
       }
     },
@@ -1978,6 +2847,29 @@
         }
       }
     },
+    "quick_layout_changer": {
+      "schema_version": 1,
+      "name": "quick_layout_changer",
+      "description": "Quick Layout Changer switches saved editor layouts from the toolbar.",
+      "latest": "1.3.0",
+      "license": "MIT",
+      "homepage": "https://github.com/mathrick/godot-quick-layout-changer",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3133,
+        "asset_url": "https://godotengine.org/asset-library/asset/3133"
+      },
+      "versions": {
+        "1.3.0": {
+          "download_url": "https://codeload.github.com/mathrick/godot-quick-layout-changer/zip/be6cd9fd9865a27528541e383f6d3254e2e77d64",
+          "archive_sha256": "dc6eb88c091d1affbe56a705e54e1f5cbc60a4ab5fa007fd297ab1e2b9b85ac2",
+          "strip_single_root": true,
+          "subfolder": "addons/quick_layout_changer",
+          "godot_version": ">=4.2.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
     "quill-ide": {
       "name": "quill-ide",
       "schema_version": 1,
@@ -2050,6 +2942,32 @@
       },
       "store_url": "https://store.godotengine.org/asset/punch-up-games/gif-recorder/"
     },
+    "resource_remaps": {
+      "schema_version": 1,
+      "name": "resource_remaps",
+      "description": "Resource Remaps selects alternative resources by feature tag for platform-specific exports.",
+      "latest": "1.1.4",
+      "license": "MIT",
+      "homepage": "https://github.com/allenwp/godot-resource-remaps",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "resource-remaps",
+        "publisher": "allenwp",
+        "release_id": 48,
+        "store_url": "https://store.godotengine.org/asset/allenwp/resource-remaps/"
+      },
+      "versions": {
+        "1.1.4": {
+          "download_url": "https://codeload.github.com/allenwp/godot-resource-remaps/zip/ae9fce855e3a777f446985e74915b9bfbfaf5d13",
+          "archive_sha256": "6423fc2f53d811101c857aa99ffbe41289361ba0fbeb26d3b5fd46748e58cc83",
+          "strip_single_root": true,
+          "subfolder": "addons/resource_remaps",
+          "godot_version": ">=4.3.0 <5.0.0",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/allenwp/resource-remaps/"
+    },
     "rich_text_3d": {
       "schema_version": 1,
       "name": "rich_text_3d",
@@ -2100,6 +3018,58 @@
         }
       }
     },
+    "save_shape_check": {
+      "schema_version": 1,
+      "name": "save_shape_check",
+      "description": "Save Shape Check compares JSON save samples to flag missing fields and type changes.",
+      "latest": "0.2.0",
+      "license": "MIT",
+      "homepage": "https://github.com/karden335/godot-save-shape-check",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "godot-save-shape-check",
+        "publisher": "karrden",
+        "release_id": 7243,
+        "store_url": "https://store.godotengine.org/asset/karrden/godot-save-shape-check/"
+      },
+      "versions": {
+        "0.2.0": {
+          "download_url": "https://codeload.github.com/karden335/godot-save-shape-check/zip/0a12417ed22acc87969064c988036266fed97862",
+          "archive_sha256": "0668104b66cc576c18ff53f29f3b25937166f615167e57b1367b54783ebc6ba9",
+          "strip_single_root": true,
+          "subfolder": "addons/save_shape_check",
+          "godot_version": ">=4.4.0 <5.0.0",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/karrden/godot-save-shape-check/"
+    },
+    "scene_kit_2d": {
+      "schema_version": 1,
+      "name": "scene_kit_2d",
+      "description": "Scene Kit 2D inspects map layers and tile sets for missing tiles, terrain and collision issues.",
+      "latest": "0.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/flehmensoft-boop/scene_kit_2d",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "scene-kit-2d",
+        "publisher": "flehmensoft",
+        "release_id": 9384,
+        "store_url": "https://store.godotengine.org/asset/flehmensoft/scene-kit-2d/"
+      },
+      "versions": {
+        "0.1.0": {
+          "download_url": "https://codeload.github.com/flehmensoft-boop/scene_kit_2d/zip/42ee344b62ed153170deca2e432b8ba082805daa",
+          "archive_sha256": "9e1f6c9188fe8d4ada855042104db43de3a3bed8e108bef71dfd5817aab3753d",
+          "strip_single_root": true,
+          "subfolder": "addons/scene_kit_2d",
+          "godot_version": ">=4.5.0 <5.0.0",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/flehmensoft/scene-kit-2d/"
+    },
     "scene_manager": {
       "schema_version": 1,
       "name": "scene_manager",
@@ -2119,6 +3089,28 @@
           "strip_single_root": true,
           "subfolder": "addons/scene_manager",
           "godot_version": ">=4.0.0 <5.0.0"
+        }
+      }
+    },
+    "scene_texture": {
+      "schema_version": 1,
+      "name": "scene_texture",
+      "description": "Scene Texture renders a 3D scene into a texture for icons and previews.",
+      "latest": "0.7.0",
+      "license": "MIT",
+      "homepage": "https://github.com/ydeltastar/godot-scene-texture",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3506,
+        "asset_url": "https://godotengine.org/asset-library/asset/3506"
+      },
+      "versions": {
+        "0.7.0": {
+          "download_url": "https://codeload.github.com/ydeltastar/godot-scene-texture/zip/8a75c445c735cf2f2dfa527d9df6b49e46c23272",
+          "archive_sha256": "09293cf13c64287a9675fc8518669b1ad15031a2162050e29e5be65a93714638",
+          "strip_single_root": true,
+          "subfolder": "addons/scene_texture",
+          "godot_version": ">=4.3.0 <5.0.0"
         }
       }
     },
@@ -2218,6 +3210,28 @@
       },
       "store_url": "https://store.godotengine.org/asset/kakoii-hito/shift-advanced-vehicle-physics/"
     },
+    "simple_dependency_injection": {
+      "schema_version": 1,
+      "name": "simple_dependency_injection",
+      "description": "Simple Dependency Injection registers and resolves dependencies through scene tree nodes.",
+      "latest": "1.0.4",
+      "license": "MIT",
+      "homepage": "https://github.com/why-not-games-studio/dependency-injection-system",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3702,
+        "asset_url": "https://godotengine.org/asset-library/asset/3702"
+      },
+      "versions": {
+        "1.0.4": {
+          "download_url": "https://codeload.github.com/why-not-games-studio/dependency-injection-system/zip/1719570f23d64fc0ee828ff772ef5df9e5dfa04a",
+          "archive_sha256": "d5bdecfae3b9ed9b710144bf5538e0b59eb0bd5ae920b6497fefeefff037fea0",
+          "strip_single_root": true,
+          "subfolder": "addons/simple_dependency_injection",
+          "godot_version": ">=4.4.0 <5.0.0"
+        }
+      }
+    },
     "simplegrasstextured": {
       "name": "simplegrasstextured",
       "schema_version": 1,
@@ -2312,6 +3326,28 @@
         }
       }
     },
+    "split_screen_2d": {
+      "schema_version": 1,
+      "name": "split_screen_2d",
+      "description": "Split Screen 2D builds local multiplayer views for up to eight players.",
+      "latest": "0.4.0",
+      "license": "MIT",
+      "homepage": "https://github.com/sscovil/godot-split-screen-2d-addon",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3051,
+        "asset_url": "https://godotengine.org/asset-library/asset/3051"
+      },
+      "versions": {
+        "0.4.0": {
+          "download_url": "https://codeload.github.com/sscovil/godot-split-screen-2d-addon/zip/479e4cb671437d4c25c8aca536df73a922ba1ffc",
+          "archive_sha256": "2a0b892e030584910b1bc242f139031683d2b6a27583aa890c18ac4f332803e0",
+          "strip_single_root": true,
+          "subfolder": "addons/split_screen_2d",
+          "godot_version": ">=4.2.0 <5.0.0"
+        }
+      }
+    },
     "sprouty_dialogs": {
       "name": "sprouty_dialogs",
       "schema_version": 1,
@@ -2362,6 +3398,80 @@
         }
       }
     },
+    "tile_to_gridmap": {
+      "schema_version": 1,
+      "name": "tile_to_gridmap",
+      "description": "Tile to Gridmap maps terrain tiles to 3D meshes using Godot's tile painting tools.",
+      "latest": "1.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/matthewkonobri/godot_tile_to_gridmap",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3672,
+        "asset_url": "https://godotengine.org/asset-library/asset/3672"
+      },
+      "versions": {
+        "1.1.0": {
+          "download_url": "https://codeload.github.com/matthewkonobri/godot_tile_to_gridmap/zip/05f1eddaf212c94a6473598687c7f232d575325c",
+          "archive_sha256": "615fc888c11f39da7cf4b8188039ebc07e4141e3f737e0eed5a6c0a710dd7240",
+          "strip_single_root": true,
+          "subfolder": "addons/tile_to_gridmap",
+          "godot_version": ">=4.4.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
+    "tilemap_baker": {
+      "schema_version": 1,
+      "name": "tilemap_baker",
+      "description": "TileMap Collision Baker merges tile physics into StaticBody2D collision shapes.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/nickotato/tilemapcollisionbaker",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "tilemap-collision-baker",
+        "publisher": "nickotato",
+        "release_id": 6876,
+        "store_url": "https://store.godotengine.org/asset/nickotato/tilemap-collision-baker/"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/nickotato/tilemapcollisionbaker/zip/53f8c7c3af47be83714518fa3af7a3f31e4fd449",
+          "archive_sha256": "a0df1dd8ea23bcff0c7d4dc1e1a2afebf3d8698cd1d135443b2ce8bdc9af6532",
+          "strip_single_root": true,
+          "subfolder": "addons/tilemap_baker",
+          "godot_version": ">=4.7.0 <=4.7.99",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/nickotato/tilemap-collision-baker/"
+    },
+    "tween_orchestrator": {
+      "schema_version": 1,
+      "name": "tween_orchestrator",
+      "description": "Tween Orchestrator coordinates reusable tween animations for Godot nodes.",
+      "latest": "1.0.2",
+      "license": "MIT",
+      "homepage": "https://github.com/darkalardev/godot-tween-orchestrator",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "tween-orchestrator",
+        "publisher": "darkalardev",
+        "release_id": 1407,
+        "store_url": "https://store.godotengine.org/asset/darkalardev/tween-orchestrator/"
+      },
+      "versions": {
+        "1.0.2": {
+          "download_url": "https://codeload.github.com/darkalardev/godot-tween-orchestrator/zip/057b6d723561ad78d1aee26787f350b9f2e779f0",
+          "archive_sha256": "e55c18d3fb1494c4ed274d67b82150ff629138211feacae7f09ca64a704ce668",
+          "strip_single_root": true,
+          "subfolder": "addons/tween_orchestrator",
+          "godot_version": ">=4.5.0 <5.0.0"
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/darkalardev/tween-orchestrator/"
+    },
     "vision_cone_2d": {
       "name": "vision_cone_2d",
       "schema_version": 1,
@@ -2406,6 +3516,32 @@
         }
       }
     },
+    "voxigen_level": {
+      "schema_version": 1,
+      "name": "voxigen_level",
+      "description": "VoxiGen Level Importer builds Godot scenes from VoxiGen Studio levels using chunked modules.",
+      "latest": "1.0.1",
+      "license": "MIT",
+      "homepage": "https://github.com/nikolatec/voxigen-godot-importer",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "voxigen-level-importer",
+        "publisher": "nikolatec",
+        "release_id": 7742,
+        "store_url": "https://store.godotengine.org/asset/nikolatec/voxigen-level-importer/"
+      },
+      "versions": {
+        "1.0.1": {
+          "download_url": "https://codeload.github.com/nikolatec/voxigen-godot-importer/zip/656ad7821a0a69acf4b73182f4736f9b78b5eaf8",
+          "archive_sha256": "31e59e88f56f1533cc19c301aa8ab8ab8a17c938196127096f855d257c31b26c",
+          "strip_single_root": true,
+          "subfolder": "addons/voxigen_level",
+          "godot_version": ">=4.4.0 <5.0.0",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/nikolatec/voxigen-level-importer/"
+    },
     "world_brush": {
       "schema_version": 1,
       "name": "world_brush",
@@ -2431,6 +3567,28 @@
         }
       },
       "store_url": "https://store.godotengine.org/asset/alsahly/world-brush/"
+    },
+    "xr_debug_console": {
+      "schema_version": 1,
+      "name": "xr_debug_console",
+      "description": "XR Debug Console displays diagnostic labels in front of an XR camera.",
+      "latest": "2.2.0",
+      "license": "MIT",
+      "homepage": "https://github.com/surreal6/xr_debug_konsole_plugin",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3205,
+        "asset_url": "https://godotengine.org/asset-library/asset/3205"
+      },
+      "versions": {
+        "2.2.0": {
+          "download_url": "https://codeload.github.com/surreal6/xr_debug_konsole_plugin/zip/fe3be5a9347d59d4268b96cb7f2194d49c5f132e",
+          "archive_sha256": "6fd4caeb6d07902f4f97008c33b9780f398fac6ae021ed8dd70a193bdf1aa3fe",
+          "strip_single_root": true,
+          "subfolder": "addons/xr_debug_console",
+          "godot_version": ">=4.1.0 <5.0.0"
+        }
+      }
     },
     "yard": {
       "name": "yard",
