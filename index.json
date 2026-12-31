@@ -1,7 +1,7 @@
 {
   "index_version": 1,
   "name": "gdpm-registry",
-  "generated_at": "2026-12-31T09:55:03Z",
+  "generated_at": "2026-12-31T10:07:49Z",
   "layout": "inline",
   "packages": {
     "2d_shapes": {
@@ -745,6 +745,17 @@
         "tween"
       ]
     },
+    "easy-godot": {
+      "latest": "0.1.0",
+      "description": "Build continuously scrolling controls from pooled items and file or texture loaders.",
+      "godot_versions": ">=4.3.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "2d",
+        "scrolling"
+      ]
+    },
     "enhancedhingejoint3d": {
       "latest": "0.1.0",
       "description": "Enhanced HingeJoint3D exposes the current angle of a physics hinge.",
@@ -1196,6 +1207,17 @@
         "gameplay"
       ],
       "bridge_source": "asset_store"
+    },
+    "guideline_manager": {
+      "latest": "1.0.0",
+      "description": "Create, name and position viewport guides from an editor dock with undo support.",
+      "godot_versions": ">=4.7.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "2d",
+        "guides"
+      ]
     },
     "health_bar_2d": {
       "latest": "0.2.0",
@@ -1909,6 +1931,17 @@
         "editor",
         "textures",
         "procedural"
+      ]
+    },
+    "process_mode_indicator": {
+      "latest": "1.0.0",
+      "description": "Mark scene tree nodes with non-inherited process modes and locate the corresponding Inspector property.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "debugging",
+        "scene"
       ]
     },
     "project-time-tracker": {
@@ -2660,6 +2693,17 @@
         "editor",
         "inspector",
         "enums"
+      ]
+    },
+    "strobe_lights": {
+      "latest": "1.0.0",
+      "description": "Control a 3D light's energy, color or intensity with adjustable frequency and duty cycle.",
+      "godot_versions": ">=4.3.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "3d",
+        "lighting",
+        "effects"
       ]
     },
     "switch_manager": {
@@ -4602,6 +4646,29 @@
         }
       }
     },
+    "easy-godot": {
+      "schema_version": 1,
+      "name": "easy-godot",
+      "description": "Build continuously scrolling controls from pooled items and file or texture loaders.",
+      "latest": "0.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/johnnyb0y/easy-godot",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3466,
+        "asset_url": "https://godotengine.org/asset-library/asset/3466"
+      },
+      "versions": {
+        "0.1.0": {
+          "download_url": "https://codeload.github.com/johnnyb0y/easy-godot/zip/a060334697554e83b108d6b3abe1c79f1de49daa",
+          "archive_sha256": "0212a13494ad490bec85cecb0d65d4572158803a17b44229e0b46c577f6d0448",
+          "strip_single_root": true,
+          "subfolder": "addons/easy-godot",
+          "godot_version": ">=4.3.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
     "enhancedhingejoint3d": {
       "schema_version": 1,
       "name": "enhancedhingejoint3d",
@@ -5556,6 +5623,29 @@
           "strip_single_root": true,
           "subfolder": "addons/guide",
           "godot_version": ">=4.2.0 <5.0.0"
+        }
+      }
+    },
+    "guideline_manager": {
+      "schema_version": 1,
+      "name": "guideline_manager",
+      "description": "Create, name and position viewport guides from an editor dock with undo support.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/repechul/guideline-manager",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5257,
+        "asset_url": "https://godotengine.org/asset-library/asset/5257"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/repechul/guideline-manager/zip/7b95585113deb84095de3aadd33cd37ba26f54e9",
+          "archive_sha256": "3e15ba25afb71b75699881a146b9dcd6898583be24d82a9467693070a472f31c",
+          "strip_single_root": true,
+          "subfolder": "addons/guideline_manager",
+          "godot_version": ">=4.7.0 <5.0.0",
+          "requires_editor": true
         }
       }
     },
@@ -7067,6 +7157,29 @@
           "strip_single_root": true,
           "subfolder": "addons/procedural_textures",
           "godot_version": ">=4.3.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
+    "process_mode_indicator": {
+      "schema_version": 1,
+      "name": "process_mode_indicator",
+      "description": "Mark scene tree nodes with non-inherited process modes and locate the corresponding Inspector property.",
+      "latest": "1.0.0",
+      "license": "ISC",
+      "homepage": "https://github.com/danielrozenberg/process-mode-indicator",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3909,
+        "asset_url": "https://godotengine.org/asset-library/asset/3909"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/danielrozenberg/process-mode-indicator/zip/6602be478684b361adaf2f2ab2371a622a99b85a",
+          "archive_sha256": "4d9cc301a011e7975827d54d2a10727e7566c5dd31cbaf0f09274e19640a0b0d",
+          "strip_single_root": true,
+          "subfolder": "addons/process_mode_indicator",
+          "godot_version": ">=4.4.0 <5.0.0",
           "requires_editor": true
         }
       }
@@ -8681,6 +8794,28 @@
           "subfolder": "addons/string_enum",
           "godot_version": ">=4.2.0 <5.0.0",
           "requires_editor": true
+        }
+      }
+    },
+    "strobe_lights": {
+      "schema_version": 1,
+      "name": "strobe_lights",
+      "description": "Control a 3D light's energy, color or intensity with adjustable frequency and duty cycle.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/thelvm/godot-addon-strobe-light",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3309,
+        "asset_url": "https://godotengine.org/asset-library/asset/3309"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/thelvm/godot-addon-strobe-light/zip/f79e07e6f9b0692bcb600244424ec51f8c3817e3",
+          "archive_sha256": "f5b527ed0e202b170da902787fd2e1975153cb38b6fc2c399d11bb01cd51e3a4",
+          "strip_single_root": true,
+          "subfolder": "addons/strobe_lights",
+          "godot_version": ">=4.3.0 <5.0.0"
         }
       }
     },
