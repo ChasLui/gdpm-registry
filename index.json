@@ -1,7 +1,7 @@
 {
   "index_version": 1,
   "name": "gdpm-registry",
-  "generated_at": "2026-12-31T12:56:43Z",
+  "generated_at": "2026-12-31T14:18:51Z",
   "layout": "inline",
   "packages": {
     "2d_shapes": {
@@ -868,6 +868,18 @@
         "gameplay",
         "ui",
         "menus"
+      ]
+    },
+    "filtered_edits": {
+      "latest": "2.0.0",
+      "description": "Filter LineEdit and TextEdit input and clamp numeric values. Selecting all text then entering a minus sign or decimal point has a known limitation.",
+      "godot_versions": ">=4.1.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "ui",
+        "input",
+        "forms"
       ]
     },
     "finite_state_machine": {
@@ -3152,6 +3164,19 @@
         "gdscript"
       ]
     },
+    "virtual_joystick": {
+      "latest": "3.0.1",
+      "description": "Add a touch joystick with direction signals, normalized or proportional output and optional recentering on touch. Enable the plugin manually.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "input",
+        "mobile",
+        "joystick",
+        "touch"
+      ]
+    },
     "virtual_joystick_cf": {
       "latest": "2.0.0",
       "description": "Virtual Joystick CF provides a configurable touch joystick with directional input helpers.",
@@ -5163,6 +5188,29 @@
           "strip_single_root": true,
           "subfolder": "addons/fast_gamestates",
           "godot_version": ">=4.0.0 <5.0.0"
+        }
+      }
+    },
+    "filtered_edits": {
+      "schema_version": 1,
+      "name": "filtered_edits",
+      "description": "Filter LineEdit and TextEdit input and clamp numeric values. Selecting all text then entering a minus sign or decimal point has a known limitation.",
+      "latest": "2.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/acgc99/godot-filterededits",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 1992,
+        "asset_url": "https://godotengine.org/asset-library/asset/1992"
+      },
+      "versions": {
+        "2.0.0": {
+          "download_url": "https://codeload.github.com/acgc99/godot-filterededits/zip/2be4d8422865a82f36ef56880e052645b0fd1426",
+          "archive_sha256": "480bcdcb8d57c2dd10d7119546362dedbb65eab951018d6c36bb61a0c2dda1c2",
+          "strip_single_root": true,
+          "subfolder": "addons/filtered_edits",
+          "godot_version": ">=4.1.0 <5.0.0",
+          "requires_editor": true
         }
       }
     },
@@ -9988,6 +10036,29 @@
           "strip_single_root": true,
           "subfolder": "addons/vest",
           "godot_version": ">=4.1.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
+    "virtual_joystick": {
+      "schema_version": 1,
+      "name": "virtual_joystick",
+      "description": "Add a touch joystick with direction signals, normalized or proportional output and optional recentering on touch. Enable the plugin manually.",
+      "latest": "3.0.1",
+      "license": "MIT",
+      "homepage": "https://github.com/mcunha-br/virtual_joystick_godot4",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 1718,
+        "asset_url": "https://godotengine.org/asset-library/asset/1718"
+      },
+      "versions": {
+        "3.0.1": {
+          "download_url": "https://codeload.github.com/mcunha-br/virtual_joystick_godot4/zip/3e11e11b84f94ac92fcca4e9c5a38a197f27cb20",
+          "archive_sha256": "da8d4f30462bb12ee2c1a91b53d9118737607973ea32c8e0dd07780904f9cf5b",
+          "strip_single_root": true,
+          "subfolder": "addons/virtual_joystick",
+          "godot_version": ">=4.0.0 <5.0.0",
           "requires_editor": true
         }
       }
