@@ -1,7 +1,7 @@
 {
   "index_version": 1,
   "name": "gdpm-registry",
-  "generated_at": "2026-12-31T10:07:49Z",
+  "generated_at": "2026-12-31T10:18:58Z",
   "layout": "inline",
   "packages": {
     "2d_shapes": {
@@ -125,6 +125,18 @@
         "editor",
         "code-generation",
         "constants"
+      ]
+    },
+    "aseprite_file": {
+      "latest": "0.0.4",
+      "description": "Read Aseprite layers, frames and metadata from GDScript without an external application.",
+      "godot_versions": ">=4.1.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "library",
+        "2d",
+        "aseprite"
       ]
     },
     "aseprite_spritesheet_importer": {
@@ -678,6 +690,18 @@
         "geometry"
       ]
     },
+    "dropin_ragdoll": {
+      "latest": "1.1.0",
+      "description": "Generate a humanoid ragdoll from a Skeleton3D and blend back to animation.",
+      "godot_versions": ">=4.7.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "3d",
+        "physics",
+        "animation"
+      ]
+    },
     "dual_cursor_ui": {
       "latest": "0.8.0",
       "description": "DualCursor UI supports independent local player cursors over Control nodes.",
@@ -1054,6 +1078,17 @@
       "bridge_source": "assetlib",
       "godot_versions": ">=4.4.0 <5.0.0"
     },
+    "godot_autosim": {
+      "latest": "0.2.0",
+      "description": "Run seeded game simulations with adapters and bot strategies to generate balance reports.",
+      "godot_versions": ">=4.6.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "testing",
+        "simulation"
+      ]
+    },
     "godot_doctor": {
       "latest": "2.2.0",
       "description": "Godot Doctor validates scenes, resources and node configuration against declarative rules.",
@@ -1074,6 +1109,17 @@
         "editor",
         "ui",
         "licensing"
+      ]
+    },
+    "godot_object_serializer": {
+      "latest": "0.3.0",
+      "description": "Serialize registered GDScript objects and built-in values to JSON or binary data.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "serialization",
+        "data"
       ]
     },
     "godot_scml_importer": {
@@ -2203,6 +2249,17 @@
         "export"
       ]
     },
+    "reusable-ui-components": {
+      "latest": "1.1.0",
+      "description": "Compose reusable Godot controls for lists, icon counters, buttons and wrapped 2D nodes.",
+      "godot_versions": ">=4.5.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "library",
+        "ui",
+        "controls"
+      ]
+    },
     "rich_text_3d": {
       "latest": "0.1.3",
       "description": "Rich Text 3D renders BBCode-formatted labels in 3D scenes.",
@@ -2444,6 +2501,18 @@
         "scripts"
       ]
     },
+    "sdf_visual_shader_nodes": {
+      "latest": "1.1.0",
+      "description": "Add signed distance functions for 2D and 3D shapes to Visual Shaders.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "shaders",
+        "3d",
+        "2d"
+      ]
+    },
     "settings_menu": {
       "latest": "1.0.1",
       "description": "Settings Menu Lite adds a reusable options scene with persistent game preferences.",
@@ -2487,6 +2556,17 @@
         "editor",
         "testing",
         "release"
+      ]
+    },
+    "signal_extensions": {
+      "latest": "1.0.0",
+      "description": "Compose signal streams with filters, debounce operators and disposable subscriptions.",
+      "godot_versions": ">=4.5.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "signals",
+        "reactive"
       ]
     },
     "signals": {
@@ -2706,6 +2786,17 @@
         "effects"
       ]
     },
+    "swap_back_array": {
+      "latest": "2.0.0",
+      "description": "Remove unordered array elements by replacing them with the last element, with optional node lookup.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "library",
+        "collections",
+        "performance"
+      ]
+    },
     "switch_manager": {
       "latest": "2.1.0",
       "description": "Switch Manager tracks one-time events such as encounters or branching dialogue choices.",
@@ -2830,6 +2921,17 @@
         "editor",
         "localization",
         "json"
+      ]
+    },
+    "tween_composer": {
+      "latest": "0.6.1",
+      "description": "Build reusable tween sequences for UI, 2D and 3D nodes using Inspector resources.",
+      "godot_versions": ">=4.4.1 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "library",
+        "animation",
+        "tween"
       ]
     },
     "tween_orchestrator": {
@@ -2984,6 +3086,18 @@
         "editor",
         "3d",
         "modeling"
+      ]
+    },
+    "warp_viewport_container": {
+      "latest": "1.0.0",
+      "description": "Apply viewport distortion and remap pointer input with the same warp shape.",
+      "godot_versions": ">=4.5.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "library",
+        "ui",
+        "shaders",
+        "input"
       ]
     },
     "waterbox": {
@@ -3331,6 +3445,29 @@
         }
       },
       "store_url": "https://store.godotengine.org/asset/saku/anvil/"
+    },
+    "aseprite_file": {
+      "schema_version": 1,
+      "name": "aseprite_file",
+      "description": "Read Aseprite layers, frames and metadata from GDScript without an external application.",
+      "latest": "0.0.4",
+      "license": "MIT",
+      "homepage": "https://github.com/lucacicada/godot-aseprite",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4307,
+        "asset_url": "https://godotengine.org/asset-library/asset/4307"
+      },
+      "versions": {
+        "0.0.4": {
+          "download_url": "https://codeload.github.com/lucacicada/godot-aseprite/zip/edf589b101595555e3f301dbe07fbcfea00bacef",
+          "archive_sha256": "6c332deb27c3b005b0c7514b16907739ebb52560dde234b139c1f1822ff3ac34",
+          "strip_single_root": true,
+          "subfolder": "addons/aseprite_file",
+          "godot_version": ">=4.1.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
     },
     "aseprite_spritesheet_importer": {
       "name": "aseprite_spritesheet_importer",
@@ -4510,6 +4647,28 @@
         }
       }
     },
+    "dropin_ragdoll": {
+      "schema_version": 1,
+      "name": "dropin_ragdoll",
+      "description": "Generate a humanoid ragdoll from a Skeleton3D and blend back to animation.",
+      "latest": "1.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/debugalot/drop-in-ragdoll",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5582,
+        "asset_url": "https://godotengine.org/asset-library/asset/5582"
+      },
+      "versions": {
+        "1.1.0": {
+          "download_url": "https://codeload.github.com/debugalot/drop-in-ragdoll/zip/daa15afaf5be07c630419528dea6e7302a004d7e",
+          "archive_sha256": "eb4c5c7f6581697923e10520812acb0825b3c3275df8848ac6df4ff3e863c8bf",
+          "strip_single_root": true,
+          "subfolder": "addons/dropin_ragdoll",
+          "godot_version": ">=4.7.0 <5.0.0"
+        }
+      }
+    },
     "dual_cursor_ui": {
       "schema_version": 1,
       "name": "dual_cursor_ui",
@@ -5304,6 +5463,28 @@
         }
       }
     },
+    "godot_autosim": {
+      "schema_version": 1,
+      "name": "godot_autosim",
+      "description": "Run seeded game simulations with adapters and bot strategies to generate balance reports.",
+      "latest": "0.2.0",
+      "license": "MIT",
+      "homepage": "https://github.com/applesnort/godot-autosim",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5002,
+        "asset_url": "https://godotengine.org/asset-library/asset/5002"
+      },
+      "versions": {
+        "0.2.0": {
+          "download_url": "https://codeload.github.com/applesnort/godot-autosim/zip/686f04342a45097cf93f3232c6423f25d4ae5404",
+          "archive_sha256": "e0bdf8ad720cab3d9a805a392af2af9cc4abdb488f1f00d245b069a77f5a14f7",
+          "strip_single_root": true,
+          "subfolder": "addons/godot_autosim",
+          "godot_version": ">=4.6.0 <5.0.0"
+        }
+      }
+    },
     "godot_doctor": {
       "schema_version": 1,
       "name": "godot_doctor",
@@ -5347,6 +5528,28 @@
           "subfolder": "addons/godot_licensing",
           "godot_version": ">=4.3.0 <5.0.0",
           "requires_editor": true
+        }
+      }
+    },
+    "godot_object_serializer": {
+      "schema_version": 1,
+      "name": "godot_object_serializer",
+      "description": "Serialize registered GDScript objects and built-in values to JSON or binary data.",
+      "latest": "0.3.0",
+      "license": "MIT",
+      "homepage": "https://github.com/cretezy/godot-object-serializer",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3940,
+        "asset_url": "https://godotengine.org/asset-library/asset/3940"
+      },
+      "versions": {
+        "0.3.0": {
+          "download_url": "https://codeload.github.com/cretezy/godot-object-serializer/zip/e2d36a573de0d8989868cb4f0c4e82d01f67af47",
+          "archive_sha256": "66d4dcc6fce08ebc13d5fe52abedb3d970c06ab12e6ed6445dc2d00ef6b9edd1",
+          "strip_single_root": true,
+          "subfolder": "addons/godot_object_serializer",
+          "godot_version": ">=4.4.0 <5.0.0"
         }
       }
     },
@@ -7742,6 +7945,31 @@
       },
       "store_url": "https://store.godotengine.org/asset/allenwp/resource-remaps/"
     },
+    "reusable-ui-components": {
+      "schema_version": 1,
+      "name": "reusable-ui-components",
+      "description": "Compose reusable Godot controls for lists, icon counters, buttons and wrapped 2D nodes.",
+      "latest": "1.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/dodoveloper/godot-reusable-ui-components",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "reusable-ui-components",
+        "publisher": "dodoveloper",
+        "release_id": 8067,
+        "store_url": "https://store.godotengine.org/asset/dodoveloper/reusable-ui-components/"
+      },
+      "versions": {
+        "1.1.0": {
+          "download_url": "https://codeload.github.com/dodoveloper/godot-reusable-ui-components/zip/521cd41380eed11ca0852ebffd386a802e6f18b5",
+          "archive_sha256": "a680e46193d2b890deab1bc0290c8d4cab077247fa7f007a2a20e5af409b5400",
+          "strip_single_root": true,
+          "subfolder": "addons/reusable-ui-components",
+          "godot_version": ">=4.5.0 <5.0.0"
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/dodoveloper/reusable-ui-components/"
+    },
     "rich_text_3d": {
       "schema_version": 1,
       "name": "rich_text_3d",
@@ -8265,6 +8493,28 @@
         }
       }
     },
+    "sdf_visual_shader_nodes": {
+      "schema_version": 1,
+      "name": "sdf_visual_shader_nodes",
+      "description": "Add signed distance functions for 2D and 3D shapes to Visual Shaders.",
+      "latest": "1.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/kubaxius/sdfaddon",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2691,
+        "asset_url": "https://godotengine.org/asset-library/asset/2691"
+      },
+      "versions": {
+        "1.1.0": {
+          "download_url": "https://codeload.github.com/kubaxius/sdfaddon/zip/66477849fd667900fe45e2c1589fb9cc3d0abc65",
+          "archive_sha256": "fbb99c2130dbdde59c40e479b0025e47a8f087913d2e7ed452ac55239fdf2036",
+          "strip_single_root": true,
+          "subfolder": "addons/sdf_visual_shader_nodes",
+          "godot_version": ">=4.2.0 <5.0.0"
+        }
+      }
+    },
     "settings_menu": {
       "schema_version": 1,
       "name": "settings_menu",
@@ -8356,6 +8606,28 @@
           "subfolder": "addons/shipkit_public_demo_readiness",
           "godot_version": ">=4.2.0 <5.0.0",
           "requires_editor": true
+        }
+      }
+    },
+    "signal_extensions": {
+      "schema_version": 1,
+      "name": "signal_extensions",
+      "description": "Compose signal streams with filters, debounce operators and disposable subscriptions.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/minami110/godot-signal-extensions",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3661,
+        "asset_url": "https://godotengine.org/asset-library/asset/3661"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/minami110/godot-signal-extensions/zip/d4eb7101069770b457232ac5b231b2b2cc941421",
+          "archive_sha256": "688bf108ce6aa008ace3f199e2569a77c2b1071b4f0312e7f60cb336fdc6305c",
+          "strip_single_root": true,
+          "subfolder": "addons/signal_extensions",
+          "godot_version": ">=4.5.0 <5.0.0"
         }
       }
     },
@@ -8819,6 +9091,31 @@
         }
       }
     },
+    "swap_back_array": {
+      "schema_version": 1,
+      "name": "swap_back_array",
+      "description": "Remove unordered array elements by replacing them with the last element, with optional node lookup.",
+      "latest": "2.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/plaught-armor/swapbackarray",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "swapback-array",
+        "publisher": "plaught-armor",
+        "release_id": 2351,
+        "store_url": "https://store.godotengine.org/asset/plaught-armor/swapback-array/"
+      },
+      "versions": {
+        "2.0.0": {
+          "download_url": "https://codeload.github.com/plaught-armor/swapbackarray/zip/000d92c28c5cb400ead44145a30530736bcc0894",
+          "archive_sha256": "f7ca0ccd4368e92a09aec4590f5983385c945593629a5cda80105d3bb6b1287c",
+          "strip_single_root": true,
+          "subfolder": "addons/swap_back_array",
+          "godot_version": ">=4.4.0 <5.0.0"
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/plaught-armor/swapback-array/"
+    },
     "switch_manager": {
       "schema_version": 1,
       "name": "switch_manager",
@@ -9076,6 +9373,31 @@
           "requires_editor": true
         }
       }
+    },
+    "tween_composer": {
+      "schema_version": 1,
+      "name": "tween_composer",
+      "description": "Build reusable tween sequences for UI, 2D and 3D nodes using Inspector resources.",
+      "latest": "0.6.1",
+      "license": "MIT",
+      "homepage": "https://github.com/gurbsgurbs/tween-composer-godot",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "tween-composer",
+        "publisher": "gurbsgurbs",
+        "release_id": 8889,
+        "store_url": "https://store.godotengine.org/asset/gurbsgurbs/tween-composer/"
+      },
+      "versions": {
+        "0.6.1": {
+          "download_url": "https://codeload.github.com/gurbsgurbs/tween-composer-godot/zip/657aa15f45ea4e40d51a35c6ec7890a159654165",
+          "archive_sha256": "1151f48eaa4db5cd1aeffbae76308493de14ae343e8a050e799b49e1b073e4b2",
+          "strip_single_root": true,
+          "subfolder": "addons/tween_composer",
+          "godot_version": ">=4.4.1 <5.0.0"
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/gurbsgurbs/tween-composer/"
     },
     "tween_orchestrator": {
       "schema_version": 1,
@@ -9404,6 +9726,31 @@
         }
       },
       "store_url": "https://store.godotengine.org/asset/alsahly/wall-sculpt/"
+    },
+    "warp_viewport_container": {
+      "schema_version": 1,
+      "name": "warp_viewport_container",
+      "description": "Apply viewport distortion and remap pointer input with the same warp shape.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/bunkwire2x8/warpviewportcontainer",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "warpviewportcontainer",
+        "publisher": "bunkwire2x8",
+        "release_id": 8091,
+        "store_url": "https://store.godotengine.org/asset/bunkwire2x8/warpviewportcontainer/"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/bunkwire2x8/warpviewportcontainer/zip/0446edee617c5b4a33f9aa34b1594cfb48513d8d",
+          "archive_sha256": "c59ba60a8a162e308f5d6d108a0f81fc814646ed0f0f170a9a51b8cb374d577d",
+          "strip_single_root": true,
+          "subfolder": "addons/warp_viewport_container",
+          "godot_version": ">=4.5.0 <5.0.0"
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/bunkwire2x8/warpviewportcontainer/"
     },
     "waterbox": {
       "schema_version": 1,
