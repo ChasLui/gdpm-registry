@@ -1,9 +1,20 @@
 {
   "index_version": 1,
   "name": "gdpm-registry",
-  "generated_at": "2026-12-31T07:45:49Z",
+  "generated_at": "2026-12-31T08:01:37Z",
   "layout": "inline",
   "packages": {
+    "anvil": {
+      "latest": "5.0.0",
+      "description": "Anvil generates GDScript and C# constants for project groups, input actions and other named settings.",
+      "godot_versions": ">=4.6.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "editor",
+        "code-generation",
+        "constants"
+      ]
+    },
     "aseprite_spritesheet_importer": {
       "latest": "1.0.0",
       "description": "Aseprite Spritesheet Importer converts exported sprite sheets into Godot animations.",
@@ -87,6 +98,17 @@
       ],
       "bridge_source": "asset_store"
     },
+    "dev-console": {
+      "latest": "1.3.0",
+      "description": "DevConsole provides an in-game command console with custom commands and configurable presentation.",
+      "godot_versions": ">=4.5.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "debug",
+        "commands",
+        "console"
+      ]
+    },
     "dialogue_manager": {
       "latest": "4.3.0",
       "description": "Dialogue Manager edits branching conversations and runs dialogue with game state.",
@@ -118,6 +140,40 @@
         "state-machine"
       ]
     },
+    "font_auto_size_labels": {
+      "latest": "1.1.7",
+      "description": "Font Auto Size Labels adjusts label font size to fit the available space.",
+      "godot_versions": ">=4.6.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "ui",
+        "typography",
+        "layout"
+      ]
+    },
+    "func_godot": {
+      "latest": "2025.12.0",
+      "description": "FuncGodot turns Quake MAP levels and entity definitions into Godot scenes.",
+      "godot_versions": ">=4.5.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "3d",
+        "levels",
+        "importer",
+        "editor"
+      ]
+    },
+    "gameconsole": {
+      "latest": "0.6.4",
+      "description": "Game Console registers typed commands in a configurable in-game console.",
+      "godot_versions": ">=4.4.0 <=4.7.99",
+      "bridge_source": "asset_store",
+      "tags": [
+        "debug",
+        "console",
+        "commands"
+      ]
+    },
     "gdfxr": {
       "latest": "2.1.0",
       "description": "Gdfxr creates retro sound effects with an in-editor synthesizer.",
@@ -127,6 +183,17 @@
         "audio",
         "editor",
         "effects"
+      ]
+    },
+    "gdscript-linter": {
+      "latest": "3.3.0",
+      "description": "GDScript Linter checks script quality and reports configurable rules in the editor or CLI.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "gdscript",
+        "lint"
       ]
     },
     "gdscript-templates": {
@@ -150,6 +217,28 @@
       ],
       "bridge_source": "assetlib"
     },
+    "global_asset_manager": {
+      "latest": "2.1.5",
+      "description": "Global Asset Manager catalogs local assets, tags them and imports selected files into a project.",
+      "godot_versions": ">=4.3.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "editor",
+        "assets",
+        "import"
+      ]
+    },
+    "godot-plugin-refresher": {
+      "latest": "1.2.0",
+      "description": "Godot Plugin Refresher toggles a selected editor plugin from the toolbar.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "editor",
+        "productivity",
+        "plugins"
+      ]
+    },
     "godot-xr-tools": {
       "latest": "4.5.2",
       "tags": [
@@ -160,6 +249,17 @@
       "description": "Godot XR Tools provides movement, interaction and hand controls for XR projects.",
       "bridge_source": "assetlib",
       "godot_versions": ">=4.4.0 <5.0.0"
+    },
+    "godot_doctor": {
+      "latest": "2.2.0",
+      "description": "Godot Doctor validates scenes, resources and node configuration against declarative rules.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "validation",
+        "testing"
+      ]
     },
     "godot_state_charts": {
       "latest": "0.22.5",
@@ -192,6 +292,18 @@
       ],
       "bridge_source": "asset_store"
     },
+    "health_hitbox_hurtbox": {
+      "latest": "5.0.4",
+      "description": "Health, Hitboxes and Hurtboxes provides damage, healing and hit detection components for 2D and 3D games.",
+      "godot_versions": ">=4.5.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "2d",
+        "3d",
+        "gameplay",
+        "combat"
+      ]
+    },
     "hexagon_tilemaplayer": {
       "latest": "2.6.0",
       "description": "Hexagon TileMapLayer adds cube coordinates and A* navigation to hex grids.",
@@ -212,6 +324,17 @@
         "ui"
       ],
       "bridge_source": "asset_store"
+    },
+    "instance_log": {
+      "latest": "1.0.0",
+      "description": "Instance Log distinguishes messages from multiple concurrent game instances in the Godot editor.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "debug",
+        "logs",
+        "multiplayer"
+      ]
     },
     "juicee": {
       "latest": "1.2.0",
@@ -274,6 +397,17 @@
       ],
       "bridge_source": "asset_store"
     },
+    "lospec_palette_importer": {
+      "latest": "1.0.0",
+      "description": "Lospec Palette Importer turns palette files and Lospec palettes into Godot ColorPalette resources.",
+      "godot_versions": ">=4.6.0 <=4.7.99",
+      "bridge_source": "asset_store",
+      "tags": [
+        "editor",
+        "colors",
+        "palette"
+      ]
+    },
     "lowpolyterrain": {
       "latest": "1.1.4",
       "description": "Low Poly Terrain Builder sculpts stylized terrain meshes in the editor.",
@@ -283,6 +417,28 @@
         "3d",
         "terrain",
         "editor"
+      ]
+    },
+    "maaacks_credits_scene": {
+      "latest": "1.8.1",
+      "description": "Maaack's Credits Scene displays scrolling credits from a Markdown attribution file.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "ui",
+        "credits",
+        "markdown"
+      ]
+    },
+    "maaacks_scene_loader": {
+      "latest": "1.8.0",
+      "description": "Maaack's Scene Loader adds a loading screen and progress bar for scene changes.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "scenes",
+        "loading",
+        "ui"
       ]
     },
     "markdownlabel": {
@@ -305,6 +461,17 @@
       ],
       "bridge_source": "assetlib"
     },
+    "perspective_quads": {
+      "latest": "1.0.1",
+      "description": "Perspective Quads maps sprites onto convex quadrilaterals for four-point perspective effects.",
+      "godot_versions": ">=4.6.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "2d",
+        "rendering",
+        "sprites"
+      ]
+    },
     "phantom_camera": {
       "latest": "0.12.1",
       "description": "Phantom Camera controls camera tracking, framing and transitions in 2D and 3D.",
@@ -325,6 +492,28 @@
         "productivity"
       ],
       "bridge_source": "asset_store"
+    },
+    "project_statistics": {
+      "latest": "1.2.0",
+      "description": "Godot Project Statistics summarizes project files and script metrics in the editor.",
+      "godot_versions": ">=4.6.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "editor",
+        "statistics",
+        "project"
+      ]
+    },
+    "proto_shape": {
+      "latest": "1.2.0",
+      "description": "ProtoShape builds adjustable 3D blockout shapes including ramps and stairs.",
+      "godot_versions": ">=4.7.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "3d",
+        "prototyping"
+      ]
     },
     "puzzle_dependencies": {
       "latest": "3.0.1",
@@ -419,6 +608,17 @@
         "transitions"
       ]
     },
+    "scene_tools": {
+      "latest": "0.8.2",
+      "description": "Scene Tools places assets from reusable collections into 3D levels.",
+      "godot_versions": ">=4.3.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "3d",
+        "level-design"
+      ]
+    },
     "script-ide": {
       "latest": "2.3.0",
       "description": "Script IDE adds split views, multiline tabs and outlines to the script editor.",
@@ -428,6 +628,28 @@
         "editor"
       ],
       "bridge_source": "asset_store"
+    },
+    "script_panel_plus": {
+      "latest": "1.9.1",
+      "description": "Script Panel Plus adds custom navigation and organization to the script editor.",
+      "godot_versions": ">=4.3.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "productivity",
+        "scripts"
+      ]
+    },
+    "shift": {
+      "latest": "1.2.0",
+      "description": "Shift provides vehicle simulation components for four-wheeled vehicles in Godot 4.7 and later.",
+      "godot_versions": ">=4.7.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "3d",
+        "vehicles",
+        "physics"
+      ]
     },
     "simplegrasstextured": {
       "latest": "2.1.2",
@@ -501,6 +723,17 @@
       ],
       "bridge_source": "assetlib"
     },
+    "vn_engine": {
+      "latest": "0.39.0",
+      "description": "Visual Novel Engine reads plain text scenarios and Godot resources for branching stories.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "dialogue",
+        "narrative",
+        "visual-novel"
+      ]
+    },
     "world_brush": {
       "latest": "0.4.0",
       "description": "World Brush paints and scatters objects in 3D scenes.",
@@ -525,6 +758,32 @@
     }
   },
   "package_details": {
+    "anvil": {
+      "schema_version": 1,
+      "name": "anvil",
+      "description": "Anvil generates GDScript and C# constants for project groups, input actions and other named settings.",
+      "latest": "5.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/ahmedgd1/anvil",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "anvil",
+        "publisher": "saku",
+        "release_id": 9894,
+        "store_url": "https://store.godotengine.org/asset/saku/anvil/"
+      },
+      "versions": {
+        "5.0.0": {
+          "download_url": "https://codeload.github.com/ahmedgd1/anvil/zip/a29589f1e757ea0e94abf232363e4fec89bb59cc",
+          "archive_sha256": "f9c55d55dab213af04e4e7badaad001072d195bd6b586479771602a0149a3e11",
+          "strip_single_root": true,
+          "subfolder": "addons/anvil",
+          "godot_version": ">=4.6.0 <5.0.0",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/saku/anvil/"
+    },
     "aseprite_spritesheet_importer": {
       "name": "aseprite_spritesheet_importer",
       "schema_version": 1,
@@ -719,6 +978,31 @@
         }
       }
     },
+    "dev-console": {
+      "schema_version": 1,
+      "name": "dev-console",
+      "description": "DevConsole provides an in-game command console with custom commands and configurable presentation.",
+      "latest": "1.3.0",
+      "license": "MIT",
+      "homepage": "https://github.com/cherttov/godot-dev-console",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "developer-game-console",
+        "publisher": "cherttov",
+        "release_id": 9321,
+        "store_url": "https://store.godotengine.org/asset/cherttov/developer-game-console/"
+      },
+      "versions": {
+        "1.3.0": {
+          "download_url": "https://codeload.github.com/cherttov/godot-dev-console/zip/0628ccc6617465845e5631da541c23b2ae4069ab",
+          "archive_sha256": "1f4de5b6cce8c0910b6d7ebd186b13e307cd1c529678270c8ba0965b6c3a5b0d",
+          "strip_single_root": true,
+          "subfolder": "addons/dev-console",
+          "godot_version": ">=4.5.0 <5.0.0"
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/cherttov/developer-game-console/"
+    },
     "dialogue_manager": {
       "name": "dialogue_manager",
       "schema_version": 1,
@@ -794,6 +1078,76 @@
       },
       "store_url": "https://store.godotengine.org/asset/iamyoki/finite-state-machine/"
     },
+    "font_auto_size_labels": {
+      "schema_version": 1,
+      "name": "font_auto_size_labels",
+      "description": "Font Auto Size Labels adjusts label font size to fit the available space.",
+      "latest": "1.1.7",
+      "license": "MIT",
+      "homepage": "https://github.com/LuisEscorza/GodotFontAutoSizeLabels",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2866,
+        "asset_url": "https://godotengine.org/asset-library/asset/2866"
+      },
+      "versions": {
+        "1.1.7": {
+          "download_url": "https://github.com/LuisEscorza/GodotFontAutoSizeLabels/releases/download/v1.1.7_godot_4.6/GodotFontAutoSizeLabels-1.1.7_godot_4.6.zip",
+          "archive_sha256": "f3de81457dd5afc2d6d298856d951903e9c1e4104c2a540cf2997ecba2886406",
+          "strip_single_root": true,
+          "subfolder": "addons/font_auto_size_labels",
+          "godot_version": ">=4.6.0 <5.0.0"
+        }
+      }
+    },
+    "func_godot": {
+      "schema_version": 1,
+      "name": "func_godot",
+      "description": "FuncGodot turns Quake MAP levels and entity definitions into Godot scenes.",
+      "latest": "2025.12.0",
+      "license": "MIT",
+      "homepage": "https://github.com/func-godot/func_godot_plugin",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 1631,
+        "asset_url": "https://godotengine.org/asset-library/asset/1631"
+      },
+      "versions": {
+        "2025.12.0": {
+          "download_url": "https://codeload.github.com/func-godot/func_godot_plugin/zip/169f2dd1461c0f166c81bf7e8c4fd6bce8af3a8a",
+          "archive_sha256": "36dc1c405fa923e161dde3c960b3636513019ab9a598019122b1f121db76e40c",
+          "strip_single_root": true,
+          "subfolder": "addons/func_godot",
+          "godot_version": ">=4.5.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
+    "gameconsole": {
+      "schema_version": 1,
+      "name": "gameconsole",
+      "description": "Game Console registers typed commands in a configurable in-game console.",
+      "latest": "0.6.4",
+      "license": "MIT",
+      "homepage": "https://github.com/xanatosx/godot-game-console",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "game-developer-console",
+        "publisher": "xanatos",
+        "release_id": 5408,
+        "store_url": "https://store.godotengine.org/asset/xanatos/game-developer-console/"
+      },
+      "versions": {
+        "0.6.4": {
+          "download_url": "https://codeload.github.com/xanatosx/godot-game-console/zip/8f1cd61621854d9a2c51653182dcc1e2c13fb897",
+          "archive_sha256": "0806ec1c7291941746802f9f079aad3b6316995c1aba5cdb6b73c84a35df1d8e",
+          "strip_single_root": true,
+          "subfolder": "addons/gameconsole",
+          "godot_version": ">=4.4.0 <=4.7.99"
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/xanatos/game-developer-console/"
+    },
     "gdfxr": {
       "schema_version": 1,
       "name": "gdfxr",
@@ -819,6 +1173,29 @@
         }
       },
       "store_url": "https://store.godotengine.org/asset/timothyqiu/gdfxr/"
+    },
+    "gdscript-linter": {
+      "schema_version": 1,
+      "name": "gdscript-linter",
+      "description": "GDScript Linter checks script quality and reports configurable rules in the editor or CLI.",
+      "latest": "3.3.0",
+      "license": "MIT",
+      "homepage": "https://github.com/graydwarf/godot-gdscript-linter",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4612,
+        "asset_url": "https://godotengine.org/asset-library/asset/4612"
+      },
+      "versions": {
+        "3.3.0": {
+          "download_url": "https://codeload.github.com/graydwarf/godot-gdscript-linter/zip/aeeae7d9af260f5e17f7c95ab5e77790d48e46e2",
+          "archive_sha256": "5ebc24ba2c84b0e459d75100d10a81f6f13dff7067b4849b7b08a40a605e0d55",
+          "strip_single_root": true,
+          "subfolder": "addons/gdscript-linter",
+          "godot_version": ">=4.0.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
     },
     "gdscript-templates": {
       "schema_version": 1,
@@ -868,6 +1245,58 @@
         }
       }
     },
+    "global_asset_manager": {
+      "schema_version": 1,
+      "name": "global_asset_manager",
+      "description": "Global Asset Manager catalogs local assets, tags them and imports selected files into a project.",
+      "latest": "2.1.5",
+      "license": "MIT",
+      "homepage": "https://github.com/sn1ks0h/global-asset-manager",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "global-asset-manager",
+        "publisher": "sn1ks0h",
+        "release_id": 8120,
+        "store_url": "https://store.godotengine.org/asset/sn1ks0h/global-asset-manager/"
+      },
+      "versions": {
+        "2.1.5": {
+          "download_url": "https://codeload.github.com/sn1ks0h/global-asset-manager/zip/6695b25037f5cdb3f777581a0c2c7315fd68df63",
+          "archive_sha256": "b7ed146004edfc2584166d7de024e75d3d4d331fad300ef0a1cde9bc02afd8fe",
+          "strip_single_root": true,
+          "subfolder": "addons/global_asset_manager",
+          "godot_version": ">=4.3.0 <5.0.0",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/sn1ks0h/global-asset-manager/"
+    },
+    "godot-plugin-refresher": {
+      "schema_version": 1,
+      "name": "godot-plugin-refresher",
+      "description": "Godot Plugin Refresher toggles a selected editor plugin from the toolbar.",
+      "latest": "1.2.0",
+      "license": "MIT",
+      "homepage": "https://github.com/godot-extended-libraries/godot-plugin-refresher",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "godot-plugin-refresher",
+        "publisher": "willnationsdev",
+        "release_id": 1487,
+        "store_url": "https://store.godotengine.org/asset/willnationsdev/godot-plugin-refresher/"
+      },
+      "versions": {
+        "1.2.0": {
+          "download_url": "https://codeload.github.com/godot-extended-libraries/godot-plugin-refresher/zip/b453d1b90d527f97949938d732adad6ced7e7433",
+          "archive_sha256": "46106ae0aba8f26246d633ad39b8c832a720f3474a2a57a0d98f3f727e15f5c6",
+          "strip_single_root": true,
+          "subfolder": "addons/godot-plugin-refresher",
+          "godot_version": ">=4.2.0 <5.0.0",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/willnationsdev/godot-plugin-refresher/"
+    },
     "godot-xr-tools": {
       "name": "godot-xr-tools",
       "schema_version": 1,
@@ -887,6 +1316,29 @@
           "strip_single_root": true,
           "subfolder": "addons/godot-xr-tools",
           "godot_version": ">=4.4.0 <5.0.0"
+        }
+      }
+    },
+    "godot_doctor": {
+      "schema_version": 1,
+      "name": "godot_doctor",
+      "description": "Godot Doctor validates scenes, resources and node configuration against declarative rules.",
+      "latest": "2.2.0",
+      "license": "MIT",
+      "homepage": "https://github.com/codevogel/godot_doctor",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4374,
+        "asset_url": "https://godotengine.org/asset-library/asset/4374"
+      },
+      "versions": {
+        "2.2.0": {
+          "download_url": "https://codeload.github.com/codevogel/godot_doctor/zip/6ded179ae47098fe6bf0f31e83f05aeb94e93584",
+          "archive_sha256": "c050a103495c392defbf2130d3f19704c737bc3ed905bc48f07c3f503ed487da",
+          "strip_single_root": true,
+          "subfolder": "addons/godot_doctor",
+          "godot_version": ">=4.0.0 <5.0.0",
+          "requires_editor": true
         }
       }
     },
@@ -962,6 +1414,28 @@
         }
       }
     },
+    "health_hitbox_hurtbox": {
+      "schema_version": 1,
+      "name": "health_hitbox_hurtbox",
+      "description": "Health, Hitboxes and Hurtboxes provides damage, healing and hit detection components for 2D and 3D games.",
+      "latest": "5.0.4",
+      "license": "MIT",
+      "homepage": "https://github.com/cluttered-code/godot-health-hitbox-hurtbox",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3636,
+        "asset_url": "https://godotengine.org/asset-library/asset/3636"
+      },
+      "versions": {
+        "5.0.4": {
+          "download_url": "https://github.com/cluttered-code/godot-health-hitbox-hurtbox/releases/download/v5.0.4/godot-health-hitbox-hurtbox-5.0.4.zip",
+          "archive_sha256": "73d6c3a94e9e41cedb5af63cc5a64187b058c2e31ba5c1d345fe36ad5f53d73b",
+          "strip_single_root": true,
+          "subfolder": "addons/health_hitbox_hurtbox",
+          "godot_version": ">=4.5.0 <5.0.0"
+        }
+      }
+    },
     "hexagon_tilemaplayer": {
       "schema_version": 1,
       "name": "hexagon_tilemaplayer",
@@ -1008,6 +1482,31 @@
           "godot_version": ">=4.6.0 <5.0.0"
         }
       }
+    },
+    "instance_log": {
+      "schema_version": 1,
+      "name": "instance_log",
+      "description": "Instance Log distinguishes messages from multiple concurrent game instances in the Godot editor.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/codevogel/godot_instance_log",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "instance-log",
+        "publisher": "codevogel",
+        "release_id": 5140,
+        "store_url": "https://store.godotengine.org/asset/codevogel/instance-log/"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/codevogel/godot_instance_log/zip/f2417c951198257a96d043a6fafc19c7003ed700",
+          "archive_sha256": "ea523819a7f192549a7fa43a243ccd27c5edbd187a0f793d156b158490389f86",
+          "strip_single_root": true,
+          "subfolder": "addons/instance_log",
+          "godot_version": ">=4.0.0 <5.0.0"
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/codevogel/instance-log/"
     },
     "juicee": {
       "name": "juicee",
@@ -1147,6 +1646,32 @@
         }
       }
     },
+    "lospec_palette_importer": {
+      "schema_version": 1,
+      "name": "lospec_palette_importer",
+      "description": "Lospec Palette Importer turns palette files and Lospec palettes into Godot ColorPalette resources.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/sxmxc/godot_lospec_palette_importer",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "lospec-pallet-importer",
+        "publisher": "voidmoose",
+        "release_id": 6866,
+        "store_url": "https://store.godotengine.org/asset/voidmoose/lospec-pallet-importer/"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/sxmxc/godot_lospec_palette_importer/zip/1f11646f52bf7067a20ad0efe67dbf90d6d8796e",
+          "archive_sha256": "229696594fb94b95b71eab2d1b47832c73d8d98689e36a2675f992fe1627ea45",
+          "strip_single_root": true,
+          "subfolder": "addons/lospec_palette_importer",
+          "godot_version": ">=4.6.0 <=4.7.99",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/voidmoose/lospec-pallet-importer/"
+    },
     "lowpolyterrain": {
       "schema_version": 1,
       "name": "lowpolyterrain",
@@ -1172,6 +1697,50 @@
         }
       },
       "store_url": "https://store.godotengine.org/asset/fabians/low-poly-terrain-builder/"
+    },
+    "maaacks_credits_scene": {
+      "schema_version": 1,
+      "name": "maaacks_credits_scene",
+      "description": "Maaack's Credits Scene displays scrolling credits from a Markdown attribution file.",
+      "latest": "1.8.1",
+      "license": "MIT",
+      "homepage": "https://github.com/maaack/godot-credits-scene",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2932,
+        "asset_url": "https://godotengine.org/asset-library/asset/2932"
+      },
+      "versions": {
+        "1.8.1": {
+          "download_url": "https://codeload.github.com/maaack/godot-credits-scene/zip/187353adb3b10b2352c7eeaf1171a874bb2c8082",
+          "archive_sha256": "34dcfccdf805737f9052945e856fa4af9a21547ea16580a9857cb4d10f7e7291",
+          "strip_single_root": true,
+          "subfolder": "addons/maaacks_credits_scene",
+          "godot_version": ">=4.4.0 <5.0.0"
+        }
+      }
+    },
+    "maaacks_scene_loader": {
+      "schema_version": 1,
+      "name": "maaacks_scene_loader",
+      "description": "Maaack's Scene Loader adds a loading screen and progress bar for scene changes.",
+      "latest": "1.8.0",
+      "license": "MIT",
+      "homepage": "https://github.com/maaack/godot-scene-loader",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2896,
+        "asset_url": "https://godotengine.org/asset-library/asset/2896"
+      },
+      "versions": {
+        "1.8.0": {
+          "download_url": "https://codeload.github.com/maaack/godot-scene-loader/zip/a6ee6fa9bfc174f541e5f6ec3aa87f5e812d4f36",
+          "archive_sha256": "5c22e9007484263a527a627fc5eb2d98692159dcbf9911d39d321f998fab9e09",
+          "strip_single_root": true,
+          "subfolder": "addons/maaacks_scene_loader",
+          "godot_version": ">=4.4.0 <5.0.0"
+        }
+      }
     },
     "markdownlabel": {
       "name": "markdownlabel",
@@ -1216,6 +1785,31 @@
           "godot_version": ">=4.0.0 <5.0.0"
         }
       }
+    },
+    "perspective_quads": {
+      "schema_version": 1,
+      "name": "perspective_quads",
+      "description": "Perspective Quads maps sprites onto convex quadrilaterals for four-point perspective effects.",
+      "latest": "1.0.1",
+      "license": "MIT",
+      "homepage": "https://github.com/bunkwire2x8/perspective-quads",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "perspective-quads",
+        "publisher": "bunkwire2x8",
+        "release_id": 6636,
+        "store_url": "https://store.godotengine.org/asset/bunkwire2x8/perspective-quads/"
+      },
+      "versions": {
+        "1.0.1": {
+          "download_url": "https://codeload.github.com/bunkwire2x8/perspective-quads/zip/c76f6dde69bbdb9b28a60740a084280acec6bd87",
+          "archive_sha256": "f876ffc56ba552ad1200da992aafeaf0d0b4ba5b33c4ca9cb7981638056cac73",
+          "strip_single_root": true,
+          "subfolder": "addons/perspective_quads",
+          "godot_version": ">=4.6.0 <5.0.0"
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/bunkwire2x8/perspective-quads/"
     },
     "phantom_camera": {
       "name": "phantom_camera",
@@ -1264,6 +1858,55 @@
           "strip_single_root": true,
           "subfolder": "addons/project-time-tracker",
           "godot_version": ">=4.7.0 <=4.7.99"
+        }
+      }
+    },
+    "project_statistics": {
+      "schema_version": 1,
+      "name": "project_statistics",
+      "description": "Godot Project Statistics summarizes project files and script metrics in the editor.",
+      "latest": "1.2.0",
+      "license": "MIT",
+      "homepage": "https://github.com/adam-ber-11/godot-project-statistics",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "godot-project-statistics",
+        "publisher": "adam-ber-11",
+        "release_id": 4326,
+        "store_url": "https://store.godotengine.org/asset/adam-ber-11/godot-project-statistics/"
+      },
+      "versions": {
+        "1.2.0": {
+          "download_url": "https://codeload.github.com/adam-ber-11/godot-project-statistics/zip/f4169c35d6d53155f75e2d8753d83d55472fee9c",
+          "archive_sha256": "668abc795898bd61db8cf96a81a20d7a27561de9465ec399777e4752f445b8ed",
+          "strip_single_root": true,
+          "subfolder": "addons/project_statistics",
+          "godot_version": ">=4.6.0 <5.0.0",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/adam-ber-11/godot-project-statistics/"
+    },
+    "proto_shape": {
+      "schema_version": 1,
+      "name": "proto_shape",
+      "description": "ProtoShape builds adjustable 3D blockout shapes including ramps and stairs.",
+      "latest": "1.2.0",
+      "license": "MIT",
+      "homepage": "https://github.com/hlcaptain/proto-shape",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2237,
+        "asset_url": "https://godotengine.org/asset-library/asset/2237"
+      },
+      "versions": {
+        "1.2.0": {
+          "download_url": "https://codeload.github.com/hlcaptain/proto-shape/zip/5e015e39487bdd0fb0e9b09c08fcff48c7df44be",
+          "archive_sha256": "0cdc42777980c698d6d9e062ab7ceb413446eb555f18dd8f1688210968e9322d",
+          "strip_single_root": true,
+          "subfolder": "addons/proto_shape",
+          "godot_version": ">=4.7.0 <5.0.0",
+          "requires_editor": true
         }
       }
     },
@@ -1479,6 +2122,29 @@
         }
       }
     },
+    "scene_tools": {
+      "schema_version": 1,
+      "name": "scene_tools",
+      "description": "Scene Tools places assets from reusable collections into 3D levels.",
+      "latest": "0.8.2",
+      "license": "MIT",
+      "homepage": "https://github.com/fstxz/scene_tools",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2846,
+        "asset_url": "https://godotengine.org/asset-library/asset/2846"
+      },
+      "versions": {
+        "0.8.2": {
+          "download_url": "https://codeload.github.com/fstxz/scene_tools/zip/1826014f2e5e556cd50c51c5c90100cbfa0a9012",
+          "archive_sha256": "afa1918507d2e78367ab4eb3943a16358712a4a9faecffdfaa72d346cc29ed0d",
+          "strip_single_root": true,
+          "subfolder": "addons/scene_tools",
+          "godot_version": ">=4.3.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
     "script-ide": {
       "name": "script-ide",
       "schema_version": 1,
@@ -1503,6 +2169,54 @@
           "godot_version": ">=4.5.0 <5.0.0"
         }
       }
+    },
+    "script_panel_plus": {
+      "schema_version": 1,
+      "name": "script_panel_plus",
+      "description": "Script Panel Plus adds custom navigation and organization to the script editor.",
+      "latest": "1.9.1",
+      "license": "MIT",
+      "homepage": "https://github.com/loregret/script-panel-plus",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 1978,
+        "asset_url": "https://godotengine.org/asset-library/asset/1978"
+      },
+      "versions": {
+        "1.9.1": {
+          "download_url": "https://codeload.github.com/loregret/script-panel-plus/zip/c30739c7c6218a40955c3fb7198928cee6650c48",
+          "archive_sha256": "c56b8c0a0537068ce846e3163bfd7c72043c2aedd0fc085b4a18ccdbd6271f2c",
+          "strip_single_root": true,
+          "subfolder": "addons/script_panel_plus",
+          "godot_version": ">=4.3.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
+    "shift": {
+      "schema_version": 1,
+      "name": "shift",
+      "description": "Shift provides vehicle simulation components for four-wheeled vehicles in Godot 4.7 and later.",
+      "latest": "1.2.0",
+      "license": "MIT",
+      "homepage": "https://github.com/kakoiihito/shift",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "shift-advanced-vehicle-physics",
+        "publisher": "kakoii-hito",
+        "release_id": 9261,
+        "store_url": "https://store.godotengine.org/asset/kakoii-hito/shift-advanced-vehicle-physics/"
+      },
+      "versions": {
+        "1.2.0": {
+          "download_url": "https://codeload.github.com/kakoiihito/shift/zip/126ca1584ed314b078b07a9628c5780c03ba32c3",
+          "archive_sha256": "f95124fa1797efdb298105f643ca98ee64dbb9f1b5ba3ab441303a34b3788850",
+          "strip_single_root": true,
+          "subfolder": "addons/shift",
+          "godot_version": ">=4.7.0 <5.0.0"
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/kakoii-hito/shift-advanced-vehicle-physics/"
     },
     "simplegrasstextured": {
       "name": "simplegrasstextured",
@@ -1667,6 +2381,28 @@
           "strip_single_root": true,
           "subfolder": "addons/vision_cone_2d",
           "godot_version": ">=4.0.0 <5.0.0"
+        }
+      }
+    },
+    "vn_engine": {
+      "schema_version": 1,
+      "name": "vn_engine",
+      "description": "Visual Novel Engine reads plain text scenarios and Godot resources for branching stories.",
+      "latest": "0.39.0",
+      "license": "MIT",
+      "homepage": "https://github.com/kaanakgundogdu/godot-vn-engine",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5488,
+        "asset_url": "https://godotengine.org/asset-library/asset/5488"
+      },
+      "versions": {
+        "0.39.0": {
+          "download_url": "https://codeload.github.com/kaanakgundogdu/godot-vn-engine/zip/79996f6ebece602a7d238b8ac197f7de8541431e",
+          "archive_sha256": "5a09833bedda38aced9ee83f7a22c00c84cc979399cf07d17035555762c8295c",
+          "strip_single_root": true,
+          "subfolder": "addons/vn_engine",
+          "godot_version": ">=4.4.0 <5.0.0"
         }
       }
     },
