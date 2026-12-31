@@ -1,7 +1,7 @@
 {
   "index_version": 1,
   "name": "gdpm-registry",
-  "generated_at": "2026-12-31T12:03:29Z",
+  "generated_at": "2026-12-31T12:56:43Z",
   "layout": "inline",
   "packages": {
     "2d_shapes": {
@@ -59,6 +59,18 @@
         "editor",
         "3d",
         "importer"
+      ]
+    },
+    "advanced_radial_menu": {
+      "latest": "1.4.1",
+      "description": "Arrange Control nodes in a radial menu with mouse and controller navigation, a center slot and selection signals. Upstream plugin.cfg lists 1.4.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "ui",
+        "menu",
+        "input",
+        "controller"
       ]
     },
     "alignment-tool": {
@@ -1099,6 +1111,18 @@
         "editor",
         "productivity",
         "plugins"
+      ]
+    },
+    "godot-procedural-faker": {
+      "latest": "0.1.1",
+      "description": "Generate seeded product names, game titles and skill labels for tests and prototypes. Requires Godot 4.4 for Dictionary.set(). Upstream plugin.cfg lists 0.1.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "testing",
+        "procedural",
+        "prototyping"
       ]
     },
     "godot-resource-database": {
@@ -2935,6 +2959,18 @@
       ],
       "bridge_source": "asset_store"
     },
+    "tile-run-instances": {
+      "latest": "1.0.1",
+      "description": "Tile multiplayer test windows in a grid on one monitor. Disable embedded play and add the TileRunInstancesGlobal autoload. Upstream plugin.cfg lists 1.0.",
+      "godot_versions": ">=4.0.0 <=4.7.99",
+      "bridge_source": "asset_store",
+      "tags": [
+        "editor",
+        "debugging",
+        "multiplayer",
+        "windows"
+      ]
+    },
     "tile_bit_tools": {
       "latest": "1.1.0",
       "description": "TileBitTools edits terrain bits in batches and applies reusable autotile templates.",
@@ -3422,6 +3458,31 @@
         }
       },
       "store_url": "https://store.godotengine.org/asset/syvies/advanced-model-import/"
+    },
+    "advanced_radial_menu": {
+      "schema_version": 1,
+      "name": "advanced_radial_menu",
+      "description": "Arrange Control nodes in a radial menu with mouse and controller navigation, a center slot and selection signals. Upstream plugin.cfg lists 1.4.",
+      "latest": "1.4.1",
+      "license": "MIT",
+      "homepage": "https://github.com/diklor/advanced_radial_menu",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "advanced-radial-menu",
+        "publisher": "display",
+        "release_id": 3192,
+        "store_url": "https://store.godotengine.org/asset/display/advanced-radial-menu/"
+      },
+      "versions": {
+        "1.4.1": {
+          "download_url": "https://codeload.github.com/diklor/advanced_radial_menu/zip/decd8679efd19947a54bbe99fc5644846322f745",
+          "archive_sha256": "3051661e7e9dbc8273f6e460bc7e8054ac909d7e02230316d3fe8845e621b631",
+          "strip_single_root": true,
+          "subfolder": "addons/advanced_radial_menu",
+          "godot_version": ">=4.4.0 <5.0.0"
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/display/advanced-radial-menu/"
     },
     "alignment-tool": {
       "schema_version": 1,
@@ -5623,6 +5684,28 @@
         }
       },
       "store_url": "https://store.godotengine.org/asset/willnationsdev/godot-plugin-refresher/"
+    },
+    "godot-procedural-faker": {
+      "schema_version": 1,
+      "name": "godot-procedural-faker",
+      "description": "Generate seeded product names, game titles and skill labels for tests and prototypes. Requires Godot 4.4 for Dictionary.set(). Upstream plugin.cfg lists 0.1.",
+      "latest": "0.1.1",
+      "license": "MIT",
+      "homepage": "https://github.com/gknedo/godot-procedural-faker",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4267,
+        "asset_url": "https://godotengine.org/asset-library/asset/4267"
+      },
+      "versions": {
+        "0.1.1": {
+          "download_url": "https://codeload.github.com/gknedo/godot-procedural-faker/zip/2a12ebb3c115fd8868ccbec5c2a66f70993207e3",
+          "archive_sha256": "dd96984ab369fd152a862cddb00b2c3a935db582c0db0eaac6dd6cb88df26daf",
+          "strip_single_root": true,
+          "subfolder": "addons/godot-procedural-faker",
+          "godot_version": ">=4.4.0 <5.0.0"
+        }
+      }
     },
     "godot-resource-database": {
       "schema_version": 1,
@@ -9504,6 +9587,32 @@
           "godot_version": ">=4.7.0 <5.0.0"
         }
       }
+    },
+    "tile-run-instances": {
+      "schema_version": 1,
+      "name": "tile-run-instances",
+      "description": "Tile multiplayer test windows in a grid on one monitor. Disable embedded play and add the TileRunInstancesGlobal autoload. Upstream plugin.cfg lists 1.0.",
+      "latest": "1.0.1",
+      "license": "MIT",
+      "homepage": "https://github.com/travh98/tile-run-instances-godot",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "tile-run-instances",
+        "publisher": "travh98",
+        "release_id": 6553,
+        "store_url": "https://store.godotengine.org/asset/travh98/tile-run-instances/"
+      },
+      "versions": {
+        "1.0.1": {
+          "download_url": "https://codeload.github.com/travh98/tile-run-instances-godot/zip/51f439ba80728953b7cfe2025d966b5997a3d8c1",
+          "archive_sha256": "90c5b1f0bbe5104ea63667e8683bf1f161a75b66f21f86ff4a615e44cc4ca99e",
+          "strip_single_root": true,
+          "subfolder": "addons/tile-run-instances",
+          "godot_version": ">=4.0.0 <=4.7.99",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/travh98/tile-run-instances/"
     },
     "tile_bit_tools": {
       "schema_version": 1,
