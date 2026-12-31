@@ -1,7 +1,7 @@
 {
   "index_version": 1,
   "name": "gdpm-registry",
-  "generated_at": "2026-12-31T06:58:11Z",
+  "generated_at": "2026-12-31T07:45:49Z",
   "layout": "inline",
   "packages": {
     "aseprite_spritesheet_importer": {
@@ -35,6 +35,27 @@
         "behavior-tree"
       ],
       "bridge_source": "asset_store"
+    },
+    "bounded_buoyancy": {
+      "latest": "2.8.0",
+      "description": "Bounded Buoyancy simulates floating bodies and waves in GDScript without the optional native accelerator.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "physics",
+        "water",
+        "3d"
+      ]
+    },
+    "collapsible_container": {
+      "latest": "1.2.0",
+      "description": "CollapsibleContainer adds expandable sections to Godot interfaces.",
+      "godot_versions": ">=4.1.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "ui",
+        "layout"
+      ]
     },
     "controller_icons": {
       "latest": "3.1.8",
@@ -76,6 +97,49 @@
       ],
       "bridge_source": "asset_store"
     },
+    "dualgrid": {
+      "latest": "2.2.0",
+      "description": "DualGrid uses adjacent terrain cells to select transition tiles.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "2d",
+        "tilemap",
+        "terrain"
+      ]
+    },
+    "finite_state_machine": {
+      "latest": "1.3.0",
+      "description": "Finite State Machine supports nested gameplay states in GDScript.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "gameplay",
+        "state-machine"
+      ]
+    },
+    "gdfxr": {
+      "latest": "2.1.0",
+      "description": "Gdfxr creates retro sound effects with an in-editor synthesizer.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "audio",
+        "editor",
+        "effects"
+      ]
+    },
+    "gdscript-templates": {
+      "latest": "1.7.1",
+      "description": "GDScript Templates expands custom keywords into reusable code snippets in the script editor.",
+      "godot_versions": ">=4.5.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "editor",
+        "gdscript",
+        "snippets"
+      ]
+    },
     "gecs": {
       "latest": "7.0.1",
       "description": "GECS organizes game logic into entities, components and systems.",
@@ -107,6 +171,17 @@
       ],
       "bridge_source": "asset_store"
     },
+    "goshapes": {
+      "latest": "1.4.1",
+      "description": "Goshapes creates geometry from curves for 3D level design.",
+      "godot_versions": ">=4.1.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "3d",
+        "modeling",
+        "level-design"
+      ]
+    },
     "guide": {
       "latest": "0.15.1",
       "description": "G.U.I.D.E. maps multiple input devices to actions with contextual bindings.",
@@ -116,6 +191,17 @@
         "gameplay"
       ],
       "bridge_source": "asset_store"
+    },
+    "hexagon_tilemaplayer": {
+      "latest": "2.6.0",
+      "description": "Hexagon TileMapLayer adds cube coordinates and A* navigation to hex grids.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "2d",
+        "pathfinding",
+        "tilemap"
+      ]
     },
     "input_helper": {
       "latest": "4.8.0",
@@ -188,6 +274,17 @@
       ],
       "bridge_source": "asset_store"
     },
+    "lowpolyterrain": {
+      "latest": "1.1.4",
+      "description": "Low Poly Terrain Builder sculpts stylized terrain meshes in the editor.",
+      "godot_versions": ">=4.7.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "3d",
+        "terrain",
+        "editor"
+      ]
+    },
     "markdownlabel": {
       "latest": "1.4.0",
       "description": "MarkdownLabel renders Markdown in a Godot RichTextLabel.",
@@ -229,6 +326,16 @@
       ],
       "bridge_source": "asset_store"
     },
+    "puzzle_dependencies": {
+      "latest": "3.0.1",
+      "description": "Puzzle Dependencies maps prerequisites and progression in puzzle games.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "puzzles"
+      ]
+    },
     "quest_system": {
       "latest": "2.0.1",
       "description": "Quest System tracks quest objectives and progress with reusable resources.",
@@ -238,6 +345,17 @@
         "gameplay"
       ],
       "bridge_source": "assetlib"
+    },
+    "questify": {
+      "latest": "1.6.0",
+      "description": "Questify provides a quest graph editor and runtime manager. The optional translation parser is separate.",
+      "godot_versions": ">=4.1.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "quests",
+        "gameplay",
+        "editor"
+      ]
     },
     "quill-ide": {
       "latest": "4.0.0",
@@ -259,6 +377,28 @@
       ],
       "bridge_source": "assetlib"
     },
+    "replay_recorder": {
+      "latest": "1.1.2",
+      "description": "Replay Recorder buffers recent gameplay frames and exports trimmed GIF clips.",
+      "godot_versions": ">=4.4.1 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "debug",
+        "capture",
+        "replay"
+      ]
+    },
+    "rich_text_3d": {
+      "latest": "0.1.3",
+      "description": "Rich Text 3D renders BBCode-formatted labels in 3D scenes.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "3d",
+        "text",
+        "ui"
+      ]
+    },
     "road-generator": {
       "latest": "0.9.5",
       "description": "Road Generator constructs road networks with intersections and lane paths.",
@@ -268,6 +408,16 @@
         "procedural"
       ],
       "bridge_source": "asset_store"
+    },
+    "scene_manager": {
+      "latest": "3.10.0",
+      "description": "Scene Manager controls scene changes, transition effects, pause and resume.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "scenes",
+        "transitions"
+      ]
     },
     "script-ide": {
       "latest": "2.3.0",
@@ -309,6 +459,16 @@
       ],
       "bridge_source": "assetlib"
     },
+    "sound_manager": {
+      "latest": "2.6.1",
+      "description": "Sound Manager pools audio players and coordinates music crossfades and sound effects.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "audio",
+        "playback"
+      ]
+    },
     "sprouty_dialogs": {
       "latest": "1.3.1",
       "description": "Sprouty Dialogs authors branching conversations in a visual graph.",
@@ -340,6 +500,17 @@
         "detection"
       ],
       "bridge_source": "assetlib"
+    },
+    "world_brush": {
+      "latest": "0.4.0",
+      "description": "World Brush paints and scatters objects in 3D scenes.",
+      "godot_versions": ">=4.7.1 <=4.8.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "3d",
+        "editor",
+        "level-design"
+      ]
     },
     "yard": {
       "latest": "1.3.2",
@@ -423,6 +594,53 @@
           "strip_single_root": true,
           "subfolder": "addons/beehave",
           "godot_version": ">=4.2.0 <5.0.0"
+        }
+      }
+    },
+    "bounded_buoyancy": {
+      "schema_version": 1,
+      "name": "bounded_buoyancy",
+      "description": "Bounded Buoyancy simulates floating bodies and waves in GDScript without the optional native accelerator.",
+      "latest": "2.8.0",
+      "license": "MIT",
+      "homepage": "https://github.com/nparkyn84/bounded-buoyancy",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "bounded-buoyancy",
+        "publisher": "valeriex",
+        "release_id": 8608,
+        "store_url": "https://store.godotengine.org/asset/valeriex/bounded-buoyancy/"
+      },
+      "versions": {
+        "2.8.0": {
+          "download_url": "https://codeload.github.com/nparkyn84/bounded-buoyancy/zip/5778181b30baceb2fa68349d712b11b0c0abd08f",
+          "archive_sha256": "388a469b09df86d540e9ae066f806c4736e0473628854be57f876d065da5264d",
+          "strip_single_root": true,
+          "subfolder": "addons/bounded_buoyancy",
+          "godot_version": ">=4.4.0 <5.0.0"
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/valeriex/bounded-buoyancy/"
+    },
+    "collapsible_container": {
+      "schema_version": 1,
+      "name": "collapsible_container",
+      "description": "CollapsibleContainer adds expandable sections to Godot interfaces.",
+      "latest": "1.2.0",
+      "license": "MIT",
+      "homepage": "https://github.com/ArshvirGoraya/Godot-Collapsible-Container",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2050,
+        "asset_url": "https://godotengine.org/asset-library/asset/2050"
+      },
+      "versions": {
+        "1.2.0": {
+          "download_url": "https://github.com/ArshvirGoraya/Godot-Collapsible-Container/releases/download/v1.2.0/Godot-Collapsible-Container_v1.2.0.zip",
+          "archive_sha256": "e4021d193de66588cade8748500cf6a6d3debb6453ef3ad1054705d00627e567",
+          "strip_single_root": true,
+          "subfolder": "addons/collapsible_container",
+          "godot_version": ">=4.1.0 <5.0.0"
         }
       }
     },
@@ -526,6 +744,108 @@
         }
       }
     },
+    "dualgrid": {
+      "schema_version": 1,
+      "name": "dualgrid",
+      "description": "DualGrid uses adjacent terrain cells to select transition tiles.",
+      "latest": "2.2.0",
+      "license": "MIT",
+      "homepage": "https://github.com/exonfang/godot-dualgrid-unlimited-adjacent-terrains",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "dual-grid",
+        "publisher": "exonfang",
+        "release_id": 7023,
+        "store_url": "https://store.godotengine.org/asset/exonfang/dual-grid/"
+      },
+      "versions": {
+        "2.2.0": {
+          "download_url": "https://codeload.github.com/exonfang/godot-dualgrid-unlimited-adjacent-terrains/zip/d87e3f59e368fb7c0e1851833cfd34b5b55acfd8",
+          "archive_sha256": "86c83fc21e1178a706993ef12b91d3d462cfb1e7396f7ba51bddb4278d2c3b3d",
+          "strip_single_root": true,
+          "subfolder": "addons/dualgrid",
+          "godot_version": ">=4.4.0 <5.0.0"
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/exonfang/dual-grid/"
+    },
+    "finite_state_machine": {
+      "schema_version": 1,
+      "name": "finite_state_machine",
+      "description": "Finite State Machine supports nested gameplay states in GDScript.",
+      "latest": "1.3.0",
+      "license": "MIT",
+      "homepage": "https://github.com/iamyoki/godot-finite-state-machine",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "finite-state-machine",
+        "publisher": "iamyoki",
+        "release_id": 3633,
+        "store_url": "https://store.godotengine.org/asset/iamyoki/finite-state-machine/"
+      },
+      "versions": {
+        "1.3.0": {
+          "download_url": "https://codeload.github.com/iamyoki/godot-finite-state-machine/zip/bdab48c69508341072cdbbe112b2d4ba0e906c56",
+          "archive_sha256": "94f51c3d071ecc452994c568101e131352caa5768b5f387fbdc2eb5fd2b58fe9",
+          "strip_single_root": true,
+          "subfolder": "addons/finite_state_machine",
+          "godot_version": ">=4.0.0 <5.0.0"
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/iamyoki/finite-state-machine/"
+    },
+    "gdfxr": {
+      "schema_version": 1,
+      "name": "gdfxr",
+      "description": "Gdfxr creates retro sound effects with an in-editor synthesizer.",
+      "latest": "2.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/timothyqiu/gdfxr",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "gdfxr",
+        "publisher": "timothyqiu",
+        "release_id": 1131,
+        "store_url": "https://store.godotengine.org/asset/timothyqiu/gdfxr/"
+      },
+      "versions": {
+        "2.1.0": {
+          "download_url": "https://codeload.github.com/timothyqiu/gdfxr/zip/8823532565967bfd3a39036a5154da85cf797b35",
+          "archive_sha256": "d99188d6b7bd5570680bd3d9cea5b1793e4cbb550aaed4eeaa4cbc7a3cf176ad",
+          "strip_single_root": true,
+          "subfolder": "addons/gdfxr",
+          "godot_version": ">=4.2.0 <5.0.0",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/timothyqiu/gdfxr/"
+    },
+    "gdscript-templates": {
+      "schema_version": 1,
+      "name": "gdscript-templates",
+      "description": "GDScript Templates expands custom keywords into reusable code snippets in the script editor.",
+      "latest": "1.7.1",
+      "license": "MIT",
+      "homepage": "https://github.com/rychtar/gdscript-templates",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "gdscript-templates",
+        "publisher": "rumys",
+        "release_id": 6763,
+        "store_url": "https://store.godotengine.org/asset/rumys/gdscript-templates/"
+      },
+      "versions": {
+        "1.7.1": {
+          "download_url": "https://codeload.github.com/rychtar/gdscript-templates/zip/a0dee319cdc5eaa4f5a866b7ca6da699cb3d5ab0",
+          "archive_sha256": "60e39b2fd061e15a275b606fcc0675eefb46d8451f61dc5b6e12deea91bc1bcb",
+          "strip_single_root": true,
+          "subfolder": "addons/gdscript-templates",
+          "godot_version": ">=4.5.0 <5.0.0",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/rumys/gdscript-templates/"
+    },
     "gecs": {
       "name": "gecs",
       "schema_version": 1,
@@ -595,6 +915,28 @@
         }
       }
     },
+    "goshapes": {
+      "schema_version": 1,
+      "name": "goshapes",
+      "description": "Goshapes creates geometry from curves for 3D level design.",
+      "latest": "1.4.1",
+      "license": "MIT",
+      "homepage": "https://github.com/daleblackwood/goshapes",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 1360,
+        "asset_url": "https://godotengine.org/asset-library/asset/1360"
+      },
+      "versions": {
+        "1.4.1": {
+          "download_url": "https://codeload.github.com/daleblackwood/goshapes/zip/0cbe762884b1d680c94b9b9b9798dcc7cef970d3",
+          "archive_sha256": "19b69576a0d7cfc23e43c468a16d64e97724defdc14e3a4e892526f90b2445b0",
+          "strip_single_root": true,
+          "subfolder": "addons/goshapes",
+          "godot_version": ">=4.1.0 <5.0.0"
+        }
+      }
+    },
     "guide": {
       "name": "guide",
       "schema_version": 1,
@@ -617,6 +959,28 @@
           "strip_single_root": true,
           "subfolder": "addons/guide",
           "godot_version": ">=4.2.0 <5.0.0"
+        }
+      }
+    },
+    "hexagon_tilemaplayer": {
+      "schema_version": 1,
+      "name": "hexagon_tilemaplayer",
+      "description": "Hexagon TileMapLayer adds cube coordinates and A* navigation to hex grids.",
+      "latest": "2.6.0",
+      "license": "MIT",
+      "homepage": "https://github.com/Zehir/godot-hexagon-tile-map-layer",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3733,
+        "asset_url": "https://godotengine.org/asset-library/asset/3733"
+      },
+      "versions": {
+        "2.6.0": {
+          "download_url": "https://github.com/Zehir/godot-hexagon-tile-map-layer/releases/download/v2.6.0/hexagon-tile-map-layer-2.6.0.zip",
+          "archive_sha256": "79daa80ef78983a8143a9aeb7a3f360ef53784ef607736c7130bee9e1eda4801",
+          "strip_single_root": true,
+          "subfolder": "addons/hexagon_tilemaplayer",
+          "godot_version": ">=4.4.0 <5.0.0"
         }
       }
     },
@@ -783,6 +1147,32 @@
         }
       }
     },
+    "lowpolyterrain": {
+      "schema_version": 1,
+      "name": "lowpolyterrain",
+      "description": "Low Poly Terrain Builder sculpts stylized terrain meshes in the editor.",
+      "latest": "1.1.4",
+      "license": "MIT",
+      "homepage": "https://github.com/78sforge/lowpolyterrainbuilder",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "low-poly-terrain-builder",
+        "publisher": "fabians",
+        "release_id": 10315,
+        "store_url": "https://store.godotengine.org/asset/fabians/low-poly-terrain-builder/"
+      },
+      "versions": {
+        "1.1.4": {
+          "download_url": "https://codeload.github.com/78sforge/lowpolyterrainbuilder/zip/616f7c78cf6a9e824381bf84bda7f3bff61b188c",
+          "archive_sha256": "84aa23cb1deaedc972915662e4746e40b0554657d67cefe8c037f9798223ef81",
+          "strip_single_root": true,
+          "subfolder": "addons/lowpolyterrain",
+          "godot_version": ">=4.7.0 <5.0.0",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/fabians/low-poly-terrain-builder/"
+    },
     "markdownlabel": {
       "name": "markdownlabel",
       "schema_version": 1,
@@ -877,6 +1267,29 @@
         }
       }
     },
+    "puzzle_dependencies": {
+      "schema_version": 1,
+      "name": "puzzle_dependencies",
+      "description": "Puzzle Dependencies maps prerequisites and progression in puzzle games.",
+      "latest": "3.0.1",
+      "license": "MIT",
+      "homepage": "https://github.com/nathanhoad/godot_puzzle_dependencies",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 1487,
+        "asset_url": "https://godotengine.org/asset-library/asset/1487"
+      },
+      "versions": {
+        "3.0.1": {
+          "download_url": "https://codeload.github.com/nathanhoad/godot_puzzle_dependencies/zip/875a62f0b7b33cbc63c7222b3df9db84d3a45032",
+          "archive_sha256": "7bfdc05314869759cdfbe2edbfe7b02fad5c57e5d34d9536fd17f232b00b94fa",
+          "strip_single_root": true,
+          "subfolder": "addons/puzzle_dependencies",
+          "godot_version": ">=4.0.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
     "quest_system": {
       "name": "quest_system",
       "schema_version": 1,
@@ -896,6 +1309,29 @@
           "strip_single_root": true,
           "subfolder": "addons/quest_system",
           "godot_version": ">=4.4.0 <5.0.0"
+        }
+      }
+    },
+    "questify": {
+      "schema_version": 1,
+      "name": "questify",
+      "description": "Questify provides a quest graph editor and runtime manager. The optional translation parser is separate.",
+      "latest": "1.6.0",
+      "license": "MIT",
+      "homepage": "https://github.com/TheWalruzz/godot-questify",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2674,
+        "asset_url": "https://godotengine.org/asset-library/asset/2674"
+      },
+      "versions": {
+        "1.6.0": {
+          "download_url": "https://github.com/TheWalruzz/godot-questify/releases/download/1.6.0/Questify-1.6.0.zip",
+          "archive_sha256": "c839671469fbf6f7d5356ede07d414f009e697d150d5f195b2e59311f1d4c58e",
+          "strip_single_root": false,
+          "subfolder": "addons/questify",
+          "godot_version": ">=4.1.0 <5.0.0",
+          "requires_editor": true
         }
       }
     },
@@ -946,6 +1382,56 @@
         }
       }
     },
+    "replay_recorder": {
+      "schema_version": 1,
+      "name": "replay_recorder",
+      "description": "Replay Recorder buffers recent gameplay frames and exports trimmed GIF clips.",
+      "latest": "1.1.2",
+      "license": "MIT",
+      "homepage": "https://github.com/thepolypusher/godotgifreplayrecorder",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "gif-recorder",
+        "publisher": "punch-up-games",
+        "release_id": 3506,
+        "store_url": "https://store.godotengine.org/asset/punch-up-games/gif-recorder/"
+      },
+      "versions": {
+        "1.1.2": {
+          "download_url": "https://codeload.github.com/thepolypusher/godotgifreplayrecorder/zip/8944c1faea263a2606aeb59c7f363cd849d40359",
+          "archive_sha256": "a26df1c5a00069111818552297b74bc09f37ecff26c07fa6cd2e3f1f7434edd6",
+          "strip_single_root": true,
+          "subfolder": "addons/replay_recorder",
+          "godot_version": ">=4.4.1 <5.0.0"
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/punch-up-games/gif-recorder/"
+    },
+    "rich_text_3d": {
+      "schema_version": 1,
+      "name": "rich_text_3d",
+      "description": "Rich Text 3D renders BBCode-formatted labels in 3D scenes.",
+      "latest": "0.1.3",
+      "license": "MIT",
+      "homepage": "https://github.com/mszylkowski/rich-text-3d-godot",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "richtext3d",
+        "publisher": "mszylkowski",
+        "release_id": 6042,
+        "store_url": "https://store.godotengine.org/asset/mszylkowski/richtext3d/"
+      },
+      "versions": {
+        "0.1.3": {
+          "download_url": "https://codeload.github.com/mszylkowski/rich-text-3d-godot/zip/6ee12daec52fe358fc42dd91933fe5da201af053",
+          "archive_sha256": "86eeec0872998ea14126dd3baec01bb825947a0821b5cff94c5787fe36df7eb6",
+          "strip_single_root": true,
+          "subfolder": "addons/rich_text_3d",
+          "godot_version": ">=4.0.0 <5.0.0"
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/mszylkowski/richtext3d/"
+    },
     "road-generator": {
       "name": "road-generator",
       "schema_version": 1,
@@ -968,6 +1454,28 @@
           "strip_single_root": true,
           "subfolder": "addons/road-generator",
           "godot_version": ">=4.4.0 <5.0.0"
+        }
+      }
+    },
+    "scene_manager": {
+      "schema_version": 1,
+      "name": "scene_manager",
+      "description": "Scene Manager controls scene changes, transition effects, pause and resume.",
+      "latest": "3.10.0",
+      "license": "MIT",
+      "homepage": "https://github.com/maktoobgar/scene_manager",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 1582,
+        "asset_url": "https://godotengine.org/asset-library/asset/1582"
+      },
+      "versions": {
+        "3.10.0": {
+          "download_url": "https://codeload.github.com/maktoobgar/scene_manager/zip/cf152a3a6acbf1158c89243a7ff7455a66287f6f",
+          "archive_sha256": "649d8ccf12663e693ba39b72312ba4aeac3d8dc20505b08f72475a862fd897fe",
+          "strip_single_root": true,
+          "subfolder": "addons/scene_manager",
+          "godot_version": ">=4.0.0 <5.0.0"
         }
       }
     },
@@ -1068,6 +1576,28 @@
         }
       }
     },
+    "sound_manager": {
+      "schema_version": 1,
+      "name": "sound_manager",
+      "description": "Sound Manager pools audio players and coordinates music crossfades and sound effects.",
+      "latest": "2.6.1",
+      "license": "MIT",
+      "homepage": "https://github.com/nathanhoad/godot_sound_manager",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2048,
+        "asset_url": "https://godotengine.org/asset-library/asset/2048"
+      },
+      "versions": {
+        "2.6.1": {
+          "download_url": "https://codeload.github.com/nathanhoad/godot_sound_manager/zip/1ca1403375ae322438cb743f099e739c1432a6c6",
+          "archive_sha256": "f8eca0712833f2a5433aef676f121fe3a072af6b76f2dc390e74ca7b9ec7a08e",
+          "strip_single_root": true,
+          "subfolder": "addons/sound_manager",
+          "godot_version": ">=4.0.0 <5.0.0"
+        }
+      }
+    },
     "sprouty_dialogs": {
       "name": "sprouty_dialogs",
       "schema_version": 1,
@@ -1139,6 +1669,32 @@
           "godot_version": ">=4.0.0 <5.0.0"
         }
       }
+    },
+    "world_brush": {
+      "schema_version": 1,
+      "name": "world_brush",
+      "description": "World Brush paints and scatters objects in 3D scenes.",
+      "latest": "0.4.0",
+      "license": "MIT",
+      "homepage": "https://github.com/shadialsahli/godot-world-brush",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "world-brush",
+        "publisher": "alsahly",
+        "release_id": 10446,
+        "store_url": "https://store.godotengine.org/asset/alsahly/world-brush/"
+      },
+      "versions": {
+        "0.4.0": {
+          "download_url": "https://codeload.github.com/shadialsahli/godot-world-brush/zip/49b3df06b7126652a01f85ca4d08a2a1e0e6ed3a",
+          "archive_sha256": "2ff5b6d6ffd1d76b7deb31f0034cc7d593872fa888685edd513cb558896c48e4",
+          "strip_single_root": true,
+          "subfolder": "addons/world_brush",
+          "godot_version": ">=4.7.1 <=4.8.0",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/alsahly/world-brush/"
     },
     "yard": {
       "name": "yard",
