@@ -1,9 +1,20 @@
 {
   "index_version": 1,
   "name": "gdpm-registry",
-  "generated_at": "2026-12-31T09:25:42Z",
+  "generated_at": "2026-12-31T09:36:02Z",
   "layout": "inline",
   "packages": {
+    "2d_shapes": {
+      "latest": "0.2.2",
+      "description": "Create editable geometric shape nodes for 2D prototypes and animations.",
+      "godot_versions": ">=4.5.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "2d",
+        "geometry",
+        "animation"
+      ]
+    },
     "2dlp": {
       "latest": "1.0.0",
       "description": "2D Low Poly Assets edits polygons in Godot and exports SVG artwork or collision outlines.",
@@ -28,6 +39,17 @@
         "character"
       ]
     },
+    "adjustable-panning": {
+      "latest": "1.0.0",
+      "description": "Pan the 2D editor viewport with configurable mouse side buttons.",
+      "godot_versions": ">=4.5.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "2d",
+        "navigation"
+      ]
+    },
     "advanced_model_import": {
       "latest": "0.2.1",
       "description": "Advanced Model Import extracts meshes and materials and replaces materials in batches.",
@@ -37,6 +59,39 @@
         "editor",
         "3d",
         "importer"
+      ]
+    },
+    "alignment-tool": {
+      "latest": "1.0.0",
+      "description": "Align selected 2D nodes, 3D nodes and UI controls.",
+      "godot_versions": ">=4.1.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "layout",
+        "alignment"
+      ]
+    },
+    "alternatetimer": {
+      "latest": "1.0.0",
+      "description": "Drive clock displays with separate hour, minute, second and millisecond signals.",
+      "godot_versions": ">=4.1.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "timer",
+        "signals",
+        "ui"
+      ]
+    },
+    "anim_track_converter": {
+      "latest": "1.0.2",
+      "description": "Convert supported animation value tracks into editable Bezier curves.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "animation",
+        "curves"
       ]
     },
     "animation_group": {
@@ -94,6 +149,28 @@
       ],
       "bridge_source": "assetlib"
     },
+    "asset_zoo_creator": {
+      "latest": "1.0.0",
+      "description": "Arrange and label 3D assets in a scene for visual review.",
+      "godot_versions": ">=4.6.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "3d",
+        "assets"
+      ]
+    },
+    "auto-bus": {
+      "latest": "1.0.0",
+      "description": "Route named signals between event nodes and receptors without a global singleton.",
+      "godot_versions": ">=4.1.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "signals",
+        "events",
+        "nodes"
+      ]
+    },
     "axo_container": {
       "latest": "0.5.0",
       "description": "AxoContainer positions child controls along independently angled axes.",
@@ -136,6 +213,17 @@
         "ai",
         "behavior-tree",
         "editor"
+      ]
+    },
+    "binaryradian": {
+      "latest": "1.0.0",
+      "description": "Represent angles as binary radians and use a lookup table for trigonometry.",
+      "godot_versions": ">=4.1.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "math",
+        "angles",
+        "retro"
       ]
     },
     "bitkiln": {
@@ -348,6 +436,17 @@
         "environment"
       ]
     },
+    "csg_converter": {
+      "latest": "1.0.0",
+      "description": "Convert CSG shapes to mesh instances or static bodies in the editor.",
+      "godot_versions": ">=4.3.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "3d",
+        "csg"
+      ]
+    },
     "csv-data-importer": {
       "latest": "1.1.0",
       "description": "CSV Typed Importer imports CSV configuration tables with column type definitions.",
@@ -405,6 +504,17 @@
         "crosshair"
       ]
     },
+    "dark_mode": {
+      "latest": "1.0.0",
+      "description": "Notify the game when the system dark mode changes.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "ui",
+        "theme",
+        "signals"
+      ]
+    },
     "data_table_plugin": {
       "latest": "1.0.2",
       "description": "Edit typed table resources through a dedicated editor workspace.",
@@ -414,6 +524,17 @@
         "editor",
         "data",
         "resource"
+      ]
+    },
+    "debug_draw": {
+      "latest": "1.1.0",
+      "description": "Draw temporary 3D debugging lines and primitives in a scene.",
+      "godot_versions": ">=4.6.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "library",
+        "3d",
+        "debugging"
       ]
     },
     "debug_menu": {
@@ -613,6 +734,17 @@
         "joints"
       ]
     },
+    "ez_tiles": {
+      "latest": "1.0.5",
+      "description": "Import tile sheets and draw terrain with TileMapLayer editing tools.",
+      "godot_versions": ">=4.3.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "2d",
+        "tilemap"
+      ]
+    },
     "ezfx": {
       "latest": "0.1.0",
       "description": "Easy Effects generates short sound effects from editable envelopes and GDScript parameters.",
@@ -655,6 +787,17 @@
         "2d",
         "3d",
         "buoyancy"
+      ]
+    },
+    "focus_selection": {
+      "latest": "1.0.0",
+      "description": "Focus the 3D viewport on the selected node using a toolbar button.",
+      "godot_versions": ">=4.7.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "3d",
+        "navigation"
       ]
     },
     "font_auto_size_labels": {
@@ -758,6 +901,17 @@
         "effects"
       ]
     },
+    "gdgs": {
+      "latest": "3.1.0",
+      "description": "Render Gaussian splats alongside scene geometry and generate collision meshes.",
+      "godot_versions": ">=4.3.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "3d",
+        "rendering",
+        "gaussian-splatting"
+      ]
+    },
     "gdscript-linter": {
       "latest": "3.3.0",
       "description": "GDScript Linter checks script quality and reports configurable rules in the editor or CLI.",
@@ -843,6 +997,17 @@
         "editor",
         "productivity",
         "plugins"
+      ]
+    },
+    "godot-resource-database": {
+      "latest": "0.2.0",
+      "description": "Edit resource-backed tables and validate row identifiers and schemas.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "editor",
+        "resources",
+        "data"
       ]
     },
     "godot-xr-tools": {
@@ -978,6 +1143,17 @@
         "async"
       ]
     },
+    "gui_auto_layout": {
+      "latest": "0.1.0",
+      "description": "Wrap selected controls in layout containers and infer grid columns.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "ui",
+        "layout"
+      ]
+    },
     "guide": {
       "latest": "0.15.1",
       "description": "G.U.I.D.E. maps multiple input devices to actions with contextual bindings.",
@@ -1064,6 +1240,17 @@
         "ui",
         "input",
         "controllers"
+      ]
+    },
+    "inspector_interaction": {
+      "latest": "1.1.0",
+      "description": "Detect likely Inspector edits and invoke a callback after an interaction.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "inspector",
+        "events"
       ]
     },
     "instance_log": {
@@ -1492,6 +1679,28 @@
         "productivity"
       ]
     },
+    "nine_patch_sprite_2d": {
+      "latest": "25.10.29",
+      "description": "Tile sprite edges and center while preserving the texture corners.",
+      "godot_versions": ">=4.5.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "2d",
+        "sprites",
+        "textures"
+      ]
+    },
+    "node_filtering": {
+      "latest": "0.2.0",
+      "description": "Filter the scene tree with configurable editor shortcuts and controls.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "scene",
+        "navigation"
+      ]
+    },
     "nojoule-energy-shield": {
       "latest": "1.1.0",
       "description": "Energy Shield provides planar and spherical energy shield scenes with shader effects.",
@@ -1612,6 +1821,17 @@
         "3d",
         "procedural",
         "maze"
+      ]
+    },
+    "previous-tab": {
+      "latest": "1.0.0",
+      "description": "Return to the previously active scene, script or documentation tab.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "workflow",
+        "tabs"
       ]
     },
     "procedural-recoil": {
@@ -2059,6 +2279,17 @@
       ],
       "bridge_source": "asset_store"
     },
+    "script_bookmarks": {
+      "latest": "1.0.0",
+      "description": "Navigate annotated bookmark comments in the script editor.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "scripting",
+        "navigation"
+      ]
+    },
     "script_dependency_inspector": {
       "latest": "0.4.0",
       "description": "Script Dependency Inspector maps static script dependencies and exports project snapshots.",
@@ -2146,6 +2377,17 @@
         "architecture",
         "dependency-injection",
         "nodes"
+      ]
+    },
+    "simple_multimesh": {
+      "latest": "1.0.0",
+      "description": "Manage 2D and 3D MultiMesh instances through dedicated scene nodes.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "2d",
+        "3d",
+        "rendering"
       ]
     },
     "simplegrasstextured": {
@@ -2287,6 +2529,17 @@
         "narrative"
       ],
       "bridge_source": "asset_store"
+    },
+    "stairs": {
+      "latest": "1.0.0",
+      "description": "Build adjustable stair geometry with interactive editor handles.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "3d",
+        "geometry"
+      ]
     },
     "stele": {
       "latest": "0.2.0",
@@ -2624,6 +2877,17 @@
         "effects"
       ]
     },
+    "window-placement-switcher": {
+      "latest": "1.0.0",
+      "description": "Choose the monitor for game previews from the editor toolbar.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "workflow",
+        "display"
+      ]
+    },
     "world_brush": {
       "latest": "0.4.0",
       "description": "World Brush paints and scatters objects in 3D scenes.",
@@ -2670,6 +2934,28 @@
     }
   },
   "package_details": {
+    "2d_shapes": {
+      "schema_version": 1,
+      "name": "2d_shapes",
+      "description": "Create editable geometric shape nodes for 2D prototypes and animations.",
+      "latest": "0.2.2",
+      "license": "MIT",
+      "homepage": "https://github.com/technocatdev/2d-shapes",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2704,
+        "asset_url": "https://godotengine.org/asset-library/asset/2704"
+      },
+      "versions": {
+        "0.2.2": {
+          "download_url": "https://codeload.github.com/technocatdev/2d-shapes/zip/2a2984231b514a7e5cde36f9d3065a63c15e1841",
+          "archive_sha256": "31eb3f2cd4c1b70e360ac4f0cd21b2317d152dd38b1625718416c096b2dda4fb",
+          "strip_single_root": true,
+          "subfolder": "addons/2d_shapes",
+          "godot_version": ">=4.5.0 <5.0.0"
+        }
+      }
+    },
     "2dlp": {
       "schema_version": 1,
       "name": "2dlp",
@@ -2715,6 +3001,29 @@
         }
       }
     },
+    "adjustable-panning": {
+      "schema_version": 1,
+      "name": "adjustable-panning",
+      "description": "Pan the 2D editor viewport with configurable mouse side buttons.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/legendgreat/adjustablepanning",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5477,
+        "asset_url": "https://godotengine.org/asset-library/asset/5477"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/legendgreat/adjustablepanning/zip/a8368c7c1c98789f0a79ff97282c3a9aec9696d1",
+          "archive_sha256": "caa24f1dc68862aa9f4037b6f0749f54d8d07d7d4f73124906fbe121e58c01df",
+          "strip_single_root": true,
+          "subfolder": "addons/adjustable-panning",
+          "godot_version": ">=4.5.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
     "advanced_model_import": {
       "schema_version": 1,
       "name": "advanced_model_import",
@@ -2740,6 +3049,74 @@
         }
       },
       "store_url": "https://store.godotengine.org/asset/syvies/advanced-model-import/"
+    },
+    "alignment-tool": {
+      "schema_version": 1,
+      "name": "alignment-tool",
+      "description": "Align selected 2D nodes, 3D nodes and UI controls.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/zaevi/godot-alignment-tool",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 1986,
+        "asset_url": "https://godotengine.org/asset-library/asset/1986"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/zaevi/godot-alignment-tool/zip/0cb553eb990606121ef32101884775a6c4301b49",
+          "archive_sha256": "91c8f8c4a173198a162025852bdf13e12e8731d73a7555da2cc33f4a80e3af24",
+          "strip_single_root": true,
+          "subfolder": "addons/alignment-tool",
+          "godot_version": ">=4.1.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
+    "alternatetimer": {
+      "schema_version": 1,
+      "name": "alternatetimer",
+      "description": "Drive clock displays with separate hour, minute, second and millisecond signals.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/pokeparadox/godotalternativetimer",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2008,
+        "asset_url": "https://godotengine.org/asset-library/asset/2008"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/pokeparadox/godotalternativetimer/zip/9cb3187b639690693a01b86cda9c2b0731a521ac",
+          "archive_sha256": "9cc789af3eface019b68f3f96ff11771aab87257360012aee3230c5d7487c0cb",
+          "strip_single_root": true,
+          "subfolder": "addons/alternatetimer",
+          "godot_version": ">=4.1.0 <5.0.0"
+        }
+      }
+    },
+    "anim_track_converter": {
+      "schema_version": 1,
+      "name": "anim_track_converter",
+      "description": "Convert supported animation value tracks into editable Bezier curves.",
+      "latest": "1.0.2",
+      "license": "MIT",
+      "homepage": "https://github.com/arnklit/godot-anim-track-converter",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3904,
+        "asset_url": "https://godotengine.org/asset-library/asset/3904"
+      },
+      "versions": {
+        "1.0.2": {
+          "download_url": "https://codeload.github.com/arnklit/godot-anim-track-converter/zip/a13da7240397d749437ce55762654ecd1fe4d731",
+          "archive_sha256": "fb06efa78cc36f7fd79e8722c7887e7675aeb22b6a4b7bdebecc6f16893e2d6a",
+          "strip_single_root": true,
+          "subfolder": "addons/anim_track_converter",
+          "godot_version": ">=4.2.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
     },
     "animation_group": {
       "schema_version": 1,
@@ -2859,6 +3236,51 @@
         }
       }
     },
+    "asset_zoo_creator": {
+      "schema_version": 1,
+      "name": "asset_zoo_creator",
+      "description": "Arrange and label 3D assets in a scene for visual review.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/kuuribro/godot-asset-zoo-builder",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5598,
+        "asset_url": "https://godotengine.org/asset-library/asset/5598"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/kuuribro/godot-asset-zoo-builder/zip/c63f68fc64de689ac46575d82242049f5123ca4e",
+          "archive_sha256": "1dc974882130931afd04da46ba4d50e882d2669cf5224420dc7639a94514d642",
+          "strip_single_root": true,
+          "subfolder": "addons/asset_zoo_creator",
+          "godot_version": ">=4.6.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
+    "auto-bus": {
+      "schema_version": 1,
+      "name": "auto-bus",
+      "description": "Route named signals between event nodes and receptors without a global singleton.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/srcoloma/auto-bus",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2938,
+        "asset_url": "https://godotengine.org/asset-library/asset/2938"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/srcoloma/auto-bus/zip/0e530f39980e81a4f7ba07535d07630c28023d4a",
+          "archive_sha256": "3346089bb1e5ecca8c67ed0f7f1974bc9342e08b77168e014e38300480781ae8",
+          "strip_single_root": true,
+          "subfolder": "addons/auto-bus",
+          "godot_version": ">=4.1.0 <5.0.0"
+        }
+      }
+    },
     "axo_container": {
       "schema_version": 1,
       "name": "axo_container",
@@ -2948,6 +3370,28 @@
           "subfolder": "addons/behavior_tree",
           "godot_version": ">=4.0.0 <5.0.0",
           "requires_editor": true
+        }
+      }
+    },
+    "binaryradian": {
+      "schema_version": 1,
+      "name": "binaryradian",
+      "description": "Represent angles as binary radians and use a lookup table for trigonometry.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/pokeparadox/godot4_x_binaryradian",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 1987,
+        "asset_url": "https://godotengine.org/asset-library/asset/1987"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/pokeparadox/godot4_x_binaryradian/zip/2910c6544099bd7c6f6995f8ea309a500f4eb812",
+          "archive_sha256": "2c2edbebde5dace9505b9da94549df6c8cf5c416674c78afdf0d675dabb5af75",
+          "strip_single_root": true,
+          "subfolder": "addons/binaryradian",
+          "godot_version": ">=4.1.0 <5.0.0"
         }
       }
     },
@@ -3402,6 +3846,29 @@
       },
       "store_url": "https://store.godotengine.org/asset/lemonhall/crypt-graveyard-props-kit/"
     },
+    "csg_converter": {
+      "schema_version": 1,
+      "name": "csg_converter",
+      "description": "Convert CSG shapes to mesh instances or static bodies in the editor.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/kob-kirito/csg_converter",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3301,
+        "asset_url": "https://godotengine.org/asset-library/asset/3301"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/kob-kirito/csg_converter/zip/d68ad5524784ef0fe915ed6b415d513178314cd8",
+          "archive_sha256": "5f8f6f537b0ba68ff8702c0f0e48600a7edf8f57923b9caaacb53fe846aee362",
+          "strip_single_root": true,
+          "subfolder": "addons/csg_converter",
+          "godot_version": ">=4.3.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
     "csv-data-importer": {
       "schema_version": 1,
       "name": "csv-data-importer",
@@ -3521,6 +3988,28 @@
         }
       }
     },
+    "dark_mode": {
+      "schema_version": 1,
+      "name": "dark_mode",
+      "description": "Notify the game when the system dark mode changes.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/dmgsoftware/dark_mode",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3667,
+        "asset_url": "https://godotengine.org/asset-library/asset/3667"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/dmgsoftware/dark_mode/zip/5c278e5a18fa4637d893ea99cfb5748e500e6bd4",
+          "archive_sha256": "299155e5b78c05bc01f22be83c16b7d465777eb5a7bc371e7e246135f94989e2",
+          "strip_single_root": true,
+          "subfolder": "addons/dark_mode",
+          "godot_version": ">=4.0.0 <5.0.0"
+        }
+      }
+    },
     "data_table_plugin": {
       "schema_version": 1,
       "name": "data_table_plugin",
@@ -3543,6 +4032,31 @@
           "requires_editor": true
         }
       }
+    },
+    "debug_draw": {
+      "schema_version": 1,
+      "name": "debug_draw",
+      "description": "Draw temporary 3D debugging lines and primitives in a scene.",
+      "latest": "1.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/hardalex/godot-debug-draw",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "debug-draw",
+        "publisher": "hardpixel",
+        "release_id": 4913,
+        "store_url": "https://store.godotengine.org/asset/hardpixel/debug-draw/"
+      },
+      "versions": {
+        "1.1.0": {
+          "download_url": "https://codeload.github.com/hardalex/godot-debug-draw/zip/684774b93d7058ac15ed36a18c50fc53897bbc6a",
+          "archive_sha256": "bb8100f0cf5863a0a28a989cd0e88d250df8772ebaebe3d19b08bdb1f17da365",
+          "strip_single_root": true,
+          "subfolder": "addons/debug_draw",
+          "godot_version": ">=4.6.0 <5.0.0"
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/hardpixel/debug-draw/"
     },
     "debug_menu": {
       "name": "debug_menu",
@@ -3963,6 +4477,29 @@
         }
       }
     },
+    "ez_tiles": {
+      "schema_version": 1,
+      "name": "ez_tiles",
+      "description": "Import tile sheets and draw terrain with TileMapLayer editing tools.",
+      "latest": "1.0.5",
+      "license": "MIT",
+      "homepage": "https://github.com/teaching-myself-godot/ez-tiles",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3664,
+        "asset_url": "https://godotengine.org/asset-library/asset/3664"
+      },
+      "versions": {
+        "1.0.5": {
+          "download_url": "https://codeload.github.com/teaching-myself-godot/ez-tiles/zip/edee0bcc19a4687ecd443f6b3dab3989461ae5c3",
+          "archive_sha256": "359551181985d7cbc9905d9b9aff5d90a398dbf213fef3ffb659422ccda6e000",
+          "strip_single_root": true,
+          "subfolder": "addons/ez_tiles",
+          "godot_version": ">=4.3.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
     "ezfx": {
       "schema_version": 1,
       "name": "ezfx",
@@ -4052,6 +4589,29 @@
           "strip_single_root": true,
           "subfolder": "addons/floatable_body",
           "godot_version": ">=4.2.0 <5.0.0"
+        }
+      }
+    },
+    "focus_selection": {
+      "schema_version": 1,
+      "name": "focus_selection",
+      "description": "Focus the 3D viewport on the selected node using a toolbar button.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/whimsicalhubris/focus_selection",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5313,
+        "asset_url": "https://godotengine.org/asset-library/asset/5313"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/whimsicalhubris/focus_selection/zip/53018bc7d1a30f73d311064d1e2ebdda09187b8b",
+          "archive_sha256": "1a06195b30437427e0a9b6f0dea372250834fad64c655ce4c7d0d18288e06abd",
+          "strip_single_root": true,
+          "subfolder": "addons/focus_selection",
+          "godot_version": ">=4.7.0 <5.0.0",
+          "requires_editor": true
         }
       }
     },
@@ -4268,6 +4828,28 @@
       },
       "store_url": "https://store.godotengine.org/asset/timothyqiu/gdfxr/"
     },
+    "gdgs": {
+      "schema_version": 1,
+      "name": "gdgs",
+      "description": "Render Gaussian splats alongside scene geometry and generate collision meshes.",
+      "latest": "3.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/reconworldlab/godot-gaussian-splatting",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5076,
+        "asset_url": "https://godotengine.org/asset-library/asset/5076"
+      },
+      "versions": {
+        "3.1.0": {
+          "download_url": "https://codeload.github.com/reconworldlab/godot-gaussian-splatting/zip/2554cb733a68ba6f5d17f89ff686d8ef1d2ee095",
+          "archive_sha256": "39178d5190dfda6337ffa6b8664c0a14685c75f6abd60bfa82a377664c164024",
+          "strip_single_root": true,
+          "subfolder": "addons/gdgs",
+          "godot_version": ">=4.3.0 <5.0.0"
+        }
+      }
+    },
     "gdscript-linter": {
       "schema_version": 1,
       "name": "gdscript-linter",
@@ -4459,6 +5041,32 @@
         }
       },
       "store_url": "https://store.godotengine.org/asset/willnationsdev/godot-plugin-refresher/"
+    },
+    "godot-resource-database": {
+      "schema_version": 1,
+      "name": "godot-resource-database",
+      "description": "Edit resource-backed tables and validate row identifiers and schemas.",
+      "latest": "0.2.0",
+      "license": "MIT",
+      "homepage": "https://github.com/doucettedev/godot-resource-database",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "godot-resource-database",
+        "publisher": "iffy",
+        "release_id": 3053,
+        "store_url": "https://store.godotengine.org/asset/iffy/godot-resource-database/"
+      },
+      "versions": {
+        "0.2.0": {
+          "download_url": "https://codeload.github.com/doucettedev/godot-resource-database/zip/696444093b72f968e58bba0fc431d74274f81d1f",
+          "archive_sha256": "16f54c14d5b470c08f6d9bca6e4d6f9be85fcc23f76593a86e7a8aa034818b14",
+          "strip_single_root": true,
+          "subfolder": "addons/godot-resource-database",
+          "godot_version": ">=4.4.0 <5.0.0",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/iffy/godot-resource-database/"
     },
     "godot-xr-tools": {
       "name": "godot-xr-tools",
@@ -4733,6 +5341,29 @@
         }
       }
     },
+    "gui_auto_layout": {
+      "schema_version": 1,
+      "name": "gui_auto_layout",
+      "description": "Wrap selected controls in layout containers and infer grid columns.",
+      "latest": "0.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/don-tnowe/godot-auto-layout",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 1921,
+        "asset_url": "https://godotengine.org/asset-library/asset/1921"
+      },
+      "versions": {
+        "0.1.0": {
+          "download_url": "https://codeload.github.com/don-tnowe/godot-auto-layout/zip/e81df837bf5f3b858d4eac0db0361fd3fe2c6997",
+          "archive_sha256": "c853454746457bda9982ae1f5e57eea2cb21b135562b429ef561bf139e07269c",
+          "strip_single_root": true,
+          "subfolder": "addons/gui_auto_layout",
+          "godot_version": ">=4.0.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
     "guide": {
       "name": "guide",
       "schema_version": 1,
@@ -4915,6 +5546,29 @@
           "strip_single_root": true,
           "subfolder": "addons/input_prompts",
           "godot_version": ">=4.1.0 <5.0.0"
+        }
+      }
+    },
+    "inspector_interaction": {
+      "schema_version": 1,
+      "name": "inspector_interaction",
+      "description": "Detect likely Inspector edits and invoke a callback after an interaction.",
+      "latest": "1.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/radivarig/godot-inspector-interaction",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4776,
+        "asset_url": "https://godotengine.org/asset-library/asset/4776"
+      },
+      "versions": {
+        "1.1.0": {
+          "download_url": "https://codeload.github.com/radivarig/godot-inspector-interaction/zip/06c7bb78d3fcaa6ed27f938d831e8eaa575f1fc9",
+          "archive_sha256": "2cedbd7b6da9ef11b4948e921c2223b4c2563ec1767d7d62431e3e5e3c887cb6",
+          "strip_single_root": true,
+          "subfolder": "addons/inspector_interaction",
+          "godot_version": ">=4.2.0 <5.0.0",
+          "requires_editor": true
         }
       }
     },
@@ -5823,6 +6477,51 @@
         }
       }
     },
+    "nine_patch_sprite_2d": {
+      "schema_version": 1,
+      "name": "nine_patch_sprite_2d",
+      "description": "Tile sprite edges and center while preserving the texture corners.",
+      "latest": "25.10.29",
+      "license": "MIT",
+      "homepage": "https://github.com/ninstar/godot-ninepatchsprite2d",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2859,
+        "asset_url": "https://godotengine.org/asset-library/asset/2859"
+      },
+      "versions": {
+        "25.10.29": {
+          "download_url": "https://codeload.github.com/ninstar/godot-ninepatchsprite2d/zip/40f070afffafc68b68117cca97ab87bef647f74d",
+          "archive_sha256": "1dadd1873b1b2c90ecc4a3f8016d454f12a9b1cd0a4f886c15589b2a5d6d7b53",
+          "strip_single_root": true,
+          "subfolder": "addons/nine_patch_sprite_2d",
+          "godot_version": ">=4.5.0 <5.0.0"
+        }
+      }
+    },
+    "node_filtering": {
+      "schema_version": 1,
+      "name": "node_filtering",
+      "description": "Filter the scene tree with configurable editor shortcuts and controls.",
+      "latest": "0.2.0",
+      "license": "MIT",
+      "homepage": "https://github.com/raftatul/nodefiltering",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3836,
+        "asset_url": "https://godotengine.org/asset-library/asset/3836"
+      },
+      "versions": {
+        "0.2.0": {
+          "download_url": "https://codeload.github.com/raftatul/nodefiltering/zip/18a346b4d8c773f92af6969c0c9b1ebd30016a36",
+          "archive_sha256": "753644ba6e42dfc322fb05c67eb04c91aefe63bbbde31154c8472a6f516e8d09",
+          "strip_single_root": true,
+          "subfolder": "addons/node_filtering",
+          "godot_version": ">=4.4.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
     "nojoule-energy-shield": {
       "schema_version": 1,
       "name": "nojoule-energy-shield",
@@ -6083,6 +6782,29 @@
           "strip_single_root": true,
           "subfolder": "addons/polyrinthe",
           "godot_version": ">=4.1.0 <5.0.0"
+        }
+      }
+    },
+    "previous-tab": {
+      "schema_version": 1,
+      "name": "previous-tab",
+      "description": "Return to the previously active scene, script or documentation tab.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/makovwait/godot-previous-tab",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2079,
+        "asset_url": "https://godotengine.org/asset-library/asset/2079"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/makovwait/godot-previous-tab/zip/3bc4239c23e1e43806337f3173fe6ae200434bf4",
+          "archive_sha256": "3b88e9e3bae27949a0d1378d8c582efd5eb41de6f30dc8906826d46e26746bea",
+          "strip_single_root": true,
+          "subfolder": "addons/previous-tab",
+          "godot_version": ">=4.0.0 <5.0.0",
+          "requires_editor": true
         }
       }
     },
@@ -7046,6 +7768,29 @@
         }
       }
     },
+    "script_bookmarks": {
+      "schema_version": 1,
+      "name": "script_bookmarks",
+      "description": "Navigate annotated bookmark comments in the script editor.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/l240115/godot_bookmarks",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5422,
+        "asset_url": "https://godotengine.org/asset-library/asset/5422"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/l240115/godot_bookmarks/zip/e5e2eaa077b6cbf6858ea559062dd9c14e439a55",
+          "archive_sha256": "7f1c5423f9f1db3a406699631e31cc648de68fbcd9be0ae0990903dee69221ee",
+          "strip_single_root": true,
+          "subfolder": "addons/script_bookmarks",
+          "godot_version": ">=4.2.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
     "script_dependency_inspector": {
       "schema_version": 1,
       "name": "script_dependency_inspector",
@@ -7230,6 +7975,28 @@
           "strip_single_root": true,
           "subfolder": "addons/simple_dependency_injection",
           "godot_version": ">=4.4.0 <5.0.0"
+        }
+      }
+    },
+    "simple_multimesh": {
+      "schema_version": 1,
+      "name": "simple_multimesh",
+      "description": "Manage 2D and 3D MultiMesh instances through dedicated scene nodes.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/thequietcroc/simplemultimesh",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3645,
+        "asset_url": "https://godotengine.org/asset-library/asset/3645"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/thequietcroc/simplemultimesh/zip/8bdb0cd424e52da34ae5db096fe7d3e33eb77cc5",
+          "archive_sha256": "76d74db569e542753c2073d52443c36f21f991334778c4460fcf7eaab160e412",
+          "strip_single_root": true,
+          "subfolder": "addons/simple_multimesh",
+          "godot_version": ">=4.0.0 <5.0.0"
         }
       }
     },
@@ -7530,6 +8297,29 @@
           "strip_single_root": true,
           "subfolder": "addons/sprouty_dialogs",
           "godot_version": ">=4.5.0 <5.0.0"
+        }
+      }
+    },
+    "stairs": {
+      "schema_version": 1,
+      "name": "stairs",
+      "description": "Build adjustable stair geometry with interactive editor handles.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/gr8alpaca/stairsplus",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3738,
+        "asset_url": "https://godotengine.org/asset-library/asset/3738"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/gr8alpaca/stairsplus/zip/eaa7856ce1519355471136db45cc62a470ddd2cd",
+          "archive_sha256": "d3e82597fbdb04e93f1665cacac2f83b47090b70e5f76d06f00e64edd1bf631a",
+          "strip_single_root": true,
+          "subfolder": "addons/stairs",
+          "godot_version": ">=4.4.0 <5.0.0",
+          "requires_editor": true
         }
       }
     },
@@ -8235,6 +9025,29 @@
           "strip_single_root": true,
           "subfolder": "addons/whumpkit_lite",
           "godot_version": ">=4.7.0 <5.0.0"
+        }
+      }
+    },
+    "window-placement-switcher": {
+      "schema_version": 1,
+      "name": "window-placement-switcher",
+      "description": "Choose the monitor for game previews from the editor toolbar.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/squirrel-bat/window-placement-switcher",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4133,
+        "asset_url": "https://godotengine.org/asset-library/asset/4133"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/squirrel-bat/window-placement-switcher/zip/aa75c444e0a79919f09d052e74d5cf94c5db54ae",
+          "archive_sha256": "cf8f8207709380778d3916950d20e920c54a8bc03d7ed4e682962a2b94b8c4bc",
+          "strip_single_root": true,
+          "subfolder": "addons/window-placement-switcher",
+          "godot_version": ">=4.4.0 <5.0.0",
+          "requires_editor": true
         }
       }
     },
