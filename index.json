@@ -1,7 +1,7 @@
 {
   "index_version": 1,
   "name": "gdpm-registry",
-  "generated_at": "2026-12-31T09:08:10Z",
+  "generated_at": "2026-12-31T09:25:42Z",
   "layout": "inline",
   "packages": {
     "2dlp": {
@@ -262,6 +262,17 @@
         "palette"
       ]
     },
+    "compositespritesheetgenerator": {
+      "latest": "0.9.1",
+      "description": "Composite layered sprite sheets into a single PNG from an editor dock.",
+      "godot_versions": ">=4.6.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "2d",
+        "sprites"
+      ]
+    },
     "controller_icons": {
       "latest": "3.1.8",
       "description": "Controller Icons displays prompts for the active input device and supports rebinding.",
@@ -469,6 +480,28 @@
         "debugging"
       ]
     },
+    "dispatch_queue": {
+      "latest": "1.1.0",
+      "description": "Schedule synchronous, serial or concurrent tasks with completion signals.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "concurrency",
+        "tasks"
+      ]
+    },
+    "dither3d": {
+      "latest": "1.0.0",
+      "description": "Generate textures and configure surface-stable fractal dithering for 3D materials.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "rendering",
+        "shaders"
+      ]
+    },
     "divisi": {
       "latest": "0.1.5",
       "description": "Divisi coordinates beat signals, layered playback and bar-aligned transitions for game audio.",
@@ -478,6 +511,17 @@
         "audio",
         "timing",
         "gameplay"
+      ]
+    },
+    "dockable_container": {
+      "latest": "1.2.0",
+      "description": "Arrange resizable and dockable UI panels inside a configurable container.",
+      "godot_versions": ">=4.1.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "ui",
+        "layout",
+        "docking"
       ]
     },
     "draw3d": {
@@ -766,6 +810,17 @@
         "logging",
         "debugging",
         "gdscript"
+      ]
+    },
+    "god_builder": {
+      "latest": "1.0.1",
+      "description": "Place, rotate and scale objects in game with touch controls, undo and layout export.",
+      "godot_versions": ">=4.7.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "3d",
+        "placement"
       ]
     },
     "godot-dataview": {
@@ -1064,6 +1119,17 @@
         "state",
         "data",
         "reactive"
+      ]
+    },
+    "jts_colorpickerkit": {
+      "latest": "0.1.0",
+      "description": "Build custom runtime color pickers with RGBA and HSV controls.",
+      "godot_versions": ">=4.3.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "ui",
+        "color",
+        "controls"
       ]
     },
     "juicee": {
@@ -1526,6 +1592,17 @@
         "pixel-art"
       ]
     },
+    "pixelmatch": {
+      "latest": "2.0.0",
+      "description": "Compare images pixel by pixel with configurable thresholds and anti-alias detection.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "testing",
+        "image"
+      ]
+    },
     "polyrinthe": {
       "latest": "1.3.0",
       "description": "Polyrinthe generates 3D mazes and visualizes room connections.",
@@ -1807,6 +1884,28 @@
         "ui"
       ]
     },
+    "rich_text_label_ex": {
+      "latest": "1.0.0",
+      "description": "Display external image files in BBCode using an extended RichTextLabel.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "ui",
+        "text",
+        "images"
+      ]
+    },
+    "rig_eye_2d": {
+      "latest": "1.0.0",
+      "description": "Rig layered 2D eyes to follow a Node2D or a target position.",
+      "godot_versions": ">=4.6.0 <=4.99.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "2d",
+        "animation",
+        "rigging"
+      ]
+    },
     "riichi_mahjong": {
       "latest": "0.2.1",
       "description": "Riichi Mahjong calculates shanten, winning hands, waits, yaku and scores in GDScript.",
@@ -1915,6 +2014,17 @@
         "editor",
         "scene",
         "resources"
+      ]
+    },
+    "scene_palette": {
+      "latest": "2.1.4",
+      "description": "Organize scene thumbnails in a dock and drag instances into a level.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "scenes",
+        "workflow"
       ]
     },
     "scene_texture": {
@@ -2189,6 +2299,17 @@
         "csv"
       ]
     },
+    "string_enum": {
+      "latest": "1.0.0",
+      "description": "Expose string-backed enum choices in the Godot Inspector.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "inspector",
+        "enums"
+      ]
+    },
     "switch_manager": {
       "latest": "2.1.0",
       "description": "Switch Manager tracks one-time events such as encounters or branching dialogue choices.",
@@ -2401,6 +2522,17 @@
         "editor",
         "physics",
         "collision"
+      ]
+    },
+    "visibility_polygon": {
+      "latest": "1.0.0",
+      "description": "Compute a 2D visibility polygon from obstacles and an observer position.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "2d",
+        "geometry",
+        "visibility"
       ]
     },
     "vision_cone_2d": {
@@ -3077,6 +3209,29 @@
         }
       }
     },
+    "compositespritesheetgenerator": {
+      "schema_version": 1,
+      "name": "compositespritesheetgenerator",
+      "description": "Composite layered sprite sheets into a single PNG from an editor dock.",
+      "latest": "0.9.1",
+      "license": "Apache-2.0",
+      "homepage": "https://github.com/shaihuludus/composite_spritesheet_generator",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5176,
+        "asset_url": "https://godotengine.org/asset-library/asset/5176"
+      },
+      "versions": {
+        "0.9.1": {
+          "download_url": "https://codeload.github.com/shaihuludus/composite_spritesheet_generator/zip/af4c6a8b15d87e8cd934b87bd6dc3ffd24a579db",
+          "archive_sha256": "2b3c2f9902d856a39921f4dff9bdfaecba90b79a5697632c6c5404c17e504b60",
+          "strip_single_root": true,
+          "subfolder": "addons/compositespritesheetgenerator",
+          "godot_version": ">=4.6.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
     "controller_icons": {
       "name": "controller_icons",
       "schema_version": 1,
@@ -3533,6 +3688,51 @@
         }
       }
     },
+    "dispatch_queue": {
+      "schema_version": 1,
+      "name": "dispatch_queue",
+      "description": "Schedule synchronous, serial or concurrent tasks with completion signals.",
+      "latest": "1.1.0",
+      "license": "CC0-1.0",
+      "homepage": "https://github.com/gilzoide/godot-dispatch-queue",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3001,
+        "asset_url": "https://godotengine.org/asset-library/asset/3001"
+      },
+      "versions": {
+        "1.1.0": {
+          "download_url": "https://codeload.github.com/gilzoide/godot-dispatch-queue/zip/9dd4de7d7074714a7903d35f175ec973c88dd1e9",
+          "archive_sha256": "3a56c70ddcd3e1f7fd5be12823f123ee6c3443f2819620aad996d922b4bdfc69",
+          "strip_single_root": true,
+          "subfolder": "addons/dispatch_queue",
+          "godot_version": ">=4.0.0 <5.0.0"
+        }
+      }
+    },
+    "dither3d": {
+      "schema_version": 1,
+      "name": "dither3d",
+      "description": "Generate textures and configure surface-stable fractal dithering for 3D materials.",
+      "latest": "1.0.0",
+      "license": "MPL-2.0",
+      "homepage": "https://github.com/gardene-el/dither3d-gd",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4555,
+        "asset_url": "https://godotengine.org/asset-library/asset/4555"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/gardene-el/dither3d-gd/zip/d5ce4b3fd60954a27fec9cce59c22df88b711d14",
+          "archive_sha256": "26973f1d48be4e2ac24574e4b249942bc453e8c09700c242d28f2c9bfb2426f6",
+          "strip_single_root": true,
+          "subfolder": "addons/dither3d",
+          "godot_version": ">=4.2.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
     "divisi": {
       "schema_version": 1,
       "name": "divisi",
@@ -3557,6 +3757,31 @@
         }
       },
       "store_url": "https://store.godotengine.org/asset/hyprtuna/divisi/"
+    },
+    "dockable_container": {
+      "schema_version": 1,
+      "name": "dockable_container",
+      "description": "Arrange resizable and dockable UI panels inside a configurable container.",
+      "latest": "1.2.0",
+      "license": "CC0-1.0",
+      "homepage": "https://github.com/gilzoide/godot-dockable-container",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "dockable-container",
+        "publisher": "gilzoide",
+        "release_id": 8441,
+        "store_url": "https://store.godotengine.org/asset/gilzoide/dockable-container/"
+      },
+      "versions": {
+        "1.2.0": {
+          "download_url": "https://codeload.github.com/gilzoide/godot-dockable-container/zip/e3999accf02d2945632454d3621245ff45b6b012",
+          "archive_sha256": "75345bab8e0817db88cf519cdd4adcf7c28f871adfa0babff412cf95ee285256",
+          "strip_single_root": true,
+          "subfolder": "addons/dockable_container",
+          "godot_version": ">=4.1.0 <5.0.0"
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/gilzoide/dockable-container/"
     },
     "draw3d": {
       "schema_version": 1,
@@ -4164,6 +4389,28 @@
         }
       },
       "store_url": "https://store.godotengine.org/asset/njs-guy/glog/"
+    },
+    "god_builder": {
+      "schema_version": 1,
+      "name": "god_builder",
+      "description": "Place, rotate and scale objects in game with touch controls, undo and layout export.",
+      "latest": "1.0.1",
+      "license": "ISC",
+      "homepage": "https://github.com/qq2897449510/god-builder",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5639,
+        "asset_url": "https://godotengine.org/asset-library/asset/5639"
+      },
+      "versions": {
+        "1.0.1": {
+          "download_url": "https://codeload.github.com/qq2897449510/god-builder/zip/a152021ffd293dd278aa21f8cafecc3c8addb5ca",
+          "archive_sha256": "e9e7ecff11991347c50a44e47ff5bd2a28f13ffc589343dfbdd356a5b8d316bb",
+          "strip_single_root": true,
+          "subfolder": "addons/god_builder",
+          "godot_version": ">=4.7.0 <5.0.0"
+        }
+      }
     },
     "godot-dataview": {
       "schema_version": 1,
@@ -4784,6 +5031,28 @@
           "strip_single_root": true,
           "subfolder": "addons/jodotai",
           "godot_version": ">=4.0.0 <5.0.0"
+        }
+      }
+    },
+    "jts_colorpickerkit": {
+      "schema_version": 1,
+      "name": "jts_colorpickerkit",
+      "description": "Build custom runtime color pickers with RGBA and HSV controls.",
+      "latest": "0.1.0",
+      "license": "Apache-2.0",
+      "homepage": "https://github.com/joentnt/godot-jts-color-picker",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4449,
+        "asset_url": "https://godotengine.org/asset-library/asset/4449"
+      },
+      "versions": {
+        "0.1.0": {
+          "download_url": "https://codeload.github.com/joentnt/godot-jts-color-picker/zip/9cec51dac87999bf270ded396feb1aed26bf0e83",
+          "archive_sha256": "4980b85bbf17178f912497f96c7329cb735501cc699d8d8d70ef5454950cf8d1",
+          "strip_single_root": true,
+          "subfolder": "addons/jts_colorpickerkit",
+          "godot_version": ">=4.3.0 <5.0.0"
         }
       }
     },
@@ -5773,6 +6042,28 @@
       },
       "store_url": "https://store.godotengine.org/asset/wing888/dddpix/"
     },
+    "pixelmatch": {
+      "schema_version": 1,
+      "name": "pixelmatch",
+      "description": "Compare images pixel by pixel with configurable thresholds and anti-alias detection.",
+      "latest": "2.0.0",
+      "license": "ISC AND MIT",
+      "homepage": "https://github.com/lihop/godot-pixelmatch",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2847,
+        "asset_url": "https://godotengine.org/asset-library/asset/2847"
+      },
+      "versions": {
+        "2.0.0": {
+          "download_url": "https://codeload.github.com/lihop/godot-pixelmatch/zip/5ed282e434c6d998a7bf63496e3b5a5261d6c605",
+          "archive_sha256": "9be04b7d5db267a757d019d52a81c16d69dda00ff7022fba98e97d446c6cee87",
+          "strip_single_root": true,
+          "subfolder": "addons/pixelmatch",
+          "godot_version": ">=4.2.0 <5.0.0"
+        }
+      }
+    },
     "polyrinthe": {
       "schema_version": 1,
       "name": "polyrinthe",
@@ -6378,6 +6669,53 @@
       },
       "store_url": "https://store.godotengine.org/asset/mszylkowski/richtext3d/"
     },
+    "rich_text_label_ex": {
+      "schema_version": 1,
+      "name": "rich_text_label_ex",
+      "description": "Display external image files in BBCode using an extended RichTextLabel.",
+      "latest": "1.0.0",
+      "license": "CC0-1.0",
+      "homepage": "https://github.com/nekofleet/rich-text-label-ex",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 1892,
+        "asset_url": "https://godotengine.org/asset-library/asset/1892"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/nekofleet/rich-text-label-ex/zip/9c2e64c17d74dcac6868527b9fd70c4dfd7355e0",
+          "archive_sha256": "b4c35c236eedd8a15e1bdd3b9cccc3440cf30b69dd1671365c763624b535ef2a",
+          "strip_single_root": true,
+          "subfolder": "addons/rich_text_label_ex",
+          "godot_version": ">=4.0.0 <5.0.0"
+        }
+      }
+    },
+    "rig_eye_2d": {
+      "schema_version": 1,
+      "name": "rig_eye_2d",
+      "description": "Rig layered 2D eyes to follow a Node2D or a target position.",
+      "latest": "1.0.0",
+      "license": "CC0-1.0",
+      "homepage": "https://github.com/wolfish/rig-eye-2d",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "rig-eye-2d",
+        "publisher": "wolfish",
+        "release_id": 5133,
+        "store_url": "https://store.godotengine.org/asset/wolfish/rig-eye-2d/"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/wolfish/rig-eye-2d/zip/2c121d377c91393e4c26895314dec51b9fb99e58",
+          "archive_sha256": "a411e414956908ff26b3aed5d9d80a5b324af81a85d211f47ce812b82c2a429c",
+          "strip_single_root": true,
+          "subfolder": "addons/rig_eye_2d",
+          "godot_version": ">=4.6.0 <=4.99.0"
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/wolfish/rig-eye-2d/"
+    },
     "riichi_mahjong": {
       "schema_version": 1,
       "name": "riichi_mahjong",
@@ -6611,6 +6949,29 @@
           "strip_single_root": true,
           "subfolder": "addons/scene_node_path",
           "godot_version": ">=4.5.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
+    "scene_palette": {
+      "schema_version": 1,
+      "name": "scene_palette",
+      "description": "Organize scene thumbnails in a dock and drag instances into a level.",
+      "latest": "2.1.4",
+      "license": "Unlicense",
+      "homepage": "https://github.com/cixil/godot-scene-palette",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3074,
+        "asset_url": "https://godotengine.org/asset-library/asset/3074"
+      },
+      "versions": {
+        "2.1.4": {
+          "download_url": "https://codeload.github.com/cixil/godot-scene-palette/zip/8d79000977f3f8d629bda20eaf8d35d95dd4b235",
+          "archive_sha256": "eea36ebbf6f3a3880203496a05003fabe6e950a84f013cf87fb85a5ec2c28491",
+          "strip_single_root": true,
+          "subfolder": "addons/scene_palette",
+          "godot_version": ">=4.0.0 <5.0.0",
           "requires_editor": true
         }
       }
@@ -7198,6 +7559,29 @@
       },
       "store_url": "https://store.godotengine.org/asset/reshiramoo/stele/"
     },
+    "string_enum": {
+      "schema_version": 1,
+      "name": "string_enum",
+      "description": "Expose string-backed enum choices in the Godot Inspector.",
+      "latest": "1.0.0",
+      "license": "MPL-2.0",
+      "homepage": "https://github.com/phnix-dev/string-enum",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3204,
+        "asset_url": "https://godotengine.org/asset-library/asset/3204"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/phnix-dev/string-enum/zip/e1e1e7abc2c7a02f5e0031bb04e7264b3544cbf0",
+          "archive_sha256": "ec444e319597d306a9b4e8c0101d071aeb66768bd636a866a2bc2b6d986264fa",
+          "strip_single_root": true,
+          "subfolder": "addons/string_enum",
+          "godot_version": ">=4.2.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
     "switch_manager": {
       "schema_version": 1,
       "name": "switch_manager",
@@ -7640,6 +8024,28 @@
           "subfolder": "addons/visibility_collision_shape_editor",
           "godot_version": ">=4.3.0 <5.0.0",
           "requires_editor": true
+        }
+      }
+    },
+    "visibility_polygon": {
+      "schema_version": 1,
+      "name": "visibility_polygon",
+      "description": "Compute a 2D visibility polygon from obstacles and an observer position.",
+      "latest": "1.0.0",
+      "license": "CC0-1.0",
+      "homepage": "https://github.com/kratocz/godot-visibility-polygon",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5331,
+        "asset_url": "https://godotengine.org/asset-library/asset/5331"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/kratocz/godot-visibility-polygon/zip/3666007881b6348142ddec7424ddc47bc8b0d5db",
+          "archive_sha256": "5f5229140977ef3ac3e894887ecaa2f5e6444d725c11ea8317ddbd385b272558",
+          "strip_single_root": true,
+          "subfolder": "addons/visibility_polygon",
+          "godot_version": ">=4.0.0 <5.0.0"
         }
       }
     },
