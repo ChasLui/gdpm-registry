@@ -1,7 +1,7 @@
 {
   "index_version": 1,
   "name": "gdpm-registry",
-  "generated_at": "2027-01-02T08:49:30Z",
+  "generated_at": "2027-01-02T09:35:45Z",
   "layout": "inline",
   "packages": {
     "2d_shapes": {
@@ -3645,6 +3645,19 @@
         "resources"
       ],
       "bridge_source": "asset_store"
+    },
+    "yati": {
+      "latest": "2.2.7",
+      "description": "Import Tiled TMX and TMJ maps into Godot scenes with the GDScript edition of YATI. Enable the plugin manually, preserve tileset paths and use only trusted maps and post-processing scripts.",
+      "godot_versions": ">=4.3.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "import",
+        "tiled",
+        "tilemap",
+        "2d"
+      ]
     },
     "zig_zag_container": {
       "latest": "0.5.0",
@@ -11287,6 +11300,29 @@
           "strip_single_root": true,
           "subfolder": "addons/yard",
           "godot_version": ">=4.4.0 <=4.8.99"
+        }
+      }
+    },
+    "yati": {
+      "schema_version": 1,
+      "name": "yati",
+      "description": "Import Tiled TMX and TMJ maps into Godot scenes with the GDScript edition of YATI. Enable the plugin manually, preserve tileset paths and use only trusted maps and post-processing scripts.",
+      "latest": "2.2.7",
+      "license": "MIT",
+      "homepage": "https://github.com/kiamo2/yati",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 1772,
+        "asset_url": "https://godotengine.org/asset-library/asset/1772"
+      },
+      "versions": {
+        "2.2.7": {
+          "download_url": "https://codeload.github.com/kiamo2/yati/zip/72a3716d943b21a9038631fa58821b0ff5517a50",
+          "archive_sha256": "700ff10228492b5ab692d6459a23fb9b50d39a421e439bcae9652d1d2da74bba",
+          "strip_single_root": true,
+          "subfolder": "GDScript/addons/YATI",
+          "godot_version": ">=4.3.0 <5.0.0",
+          "requires_editor": true
         }
       }
     },
