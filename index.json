@@ -1,7 +1,7 @@
 {
   "index_version": 1,
   "name": "gdpm-registry",
-  "generated_at": "2027-01-02T09:55:44Z",
+  "generated_at": "2027-01-02T10:11:35Z",
   "layout": "inline",
   "packages": {
     "2d_shapes": {
@@ -1244,6 +1244,18 @@
         "data"
       ]
     },
+    "godot-touch-input-manager": {
+      "latest": "2.1.2",
+      "description": "Recognize single and multi-touch gestures via input events or signals. Manually autoload InputManager.gd and check the default gesture bindings against your Input Map. Version from the Godot Asset Library.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "input",
+        "mobile",
+        "gestures"
+      ]
+    },
     "godot-xr-tools": {
       "latest": "4.5.2",
       "tags": [
@@ -1907,6 +1919,18 @@
         "ui",
         "audio",
         "controls"
+      ]
+    },
+    "map-camera-2d": {
+      "latest": "1.2.2",
+      "description": "Camera2D with cursor-relative zoom, edge panning, keyboard navigation and inertial dragging. Handles unconsumed input and changes the default cursor while dragging. Version from the Godot Asset Library.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "camera",
+        "2d",
+        "input"
       ]
     },
     "markdownlabel": {
@@ -6284,6 +6308,28 @@
       },
       "store_url": "https://store.godotengine.org/asset/iffy/godot-resource-database/"
     },
+    "godot-touch-input-manager": {
+      "schema_version": 1,
+      "name": "godot-touch-input-manager",
+      "description": "Recognize single and multi-touch gestures via input events or signals. Manually autoload InputManager.gd and check the default gesture bindings against your Input Map. Version from the Godot Asset Library.",
+      "latest": "2.1.2",
+      "license": "MIT",
+      "homepage": "https://github.com/federico-ciuffardi/godottouchinputmanager",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 1873,
+        "asset_url": "https://godotengine.org/asset-library/asset/1873"
+      },
+      "versions": {
+        "2.1.2": {
+          "download_url": "https://codeload.github.com/federico-ciuffardi/godottouchinputmanager/zip/e894585602f834a42c8cda68dd48f0adfe6807e6",
+          "archive_sha256": "08142f3228e90255a54ef2dc7f0dc8197bac72127e7df73e6f828d85770f48af",
+          "strip_single_root": true,
+          "subfolder": "",
+          "godot_version": ">=4.0.0 <5.0.0"
+        }
+      }
+    },
     "godot-xr-tools": {
       "name": "godot-xr-tools",
       "schema_version": 1,
@@ -7663,6 +7709,28 @@
           "strip_single_root": true,
           "subfolder": "addons/maaacks_ui_sound_controller",
           "godot_version": ">=4.3.0 <5.0.0"
+        }
+      }
+    },
+    "map-camera-2d": {
+      "schema_version": 1,
+      "name": "map-camera-2d",
+      "description": "Camera2D with cursor-relative zoom, edge panning, keyboard navigation and inertial dragging. Handles unconsumed input and changes the default cursor while dragging. Version from the Godot Asset Library.",
+      "latest": "1.2.2",
+      "license": "MIT",
+      "homepage": "https://github.com/julian-vos/asset-library-mapcamera2d-4",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2825,
+        "asset_url": "https://godotengine.org/asset-library/asset/2825"
+      },
+      "versions": {
+        "1.2.2": {
+          "download_url": "https://codeload.github.com/julian-vos/asset-library-mapcamera2d-4/zip/e1c3aa7a8333411369c8fd8b43f6a56f30e6adc5",
+          "archive_sha256": "aa3560c19cda3e1cfaa3064054be9e6797041fece9392184f3d8b39d37483cd9",
+          "strip_single_root": true,
+          "subfolder": "",
+          "godot_version": ">=4.0.0 <5.0.0"
         }
       }
     },
