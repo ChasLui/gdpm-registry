@@ -1,7 +1,7 @@
 {
   "index_version": 1,
   "name": "gdpm-registry",
-  "generated_at": "2027-01-02T06:26:10Z",
+  "generated_at": "2027-01-02T06:39:15Z",
   "layout": "inline",
   "packages": {
     "2d_shapes": {
@@ -2304,6 +2304,18 @@
         "editor",
         "statistics",
         "project"
+      ]
+    },
+    "promise": {
+      "latest": "2.0.1",
+      "description": "GdPromise wraps Godot signals in promises with then, catch, wait, all and any. Release 2.0.1 fixes from_many. The script header still reads 2.0.0.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "async",
+        "signals",
+        "utilities"
       ]
     },
     "proto_shape": {
@@ -8402,6 +8414,28 @@
         }
       },
       "store_url": "https://store.godotengine.org/asset/adam-ber-11/godot-project-statistics/"
+    },
+    "promise": {
+      "schema_version": 1,
+      "name": "promise",
+      "description": "GdPromise wraps Godot signals in promises with then, catch, wait, all and any. Release 2.0.1 fixes from_many. The script header still reads 2.0.0.",
+      "latest": "2.0.1",
+      "license": "MIT",
+      "homepage": "https://github.com/thewalruzz/godot-promise",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2006,
+        "asset_url": "https://godotengine.org/asset-library/asset/2006"
+      },
+      "versions": {
+        "2.0.1": {
+          "download_url": "https://codeload.github.com/thewalruzz/godot-promise/zip/e095ed787c53be66b70ae25cda9fb3eff937fdd6",
+          "archive_sha256": "8aa20b99e04eb15903774fe419b3e64cc9d3362dbbe7bd4015ee5c16f9297e8f",
+          "strip_single_root": true,
+          "subfolder": "addons/promise",
+          "godot_version": ">=4.0.0 <5.0.0"
+        }
+      }
     },
     "proto_shape": {
       "schema_version": 1,
