@@ -1,7 +1,7 @@
 {
   "index_version": 1,
   "name": "gdpm-registry",
-  "generated_at": "2027-01-02T03:56:04Z",
+  "generated_at": "2027-01-02T04:31:25Z",
   "layout": "inline",
   "packages": {
     "2d_shapes": {
@@ -329,6 +329,18 @@
         "3d",
         "cards",
         "gameplay"
+      ]
+    },
+    "cheatsheet_viewer": {
+      "latest": "1.1.0",
+      "description": "Pin reference images over the Godot editor and organize them with buttons and commands. Images are copied to editor data. Project overrides live in the plugin folder.",
+      "godot_versions": ">=4.6.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "productivity",
+        "reference",
+        "images"
       ]
     },
     "chirp": {
@@ -1236,6 +1248,18 @@
         "state-machine"
       ],
       "bridge_source": "asset_store"
+    },
+    "godot_style": {
+      "latest": "1.1.0",
+      "description": "Browse an unofficial GDScript style guide in the editor and add custom Markdown sections. Bundled Noto Sans fonts use OFL-1.1.",
+      "godot_versions": ">=4.1.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "documentation",
+        "gdscript",
+        "markdown"
+      ]
     },
     "godot_tree_table": {
       "latest": "0.3.0",
@@ -4087,6 +4111,29 @@
         }
       }
     },
+    "cheatsheet_viewer": {
+      "schema_version": 1,
+      "name": "cheatsheet_viewer",
+      "description": "Pin reference images over the Godot editor and organize them with buttons and commands. Images are copied to editor data. Project overrides live in the plugin folder.",
+      "latest": "1.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/qaqelol/cheatsheetviewer",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4964,
+        "asset_url": "https://godotengine.org/asset-library/asset/4964"
+      },
+      "versions": {
+        "1.1.0": {
+          "download_url": "https://codeload.github.com/qaqelol/cheatsheetviewer/zip/c41d27d7164293bd56928ac70389389c0e7833e2",
+          "archive_sha256": "2ae14809ad2cdc7379dce35678a079d11977dcc1c42453fbb6b68bf5d42f1f2a",
+          "strip_single_root": true,
+          "subfolder": "addons/cheatsheet_viewer",
+          "godot_version": ">=4.6.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
     "chirp": {
       "schema_version": 1,
       "name": "chirp",
@@ -6009,6 +6056,29 @@
           "strip_single_root": true,
           "subfolder": "addons/godot_state_charts",
           "godot_version": ">=4.0.4 <5.0.0"
+        }
+      }
+    },
+    "godot_style": {
+      "schema_version": 1,
+      "name": "godot_style",
+      "description": "Browse an unofficial GDScript style guide in the editor and add custom Markdown sections. Bundled Noto Sans fonts use OFL-1.1.",
+      "latest": "1.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/vinhphmcng/godotstyleplugin",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2038,
+        "asset_url": "https://godotengine.org/asset-library/asset/2038"
+      },
+      "versions": {
+        "1.1.0": {
+          "download_url": "https://codeload.github.com/vinhphmcng/godotstyleplugin/zip/07ca62920e73f7764ef62297e1f8b5967ded332b",
+          "archive_sha256": "3717b528e41b2b295797a381d74e2bd702dadaab36c5811f9e89138568271981",
+          "strip_single_root": true,
+          "subfolder": "addons/godot_style",
+          "godot_version": ">=4.1.0 <5.0.0",
+          "requires_editor": true
         }
       }
     },
