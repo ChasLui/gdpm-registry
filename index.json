@@ -1,7 +1,7 @@
 {
   "index_version": 1,
   "name": "gdpm-registry",
-  "generated_at": "2027-01-02T06:39:15Z",
+  "generated_at": "2027-01-02T07:00:32Z",
   "layout": "inline",
   "packages": {
     "2d_shapes": {
@@ -2855,6 +2855,19 @@
         "ui",
         "settings",
         "accessibility"
+      ]
+    },
+    "shape_sdf": {
+      "latest": "1.0.0",
+      "description": "Query signed distances, closest points and surface normals for supported 2D and 3D physics shapes. Use uniform scaling for accurate distances. No plugin activation required.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "2d",
+        "3d",
+        "physics",
+        "geometry"
       ]
     },
     "shift": {
@@ -9582,6 +9595,28 @@
           "subfolder": "addons/settings_menus",
           "godot_version": ">=4.5.0 <5.0.0",
           "requires_editor": true
+        }
+      }
+    },
+    "shape_sdf": {
+      "schema_version": 1,
+      "name": "shape_sdf",
+      "description": "Query signed distances, closest points and surface normals for supported 2D and 3D physics shapes. Use uniform scaling for accurate distances. No plugin activation required.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/heekwankim0401-collab/godot-shape-sdf",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5633,
+        "asset_url": "https://godotengine.org/asset-library/asset/5633"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/heekwankim0401-collab/godot-shape-sdf/zip/675bd25c3e4b6cd795c95071516fe490ff33fbe2",
+          "archive_sha256": "046a7d00679653a78794a4e7a392b72fc16a8aed93095c6e9180f5513cfb13b2",
+          "strip_single_root": true,
+          "subfolder": "addons/shape_sdf",
+          "godot_version": ">=4.2.0 <5.0.0"
         }
       }
     },
