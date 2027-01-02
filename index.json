@@ -1,7 +1,7 @@
 {
   "index_version": 1,
   "name": "gdpm-registry",
-  "generated_at": "2026-12-31T14:18:51Z",
+  "generated_at": "2027-01-02T03:36:14Z",
   "layout": "inline",
   "packages": {
     "2d_shapes": {
@@ -1070,6 +1070,18 @@
       ],
       "bridge_source": "assetlib"
     },
+    "git_gutter": {
+      "latest": "1.0.0",
+      "description": "Show saved script changes against HEAD in the Godot script editor and preview previous lines on hover. Runs git status and git diff from PATH. Use only with trusted repositories.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "git",
+        "debugging",
+        "tools"
+      ]
+    },
     "global_asset_manager": {
       "latest": "2.1.5",
       "description": "Global Asset Manager catalogs local assets, tags them and imports selected files into a project.",
@@ -1837,6 +1849,18 @@
         "gameplay",
         "state-machine",
         "components"
+      ]
+    },
+    "mouse_filter_xray": {
+      "latest": "0.2.0",
+      "description": "Visualize Control mouse filters in the 2D editor and batch-edit selected controls with undo support. Hover hints estimate click targets and skip nested viewports.",
+      "godot_versions": ">=4.3.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "ui",
+        "debugging",
+        "input"
       ]
     },
     "mqtt": {
@@ -5612,6 +5636,29 @@
         }
       }
     },
+    "git_gutter": {
+      "schema_version": 1,
+      "name": "git_gutter",
+      "description": "Show saved script changes against HEAD in the Godot script editor and preview previous lines on hover. Runs git status and git diff from PATH. Use only with trusted repositories.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/patrickcm21/godot-git-gutter",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5724,
+        "asset_url": "https://godotengine.org/asset-library/asset/5724"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/patrickcm21/godot-git-gutter/zip/525169166b901323bf1dd35849832220bcea22ed",
+          "archive_sha256": "2d86c43a0dea513c8a47930e24a8abbffce56312682f4f05ba2bb7b7356865b3",
+          "strip_single_root": true,
+          "subfolder": "addons/git_gutter",
+          "godot_version": ">=4.4.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
     "global_asset_manager": {
       "schema_version": 1,
       "name": "global_asset_manager",
@@ -7228,6 +7275,29 @@
           "strip_single_root": true,
           "subfolder": "addons/mood",
           "godot_version": ">=4.4.0 <5.0.0"
+        }
+      }
+    },
+    "mouse_filter_xray": {
+      "schema_version": 1,
+      "name": "mouse_filter_xray",
+      "description": "Visualize Control mouse filters in the 2D editor and batch-edit selected controls with undo support. Hover hints estimate click targets and skip nested viewports.",
+      "latest": "0.2.0",
+      "license": "MIT",
+      "homepage": "https://github.com/rahomeister/mouse-filter-xray",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5721,
+        "asset_url": "https://godotengine.org/asset-library/asset/5721"
+      },
+      "versions": {
+        "0.2.0": {
+          "download_url": "https://codeload.github.com/rahomeister/mouse-filter-xray/zip/9e5e380ba44f660b30d7aec55e6b623dc460e409",
+          "archive_sha256": "d7e343b2fc43bd76ba4463e676ab4e82440c790a8d8de6f15ab83167bc371c38",
+          "strip_single_root": true,
+          "subfolder": "addons/mouse_filter_xray",
+          "godot_version": ">=4.3.0 <5.0.0",
+          "requires_editor": true
         }
       }
     },
