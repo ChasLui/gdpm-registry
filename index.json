@@ -1,7 +1,7 @@
 {
   "index_version": 1,
   "name": "gdpm-registry",
-  "generated_at": "2027-01-02T05:12:55Z",
+  "generated_at": "2027-01-02T05:31:04Z",
   "layout": "inline",
   "packages": {
     "2d_shapes": {
@@ -1748,6 +1748,18 @@
       ],
       "bridge_source": "asset_store"
     },
+    "log_pop": {
+      "latest": "1.1.0",
+      "description": "View Godot logs in an in-game overlay with Ctrl+L or a three-finger hold. Use one LogPop node. Errors open the overlay by default, so review log visibility before shipping.",
+      "godot_versions": ">=4.5.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "editor",
+        "debugging",
+        "logging",
+        "overlay"
+      ]
+    },
     "lorehub_dialogue": {
       "latest": "0.3.1",
       "description": "LoreHub Dialogue Player plays exported branching dialogue and Open Story Format files.",
@@ -2439,6 +2451,18 @@
         "library",
         "vfx",
         "particles"
+      ]
+    },
+    "remember_window_placement": {
+      "latest": "1.0.0",
+      "description": "Restore the screen, position and mode of a game window across editor runs. Enabling adds a RememberWindowPlacement autoload and changes editor settings shared across projects.",
+      "godot_versions": ">=4.4.1 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "editor",
+        "debugging",
+        "window",
+        "workflow"
       ]
     },
     "rename_on_create": {
@@ -7154,6 +7178,32 @@
         }
       }
     },
+    "log_pop": {
+      "schema_version": 1,
+      "name": "log_pop",
+      "description": "View Godot logs in an in-game overlay with Ctrl+L or a three-finger hold. Use one LogPop node. Errors open the overlay by default, so review log visibility before shipping.",
+      "latest": "1.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/ziwaters/godot-log-pop",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "log-pop",
+        "publisher": "zim",
+        "release_id": 6268,
+        "store_url": "https://store.godotengine.org/asset/zim/log-pop/"
+      },
+      "versions": {
+        "1.1.0": {
+          "download_url": "https://codeload.github.com/ziwaters/godot-log-pop/zip/dbc3048173b62224e87e79d21a148da6cfe00b2a",
+          "archive_sha256": "f3774b7583460b8fefbf6d91483d3108a71a04a0307d47db97c3b48df7154581",
+          "strip_single_root": true,
+          "subfolder": "addons/log_pop",
+          "godot_version": ">=4.5.0 <5.0.0",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/zim/log-pop/"
+    },
     "lorehub_dialogue": {
       "schema_version": 1,
       "name": "lorehub_dialogue",
@@ -8619,6 +8669,32 @@
           "godot_version": ">=4.4.0 <5.0.0"
         }
       }
+    },
+    "remember_window_placement": {
+      "schema_version": 1,
+      "name": "remember_window_placement",
+      "description": "Restore the screen, position and mode of a game window across editor runs. Enabling adds a RememberWindowPlacement autoload and changes editor settings shared across projects.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/nallebeorn/remember-window-placement",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "remember-window-placement",
+        "publisher": "nallebeorn",
+        "release_id": 4123,
+        "store_url": "https://store.godotengine.org/asset/nallebeorn/remember-window-placement/"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/nallebeorn/remember-window-placement/zip/56ff621240fe52f3c113c429d2aff5af0794e548",
+          "archive_sha256": "482c34e58b9e7177342ce631d174a92a3152b4beff29eca0eecac0c78d059189",
+          "strip_single_root": true,
+          "subfolder": "addons/remember_window_placement",
+          "godot_version": ">=4.4.1 <5.0.0",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/nallebeorn/remember-window-placement/"
     },
     "rename_on_create": {
       "schema_version": 1,
