@@ -1,7 +1,7 @@
 {
   "index_version": 1,
   "name": "gdpm-registry",
-  "generated_at": "2027-01-02T09:35:45Z",
+  "generated_at": "2027-01-02T09:55:44Z",
   "layout": "inline",
   "packages": {
     "2d_shapes": {
@@ -3203,6 +3203,19 @@
         "3d",
         "lighting",
         "effects"
+      ]
+    },
+    "subtitles-importer": {
+      "latest": "1.1.4",
+      "description": "Import SRT, WebVTT and other subtitles, query captions by time at runtime or add subtitle tracks to AnimationPlayer. Enable the editor plugin manually and set the correct frame rate for frame-based formats.",
+      "godot_versions": ">=4.2.1 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "editor",
+        "subtitles",
+        "import",
+        "animation",
+        "localization"
       ]
     },
     "surface_snap": {
@@ -10377,6 +10390,32 @@
           "godot_version": ">=4.3.0 <5.0.0"
         }
       }
+    },
+    "subtitles-importer": {
+      "schema_version": 1,
+      "name": "subtitles-importer",
+      "description": "Import SRT, WebVTT and other subtitles, query captions by time at runtime or add subtitle tracks to AnimationPlayer. Enable the editor plugin manually and set the correct frame rate for frame-based formats.",
+      "latest": "1.1.4",
+      "license": "MIT",
+      "homepage": "https://github.com/rubonnek/subtitles-importer",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "subtitles-importer",
+        "publisher": "rubonnek",
+        "release_id": 5554,
+        "store_url": "https://store.godotengine.org/asset/rubonnek/subtitles-importer/"
+      },
+      "versions": {
+        "1.1.4": {
+          "download_url": "https://codeload.github.com/rubonnek/subtitles-importer/zip/c6e2f393e823f45ffa7ff16c9bd690df1286967a",
+          "archive_sha256": "96003ec2093ac75d68778a2ff704c11f342345fcb9cb574266015eed9e8688d4",
+          "strip_single_root": true,
+          "subfolder": "addons/rubonnek.subtitles_importer",
+          "godot_version": ">=4.2.1 <5.0.0",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/rubonnek/subtitles-importer/"
     },
     "surface_snap": {
       "schema_version": 1,
