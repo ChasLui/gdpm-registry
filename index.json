@@ -1,7 +1,7 @@
 {
   "index_version": 1,
   "name": "gdpm-registry",
-  "generated_at": "2027-01-02T08:29:01Z",
+  "generated_at": "2027-01-02T08:49:30Z",
   "layout": "inline",
   "packages": {
     "2d_shapes": {
@@ -453,6 +453,18 @@
         "editor",
         "2d",
         "sprites"
+      ]
+    },
+    "compute_shader_plus": {
+      "latest": "1.0.3",
+      "description": "Bind textures and buffers to compute shaders and dispatch workgroups with ComputeHelper. Requires a RenderingDevice. Async reads need Godot 4.4+. Asset Library version, pinned without a matching release tag.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "compute",
+        "shaders",
+        "gpu"
       ]
     },
     "controller_icons": {
@@ -2906,6 +2918,19 @@
         "geometry"
       ]
     },
+    "shape_texture_2d": {
+      "latest": "1.0.0",
+      "description": "Generate Texture2D resources from polygons, stars, ellipses, rounded boxes or capsules with gradient fills and strokes. Asset Library version 1.0, pinned without a matching release tag.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "2d",
+        "textures",
+        "procedural",
+        "ui"
+      ]
+    },
     "shift": {
       "latest": "1.2.0",
       "description": "Shift provides vehicle simulation components for four-wheeled vehicles in Godot 4.7 and later.",
@@ -4563,6 +4588,28 @@
           "subfolder": "addons/compositespritesheetgenerator",
           "godot_version": ">=4.6.0 <5.0.0",
           "requires_editor": true
+        }
+      }
+    },
+    "compute_shader_plus": {
+      "schema_version": 1,
+      "name": "compute_shader_plus",
+      "description": "Bind textures and buffers to compute shaders and dispatch workgroups with ComputeHelper. Requires a RenderingDevice. Async reads need Godot 4.4+. Asset Library version, pinned without a matching release tag.",
+      "latest": "1.0.3",
+      "license": "MIT",
+      "homepage": "https://github.com/devpoodle/compute-shader-plus",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2587,
+        "asset_url": "https://godotengine.org/asset-library/asset/2587"
+      },
+      "versions": {
+        "1.0.3": {
+          "download_url": "https://codeload.github.com/devpoodle/compute-shader-plus/zip/be520bafd13553b2c7efdeaa8b497b939ed76af1",
+          "archive_sha256": "b6efdf1a3733fc200317262072dba28e7477ae2f6f36805678ab8b1ca47027de",
+          "strip_single_root": true,
+          "subfolder": "addons/compute_shader_plus",
+          "godot_version": ">=4.2.0 <5.0.0"
         }
       }
     },
@@ -9718,6 +9765,28 @@
           "archive_sha256": "046a7d00679653a78794a4e7a392b72fc16a8aed93095c6e9180f5513cfb13b2",
           "strip_single_root": true,
           "subfolder": "addons/shape_sdf",
+          "godot_version": ">=4.2.0 <5.0.0"
+        }
+      }
+    },
+    "shape_texture_2d": {
+      "schema_version": 1,
+      "name": "shape_texture_2d",
+      "description": "Generate Texture2D resources from polygons, stars, ellipses, rounded boxes or capsules with gradient fills and strokes. Asset Library version 1.0, pinned without a matching release tag.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/axu-ap/shapetexture2d",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2917,
+        "asset_url": "https://godotengine.org/asset-library/asset/2917"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/axu-ap/shapetexture2d/zip/97bacc8eb991c192e09668edc4e9240470faab4b",
+          "archive_sha256": "d9c9c5ee7a812677e61b8e26b0e7afb76d290e1ba48478e44c34770dd9f629e4",
+          "strip_single_root": true,
+          "subfolder": "addons/shape_texture_2d",
           "godot_version": ">=4.2.0 <5.0.0"
         }
       }
