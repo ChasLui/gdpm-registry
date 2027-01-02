@@ -1,7 +1,7 @@
 {
   "index_version": 1,
   "name": "gdpm-registry",
-  "generated_at": "2027-01-02T05:47:26Z",
+  "generated_at": "2027-01-02T06:12:01Z",
   "layout": "inline",
   "packages": {
     "2d_shapes": {
@@ -1462,6 +1462,18 @@
         "2d",
         "pathfinding",
         "tilemap"
+      ]
+    },
+    "hide_private_properties": {
+      "latest": "1.4.0",
+      "description": "Hide exported properties starting with an underscore on child scene instances. Enable manually. The optional scan loads project resources to find existing overrides. This index targets Godot 4.6+ for the updated dialog scene.",
+      "godot_versions": ">=4.6.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "editor",
+        "inspector",
+        "scenes",
+        "productivity"
       ]
     },
     "infinite_grid": {
@@ -6602,6 +6614,32 @@
           "godot_version": ">=4.4.0 <5.0.0"
         }
       }
+    },
+    "hide_private_properties": {
+      "schema_version": 1,
+      "name": "hide_private_properties",
+      "description": "Hide exported properties starting with an underscore on child scene instances. Enable manually. The optional scan loads project resources to find existing overrides. This index targets Godot 4.6+ for the updated dialog scene.",
+      "latest": "1.4.0",
+      "license": "MIT",
+      "homepage": "https://github.com/kenyoni-software/godot-addons",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "hide-private-properties",
+        "publisher": "kenyoni",
+        "release_id": 979,
+        "store_url": "https://store.godotengine.org/asset/kenyoni/hide-private-properties/"
+      },
+      "versions": {
+        "1.4.0": {
+          "download_url": "https://github.com/kenyoni-software/godot-addons/releases/download/hide_private_properties-1.4.0/hide_private_properties-1_4_0.zip",
+          "archive_sha256": "c4ca720c9a5534b232fe146a400828e8a9cb64065c486ff81a3d64831dd969eb",
+          "strip_single_root": false,
+          "subfolder": "addons/hide_private_properties",
+          "godot_version": ">=4.6.0 <5.0.0",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/kenyoni/hide-private-properties/"
     },
     "infinite_grid": {
       "schema_version": 1,
