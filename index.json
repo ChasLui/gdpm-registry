@@ -1,7 +1,7 @@
 {
   "index_version": 1,
   "name": "gdpm-registry",
-  "generated_at": "2027-01-02T03:36:14Z",
+  "generated_at": "2027-01-02T03:56:04Z",
   "layout": "inline",
   "packages": {
     "2d_shapes": {
@@ -1863,6 +1863,18 @@
         "input"
       ]
     },
+    "movie_maker_timestamp": {
+      "latest": "1.0.0",
+      "description": "Append a timestamp to Godot Movie Maker recordings. While enabled, the plugin updates the movie output path every second. Configure the base path in Movie File Without Timestamp.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "recording",
+        "video",
+        "workflow"
+      ]
+    },
     "mqtt": {
       "latest": "1.4.0",
       "description": "MQTT Client implements MQTT 3.1.1 publish and subscribe over TCP or WebSocket in GDScript.",
@@ -3355,6 +3367,18 @@
         "3d",
         "editor",
         "level-design"
+      ]
+    },
+    "worstconcept-spawnpool": {
+      "latest": "1.0.2",
+      "description": "Pool and reuse PackedScene instances through the WCSpawnPool autoload. New instances are created on a worker thread. Use thread-compatible scenes and reset state before reuse.",
+      "godot_versions": ">=4.5.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "pooling",
+        "performance",
+        "spawning"
       ]
     },
     "xr_debug_console": {
@@ -7301,6 +7325,29 @@
         }
       }
     },
+    "movie_maker_timestamp": {
+      "schema_version": 1,
+      "name": "movie_maker_timestamp",
+      "description": "Append a timestamp to Godot Movie Maker recordings. While enabled, the plugin updates the movie output path every second. Configure the base path in Movie File Without Timestamp.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://gitlab.com/timkrief/movie_maker_timestamp",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2878,
+        "asset_url": "https://godotengine.org/asset-library/asset/2878"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://gitlab.com/timkrief/movie_maker_timestamp/-/archive/c3db8e94b90c04104c811c34ba34d1951b3acd58.zip",
+          "archive_sha256": "9e650efd0f9522cf4f35ea281e779dc95c969a8188722b243c26ece09dc6df49",
+          "strip_single_root": true,
+          "subfolder": "addons/movie_maker_timestamp",
+          "godot_version": ">=4.2.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
+    },
     "mqtt": {
       "schema_version": 1,
       "name": "mqtt",
@@ -10462,6 +10509,29 @@
         }
       },
       "store_url": "https://store.godotengine.org/asset/alsahly/world-brush/"
+    },
+    "worstconcept-spawnpool": {
+      "schema_version": 1,
+      "name": "worstconcept-spawnpool",
+      "description": "Pool and reuse PackedScene instances through the WCSpawnPool autoload. New instances are created on a worker thread. Use thread-compatible scenes and reset state before reuse.",
+      "latest": "1.0.2",
+      "license": "MIT",
+      "homepage": "https://gitlab.com/worstconcept/wcspawnpool",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3050,
+        "asset_url": "https://godotengine.org/asset-library/asset/3050"
+      },
+      "versions": {
+        "1.0.2": {
+          "download_url": "https://gitlab.com/worstconcept/wcspawnpool/-/archive/5e1de9fa478cc0c21f4e1d4f5ab8c3c7ee28d503.zip",
+          "archive_sha256": "c25e6cdcf5a5b3fe447dff653cb7cb7ed8d538aa28c86a0834b29567566bb353",
+          "strip_single_root": true,
+          "subfolder": "addons/worstconcept-spawnpool",
+          "godot_version": ">=4.5.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
     },
     "xr_debug_console": {
       "schema_version": 1,
