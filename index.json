@@ -1,7 +1,7 @@
 {
   "index_version": 1,
   "name": "gdpm-registry",
-  "generated_at": "2027-01-02T06:12:01Z",
+  "generated_at": "2027-01-02T06:26:10Z",
   "layout": "inline",
   "packages": {
     "2d_shapes": {
@@ -2543,6 +2543,19 @@
         "editor",
         "resources",
         "export"
+      ]
+    },
+    "retro_arcade_car": {
+      "latest": "1.0.0",
+      "description": "ArcadeCar is a CharacterBody3D controller for flat tracks with reversible steering, wall rebounds and knockback signals. Supply a collision shape when disabling the built-in box body.",
+      "godot_versions": ">=4.6.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "3d",
+        "vehicle",
+        "controller",
+        "physics"
       ]
     },
     "reusable-ui-components": {
@@ -8899,6 +8912,28 @@
         }
       },
       "store_url": "https://store.godotengine.org/asset/allenwp/resource-remaps/"
+    },
+    "retro_arcade_car": {
+      "schema_version": 1,
+      "name": "retro_arcade_car",
+      "description": "ArcadeCar is a CharacterBody3D controller for flat tracks with reversible steering, wall rebounds and knockback signals. Supply a collision shape when disabling the built-in box body.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/cs5475/retro-arcade-car",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5649,
+        "asset_url": "https://godotengine.org/asset-library/asset/5649"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/cs5475/retro-arcade-car/zip/720276aa7fab87844bebef324608d60cb36bd9a5",
+          "archive_sha256": "234aee41067c9ddaed50031245523d2e18dd58f83e984283bb16c327537dcc0d",
+          "strip_single_root": true,
+          "subfolder": "addons/retro_arcade_car",
+          "godot_version": ">=4.6.0 <5.0.0"
+        }
+      }
     },
     "reusable-ui-components": {
       "schema_version": 1,
