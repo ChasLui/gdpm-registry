@@ -1,7 +1,7 @@
 {
   "index_version": 1,
   "name": "gdpm-registry",
-  "generated_at": "2027-01-02T10:31:32Z",
+  "generated_at": "2027-01-02T11:07:09Z",
   "layout": "inline",
   "packages": {
     "2d_shapes": {
@@ -687,6 +687,18 @@
         "testing"
       ]
     },
+    "destructible-polygon-2d": {
+      "latest": "1.0.0",
+      "description": "Cut polygonal terrain with a polygon mask and return the removed area. Use only Polygon2D children. Optional static collisions use layer 1. Version from the Godot Asset Library.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "2d",
+        "geometry",
+        "terrain"
+      ]
+    },
     "dev-console": {
       "latest": "1.3.0",
       "description": "DevConsole provides an in-game command console with custom commands and configurable presentation.",
@@ -895,6 +907,18 @@
         "3d",
         "physics",
         "joints"
+      ]
+    },
+    "ez_rng": {
+      "latest": "1.0.0",
+      "description": "Generate arrays of random integers, snapped floats, Gaussian samples or weighted indices. Enabling the plugin adds the EZRNG autoload. Version from the Godot Asset Library.",
+      "godot_versions": ">=4.3.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "library",
+        "random",
+        "sampling"
       ]
     },
     "ez_tiles": {
@@ -2292,6 +2316,18 @@
         "mesh"
       ]
     },
+    "pixel-perfect-smoother": {
+      "latest": "1.0.0",
+      "description": "Smooth Camera2D tracking with an independent floating-point position and optional pixel snapping. Replaces built-in position smoothing. Version from the Godot Asset Library.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "2d",
+        "camera",
+        "pixel-art"
+      ]
+    },
     "pixel_art_renderer": {
       "latest": "0.1.0",
       "description": "Pixel Art Renderer renders Godot scenes as pixel art using a control node and presets.",
@@ -2605,6 +2641,17 @@
         "library",
         "vfx",
         "particles"
+      ]
+    },
+    "region-viewer": {
+      "latest": "1.0.0",
+      "description": "List #region markers in a dock and jump to their lines in the active script. Requires an editor backed by CodeEdit. Version from the Godot Asset Library.",
+      "godot_versions": ">=4.1.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "navigation",
+        "gdscript"
       ]
     },
     "remember_window_placement": {
@@ -3331,6 +3378,18 @@
         "leaderboards"
       ],
       "bridge_source": "asset_store"
+    },
+    "texture-circle": {
+      "latest": "1.0.0",
+      "description": "Draw textured circles and arcs with separate fill and outline textures and optional static collision. Supply a texture and a positive radius. Version from the Godot Asset Library.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "2d",
+        "drawing",
+        "geometry"
+      ]
     },
     "tile-run-instances": {
       "latest": "1.0.1",
@@ -5182,6 +5241,28 @@
         }
       }
     },
+    "destructible-polygon-2d": {
+      "schema_version": 1,
+      "name": "destructible-polygon-2d",
+      "description": "Cut polygonal terrain with a polygon mask and return the removed area. Use only Polygon2D children. Optional static collisions use layer 1. Version from the Godot Asset Library.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/julian-vos/asset-library-destructiblepolygon2d-4",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2823,
+        "asset_url": "https://godotengine.org/asset-library/asset/2823"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/julian-vos/asset-library-destructiblepolygon2d-4/zip/807e49eec27247c0c0e6ba2a0d285a97d71b94fc",
+          "archive_sha256": "fbb8cbdfeb405dc6d32fae7639e1f492bcec576a66c9e11b4c5215e1467bb28d",
+          "strip_single_root": true,
+          "subfolder": "",
+          "godot_version": ">=4.0.0 <5.0.0"
+        }
+      }
+    },
     "dev-console": {
       "schema_version": 1,
       "name": "dev-console",
@@ -5621,6 +5702,29 @@
           "strip_single_root": true,
           "subfolder": "addons/enhancedhingejoint3d",
           "godot_version": ">=4.5.0 <5.0.0"
+        }
+      }
+    },
+    "ez_rng": {
+      "schema_version": 1,
+      "name": "ez_rng",
+      "description": "Generate arrays of random integers, snapped floats, Gaussian samples or weighted indices. Enabling the plugin adds the EZRNG autoload. Version from the Godot Asset Library.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/aaron-tundrapeaksstudios/ez-rng",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 3549,
+        "asset_url": "https://godotengine.org/asset-library/asset/3549"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/aaron-tundrapeaksstudios/ez-rng/zip/9eb72ee799ec17113242867f9046c185f38274a1",
+          "archive_sha256": "0ddccdabe21d43d808b35e02a41733967baaf1246938fc18ca047795ce72eab8",
+          "strip_single_root": true,
+          "subfolder": "",
+          "godot_version": ">=4.3.0 <5.0.0",
+          "requires_editor": true
         }
       }
     },
@@ -8526,6 +8630,28 @@
         }
       }
     },
+    "pixel-perfect-smoother": {
+      "schema_version": 1,
+      "name": "pixel-perfect-smoother",
+      "description": "Smooth Camera2D tracking with an independent floating-point position and optional pixel snapping. Replaces built-in position smoothing. Version from the Godot Asset Library.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/nullstate-assets/pixelperfectsmoother",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4846,
+        "asset_url": "https://godotengine.org/asset-library/asset/4846"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/nullstate-assets/pixelperfectsmoother/zip/3f175645ca49fffeeae94e1313a2a15bbefe2f4e",
+          "archive_sha256": "030382bce9d9984e4ad4bfc58bba51ac3e641ac540ce4fdda4d5dfb0c12071d2",
+          "strip_single_root": true,
+          "subfolder": "",
+          "godot_version": ">=4.0.0 <5.0.0"
+        }
+      }
+    },
     "pixel_art_renderer": {
       "schema_version": 1,
       "name": "pixel_art_renderer",
@@ -9188,6 +9314,29 @@
           "strip_single_root": true,
           "subfolder": "addons/reeboo_vfx",
           "godot_version": ">=4.4.0 <5.0.0"
+        }
+      }
+    },
+    "region-viewer": {
+      "schema_version": 1,
+      "name": "region-viewer",
+      "description": "List #region markers in a dock and jump to their lines in the active script. Requires an editor backed by CodeEdit. Version from the Godot Asset Library.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/joymaxima/region-viewer",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5095,
+        "asset_url": "https://godotengine.org/asset-library/asset/5095"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/joymaxima/region-viewer/zip/f571faa7caf951a2fdd798dfedc583d75944abd8",
+          "archive_sha256": "1e66d6f89a0fd95cced70d73b138cc7b4dc67618ac51ffe50522861dea9d719c",
+          "strip_single_root": true,
+          "subfolder": "",
+          "godot_version": ">=4.1.0 <5.0.0",
+          "requires_editor": true
         }
       }
     },
@@ -10713,6 +10862,28 @@
           "strip_single_root": true,
           "subfolder": "addons/talo",
           "godot_version": ">=4.7.0 <5.0.0"
+        }
+      }
+    },
+    "texture-circle": {
+      "schema_version": 1,
+      "name": "texture-circle",
+      "description": "Draw textured circles and arcs with separate fill and outline textures and optional static collision. Supply a texture and a positive radius. Version from the Godot Asset Library.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/julian-vos/asset-library-texturecircle-4",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2827,
+        "asset_url": "https://godotengine.org/asset-library/asset/2827"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/julian-vos/asset-library-texturecircle-4/zip/65df872e8dc3754f372323c734a15d2d4dd8402f",
+          "archive_sha256": "af059e735c32f2e92abe5942809d0be7517fcc83db21434e255d69f0dd221cc0",
+          "strip_single_root": true,
+          "subfolder": "",
+          "godot_version": ">=4.0.0 <5.0.0"
         }
       }
     },
