@@ -1,7 +1,7 @@
 {
   "index_version": 1,
   "name": "gdpm-registry",
-  "generated_at": "2027-01-02T04:48:59Z",
+  "generated_at": "2027-01-02T05:12:55Z",
   "layout": "inline",
   "packages": {
     "2d_shapes": {
@@ -228,6 +228,18 @@
         "gameplay",
         "character",
         "controller"
+      ]
+    },
+    "bbcode_editor": {
+      "latest": "0.3.1",
+      "description": "Edit and preview RichTextLabel markup in the Inspector or open the BBCode editor from the command palette. Bundled icons include an Apache-2.0 license.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "editor",
+        "ui",
+        "text",
+        "bbcode"
       ]
     },
     "beehave": {
@@ -936,6 +948,18 @@
         "editor",
         "3d",
         "navigation"
+      ]
+    },
+    "folder_import_rules": {
+      "latest": "1.0.0",
+      "description": "Preview and apply folder rules to image import settings. Applying rewrites .import files and reimports assets. Undo covers one apply in the current session.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "editor",
+        "workflow",
+        "textures",
+        "import"
       ]
     },
     "font_auto_size_labels": {
@@ -3022,6 +3046,18 @@
         "effects"
       ]
     },
+    "surface_snap": {
+      "latest": "1.0.1",
+      "description": "Alt-drag a single Node3D onto a collision surface, align its Y axis to the normal and undo the placement. Contact uses the bounding box.",
+      "godot_versions": ">=4.7.1 <5.0.0",
+      "bridge_source": "asset_store",
+      "tags": [
+        "editor",
+        "3d",
+        "placement",
+        "snapping"
+      ]
+    },
     "swap_back_array": {
       "latest": "2.0.0",
       "description": "Remove unordered array elements by replacing them with the last element, with optional node lookup.",
@@ -3925,6 +3961,32 @@
           "godot_version": ">=4.0.0 <5.0.0"
         }
       }
+    },
+    "bbcode_editor": {
+      "schema_version": 1,
+      "name": "bbcode_editor",
+      "description": "Edit and preview RichTextLabel markup in the Inspector or open the BBCode editor from the command palette. Bundled icons include an Apache-2.0 license.",
+      "latest": "0.3.1",
+      "license": "MIT",
+      "homepage": "https://github.com/moldyhouse/godot_bbcode_editor",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "bbcode-editor",
+        "publisher": "fellow-roach",
+        "release_id": 5461,
+        "store_url": "https://store.godotengine.org/asset/fellow-roach/bbcode-editor/"
+      },
+      "versions": {
+        "0.3.1": {
+          "download_url": "https://codeload.github.com/moldyhouse/godot_bbcode_editor/zip/07a5ae8d11877df15bdfcddbe6560f70c5aaf058",
+          "archive_sha256": "d2a14043c35793f6eda88723f427dbcf3a969c225abd970dc4eb8f444d85f75a",
+          "strip_single_root": true,
+          "subfolder": "addons/bbcode_editor",
+          "godot_version": ">=4.2.0 <5.0.0",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/fellow-roach/bbcode-editor/"
     },
     "beehave": {
       "name": "beehave",
@@ -5424,6 +5486,32 @@
           "requires_editor": true
         }
       }
+    },
+    "folder_import_rules": {
+      "schema_version": 1,
+      "name": "folder_import_rules",
+      "description": "Preview and apply folder rules to image import settings. Applying rewrites .import files and reimports assets. Undo covers one apply in the current session.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/ilpescaqb/folder-import-rules",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "folder-import-rules",
+        "publisher": "quattro-byte",
+        "release_id": 4936,
+        "store_url": "https://store.godotengine.org/asset/quattro-byte/folder-import-rules/"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/ilpescaqb/folder-import-rules/zip/79307c0d12c25c12f74024f35ee1683a6fb3e396",
+          "archive_sha256": "33837f51bab4e5966217c609bf8586a90091c91989d4e095251656aae5bf4bbd",
+          "strip_single_root": true,
+          "subfolder": "addons/folder_import_rules",
+          "godot_version": ">=4.2.0 <5.0.0",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/quattro-byte/folder-import-rules/"
     },
     "font_auto_size_labels": {
       "schema_version": 1,
@@ -9818,6 +9906,32 @@
           "godot_version": ">=4.3.0 <5.0.0"
         }
       }
+    },
+    "surface_snap": {
+      "schema_version": 1,
+      "name": "surface_snap",
+      "description": "Alt-drag a single Node3D onto a collision surface, align its Y axis to the normal and undo the placement. Contact uses the bounding box.",
+      "latest": "1.0.1",
+      "license": "MIT",
+      "homepage": "https://github.com/adrm00/godot-surface-snap",
+      "bridge": {
+        "type": "asset_store",
+        "slug": "surface-snap",
+        "publisher": "adrm00",
+        "release_id": 5189,
+        "store_url": "https://store.godotengine.org/asset/adrm00/surface-snap/"
+      },
+      "versions": {
+        "1.0.1": {
+          "download_url": "https://codeload.github.com/adrm00/godot-surface-snap/zip/97f0a7c72bacc5d84f2128febac11e5fa545650c",
+          "archive_sha256": "22faf501e46a8fea66090739986aebdd35893df2948d2adb950ad519b87e1a76",
+          "strip_single_root": true,
+          "subfolder": "addons/surface_snap",
+          "godot_version": ">=4.7.1 <5.0.0",
+          "requires_editor": true
+        }
+      },
+      "store_url": "https://store.godotengine.org/asset/adrm00/surface-snap/"
     },
     "swap_back_array": {
       "schema_version": 1,
