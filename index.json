@@ -1,7 +1,7 @@
 {
   "index_version": 1,
   "name": "gdpm-registry",
-  "generated_at": "2027-01-02T07:00:32Z",
+  "generated_at": "2027-01-02T08:29:01Z",
   "layout": "inline",
   "packages": {
     "2d_shapes": {
@@ -317,6 +317,18 @@
         "library",
         "ui",
         "audio"
+      ]
+    },
+    "calendar_library": {
+      "latest": "1.21.0",
+      "description": "Generate calendar data and format dates with configurable week starts and localized labels. Asset Library version 1.21, pinned to the listed commit without a matching release tag.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "calendar",
+        "dates",
+        "localization"
       ]
     },
     "card-framework": {
@@ -951,6 +963,18 @@
         "buoyancy"
       ]
     },
+    "focus_notes": {
+      "latest": "1.0.0",
+      "description": "Record menu focus changes and navigation keys locally as JSON in debug builds. Remove before shipping. Asset Library version, pinned without a matching release tag.",
+      "godot_versions": ">=4.7.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "debugging",
+        "accessibility",
+        "ui"
+      ]
+    },
     "focus_selection": {
       "latest": "1.0.0",
       "description": "Focus the 3D viewport on the selected node using a toolbar button.",
@@ -1474,6 +1498,18 @@
         "inspector",
         "scenes",
         "productivity"
+      ]
+    },
+    "idle_number_kit_lite": {
+      "latest": "1.0.1",
+      "description": "Represent large idle-game values with a floating-point mantissa and integer exponent. Includes short and scientific formatting. Asset Library version, pinned without a matching release tag.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "math",
+        "idle",
+        "formatting"
       ]
     },
     "infinite_grid": {
@@ -4251,6 +4287,28 @@
         }
       }
     },
+    "calendar_library": {
+      "schema_version": 1,
+      "name": "calendar_library",
+      "description": "Generate calendar data and format dates with configurable week starts and localized labels. Asset Library version 1.21, pinned to the listed commit without a matching release tag.",
+      "latest": "1.21.0",
+      "license": "MIT",
+      "homepage": "https://github.com/peterhoglund/calendar-library",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2501,
+        "asset_url": "https://godotengine.org/asset-library/asset/2501"
+      },
+      "versions": {
+        "1.21.0": {
+          "download_url": "https://codeload.github.com/peterhoglund/calendar-library/zip/dacf9e5111be9ec74158a157327a5c762c7ffc17",
+          "archive_sha256": "1decf1bb2b2ba198f45486e9154e6d38e8cc75e3e8e9ad89c62ce340b65fa3e2",
+          "strip_single_root": true,
+          "subfolder": "addons/calendar_library",
+          "godot_version": ">=4.4.0 <5.0.0"
+        }
+      }
+    },
     "card-framework": {
       "schema_version": 1,
       "name": "card-framework",
@@ -5584,6 +5642,28 @@
         }
       }
     },
+    "focus_notes": {
+      "schema_version": 1,
+      "name": "focus_notes",
+      "description": "Record menu focus changes and navigation keys locally as JSON in debug builds. Remove before shipping. Asset Library version, pinned without a matching release tag.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/leontran89/godot-focus-notes",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5684,
+        "asset_url": "https://godotengine.org/asset-library/asset/5684"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/leontran89/godot-focus-notes/zip/ab4e2b444d35ea38f345fefe13e9d3a9f6702ee0",
+          "archive_sha256": "9fe70b1ef91f638c2c5c29d2305a79d4bc6d6fcffec03aa963dea76b610c938e",
+          "strip_single_root": true,
+          "subfolder": "addons/focus_notes",
+          "godot_version": ">=4.7.0 <5.0.0"
+        }
+      }
+    },
     "focus_selection": {
       "schema_version": 1,
       "name": "focus_selection",
@@ -6678,6 +6758,28 @@
         }
       },
       "store_url": "https://store.godotengine.org/asset/kenyoni/hide-private-properties/"
+    },
+    "idle_number_kit_lite": {
+      "schema_version": 1,
+      "name": "idle_number_kit_lite",
+      "description": "Represent large idle-game values with a floating-point mantissa and integer exponent. Includes short and scientific formatting. Asset Library version, pinned without a matching release tag.",
+      "latest": "1.0.1",
+      "license": "MIT",
+      "homepage": "https://github.com/maindtim/idle-number-kit-lite",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5469,
+        "asset_url": "https://godotengine.org/asset-library/asset/5469"
+      },
+      "versions": {
+        "1.0.1": {
+          "download_url": "https://codeload.github.com/maindtim/idle-number-kit-lite/zip/3e1bb3806ac29b09bcbf1740c058ac130c3f86a2",
+          "archive_sha256": "3b493eacafa4008da0a661f0d3b6693ce1070f0e777af217cadc05c9b8f2e27e",
+          "strip_single_root": true,
+          "subfolder": "addons/idle_number_kit_lite",
+          "godot_version": ">=4.0.0 <5.0.0"
+        }
+      }
     },
     "infinite_grid": {
       "schema_version": 1,
