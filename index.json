@@ -1,7 +1,7 @@
 {
   "index_version": 1,
   "name": "gdpm-registry",
-  "generated_at": "2027-01-02T05:31:04Z",
+  "generated_at": "2027-01-02T05:47:26Z",
   "layout": "inline",
   "packages": {
     "2d_shapes": {
@@ -584,6 +584,18 @@
         "3d",
         "physics",
         "gravity"
+      ]
+    },
+    "custom_theme_overrides": {
+      "latest": "1.2.0",
+      "description": "Expose custom theme overrides on a Control through CustomThemeOverrides and _get_property_list(). Do not export these fields or rely on accessors in the editor.",
+      "godot_versions": ">=4.2.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "ui",
+        "theme",
+        "controls"
       ]
     },
     "customizable-crosshair-lite": {
@@ -1889,6 +1901,18 @@
         "editor",
         "3d",
         "importer"
+      ]
+    },
+    "mobile_keyboard_disabler": {
+      "latest": "1.2.0",
+      "description": "Toggle the Android virtual keyboard for editor text fields from the toolbar. Enable the plugin manually. The toggle resets on restart and unloading enables affected fields.",
+      "godot_versions": ">=4.5.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "editor",
+        "android",
+        "keyboard",
+        "productivity"
       ]
     },
     "modular-settings-menu": {
@@ -4746,6 +4770,28 @@
         }
       }
     },
+    "custom_theme_overrides": {
+      "schema_version": 1,
+      "name": "custom_theme_overrides",
+      "description": "Expose custom theme overrides on a Control through CustomThemeOverrides and _get_property_list(). Do not export these fields or rely on accessors in the editor.",
+      "latest": "1.2.0",
+      "license": "MIT",
+      "homepage": "https://github.com/kenyoni-software/godot-addons",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 2091,
+        "asset_url": "https://godotengine.org/asset-library/asset/2091"
+      },
+      "versions": {
+        "1.2.0": {
+          "download_url": "https://github.com/kenyoni-software/godot-addons/releases/download/custom_theme_overrides-1.2.0/custom_theme_overrides-1_2_0.zip",
+          "archive_sha256": "01d9a4a92a4b04561084899fefd746a3979c1dfaab5af6cef080fda7123cea84",
+          "strip_single_root": false,
+          "subfolder": "addons/custom_theme_overrides",
+          "godot_version": ">=4.2.0 <5.0.0"
+        }
+      }
+    },
     "customizable-crosshair-lite": {
       "schema_version": 1,
       "name": "customizable-crosshair-lite",
@@ -7488,6 +7534,29 @@
         }
       },
       "store_url": "https://store.godotengine.org/asset/wakedk/mesh-to-scene/"
+    },
+    "mobile_keyboard_disabler": {
+      "schema_version": 1,
+      "name": "mobile_keyboard_disabler",
+      "description": "Toggle the Android virtual keyboard for editor text fields from the toolbar. Enable the plugin manually. The toggle resets on restart and unloading enables affected fields.",
+      "latest": "1.2.0",
+      "license": "MIT",
+      "homepage": "https://github.com/Repechul/Godot-Mobile-Keyboard-Disabler",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5415,
+        "asset_url": "https://godotengine.org/asset-library/asset/5415"
+      },
+      "versions": {
+        "1.2.0": {
+          "download_url": "https://codeload.github.com/repechul/godot-mobile-keyboard-disabler/zip/825c6f1dd652dab8af1ae7a7d973fd7025782769",
+          "archive_sha256": "996b48de924210c8d94c4402d784264504e8ee2fe0b665906af512d36f395114",
+          "strip_single_root": true,
+          "subfolder": "addons/mobile_keyboard_disabler",
+          "godot_version": ">=4.5.0 <5.0.0",
+          "requires_editor": true
+        }
+      }
     },
     "modular-settings-menu": {
       "schema_version": 1,
