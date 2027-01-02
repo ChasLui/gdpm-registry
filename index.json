@@ -1,7 +1,7 @@
 {
   "index_version": 1,
   "name": "gdpm-registry",
-  "generated_at": "2027-01-02T04:31:25Z",
+  "generated_at": "2027-01-02T04:48:59Z",
   "layout": "inline",
   "packages": {
     "2d_shapes": {
@@ -1582,6 +1582,18 @@
         "layers"
       ]
     },
+    "lazily": {
+      "latest": "0.2.0",
+      "description": "Build reactive state graphs with sources, computed values, scoped effects and batched updates in pure GDScript. Durable client callbacks are supplied by the host.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "reactive",
+        "state-management",
+        "gdscript"
+      ]
+    },
     "lazy_list_box": {
       "latest": "3.2.0",
       "description": "LazyListBox displays large scrollable lists by reusing visible item controls.",
@@ -1665,6 +1677,18 @@
         "3d",
         "terrain",
         "procedural"
+      ]
+    },
+    "local_time": {
+      "latest": "1.0.0",
+      "description": "Convert between UTC and fixed-offset local time, add time intervals and format calendar fields. Daylight saving time is not supported.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "time",
+        "datetime",
+        "formatting"
       ]
     },
     "location_graph_editor": {
@@ -6743,6 +6767,28 @@
         }
       }
     },
+    "lazily": {
+      "schema_version": 1,
+      "name": "lazily",
+      "description": "Build reactive state graphs with sources, computed values, scoped effects and batched updates in pure GDScript. Durable client callbacks are supplied by the host.",
+      "latest": "0.2.0",
+      "license": "Apache-2.0",
+      "homepage": "https://github.com/lazily-hub/lazily-gd",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 5500,
+        "asset_url": "https://godotengine.org/asset-library/asset/5500"
+      },
+      "versions": {
+        "0.2.0": {
+          "download_url": "https://codeload.github.com/lazily-hub/lazily-gd/zip/0be4094cea9bc7ef0792a35b7773a7be3c7ddfa9",
+          "archive_sha256": "ecad05c7f1fe676f274aed0322835e81f0e0d4a703b37a0c4f916d71f34aaae6",
+          "strip_single_root": true,
+          "subfolder": "addons/lazily",
+          "godot_version": ">=4.4.0 <5.0.0"
+        }
+      }
+    },
     "lazy_list_box": {
       "schema_version": 1,
       "name": "lazy_list_box",
@@ -6924,6 +6970,28 @@
           "strip_single_root": true,
           "subfolder": "addons/lite_terrain",
           "godot_version": ">=4.6.0 <5.0.0"
+        }
+      }
+    },
+    "local_time": {
+      "schema_version": 1,
+      "name": "local_time",
+      "description": "Convert between UTC and fixed-offset local time, add time intervals and format calendar fields. Daylight saving time is not supported.",
+      "latest": "1.0.0",
+      "license": "CC0-1.0",
+      "homepage": "https://github.com/nekofleet/local-time",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 1901,
+        "asset_url": "https://godotengine.org/asset-library/asset/1901"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/nekofleet/local-time/zip/fc390f5a539003d21714d524610b8582efba678c",
+          "archive_sha256": "093270b124ed151477313ebbb31b5c7b0946c2213946999f4b582970a96c9767",
+          "strip_single_root": true,
+          "subfolder": "addons/local_time",
+          "godot_version": ">=4.0.0 <5.0.0"
         }
       }
     },
