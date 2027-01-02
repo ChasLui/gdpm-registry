@@ -1,7 +1,7 @@
 {
   "index_version": 1,
   "name": "gdpm-registry",
-  "generated_at": "2027-01-02T10:11:35Z",
+  "generated_at": "2027-01-02T10:31:32Z",
   "layout": "inline",
   "packages": {
     "2d_shapes": {
@@ -1033,6 +1033,18 @@
         "localization"
       ]
     },
+    "free-look-camera": {
+      "latest": "1.2.0",
+      "description": "Fly the current Camera3D with physical WASD and Q/E keys, right-click mouse capture, wheel speed control and Shift boost. Version from the Godot Asset Library.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "3d",
+        "camera",
+        "debugging"
+      ]
+    },
     "func_godot": {
       "latest": "2025.12.0",
       "description": "FuncGodot turns Quake MAP levels and entity definitions into Godot scenes.",
@@ -1548,6 +1560,17 @@
         "grid"
       ]
     },
+    "input-handler": {
+      "latest": "1.1.0",
+      "description": "Dispatch Input Map actions to InputSubhandler child nodes in scene order. Supports press, release and echo triggers. Typed dictionaries require Godot 4.4 or later.",
+      "godot_versions": ">=4.4.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "input",
+        "events"
+      ]
+    },
     "input_controller": {
       "latest": "1.0.2",
       "description": "Input Controller distinguishes taps, double taps, presses and holds for input actions.",
@@ -1677,6 +1700,17 @@
         "planning"
       ],
       "bridge_source": "assetlib"
+    },
+    "layer-string-helper": {
+      "latest": "1.0.0",
+      "description": "Convert an ordered list of collision layer names into bitmasks. Configure names to match project settings before applying masks to a target node. Version from the Godot Asset Library.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "physics",
+        "collision"
+      ]
     },
     "layer_namer": {
       "latest": "1.0.0",
@@ -2975,6 +3009,17 @@
         "editor",
         "testing",
         "release"
+      ]
+    },
+    "signal-graph-visualizer": {
+      "latest": "1.0.0",
+      "description": "Inspect live signal connections between nodes in a runtime Window. Select a scan root and refresh after connections change. Version from the Godot Asset Library.",
+      "godot_versions": ">=4.0.0 <5.0.0",
+      "bridge_source": "assetlib",
+      "tags": [
+        "library",
+        "debugging",
+        "signals"
       ]
     },
     "signal_extensions": {
@@ -5855,6 +5900,28 @@
         }
       }
     },
+    "free-look-camera": {
+      "schema_version": 1,
+      "name": "free-look-camera",
+      "description": "Fly the current Camera3D with physical WASD and Q/E keys, right-click mouse capture, wheel speed control and Shift boost. Version from the Godot Asset Library.",
+      "latest": "1.2.0",
+      "license": "MIT",
+      "homepage": "https://github.com/marcphi/godot-free-look-camera",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 1317,
+        "asset_url": "https://godotengine.org/asset-library/asset/1317"
+      },
+      "versions": {
+        "1.2.0": {
+          "download_url": "https://codeload.github.com/marcphi/godot-free-look-camera/zip/132062011edfce9399a489756064cfea880dad4c",
+          "archive_sha256": "f6ce25fe3ad4a9eacec31033bd5b1d69323c6a31f5672e2350844839014712ac",
+          "strip_single_root": true,
+          "subfolder": "",
+          "godot_version": ">=4.0.0 <5.0.0"
+        }
+      }
+    },
     "func_godot": {
       "schema_version": 1,
       "name": "func_godot",
@@ -6925,6 +6992,28 @@
       },
       "store_url": "https://store.godotengine.org/asset/hardpixel/infinite-grid/"
     },
+    "input-handler": {
+      "schema_version": 1,
+      "name": "input-handler",
+      "description": "Dispatch Input Map actions to InputSubhandler child nodes in scene order. Supports press, release and echo triggers. Typed dictionaries require Godot 4.4 or later.",
+      "latest": "1.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/sokigit/godot-input-handler",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4726,
+        "asset_url": "https://godotengine.org/asset-library/asset/4726"
+      },
+      "versions": {
+        "1.1.0": {
+          "download_url": "https://codeload.github.com/sokigit/godot-input-handler/zip/46be1a003d2c07c31f2d93632e78dcab9a110a2b",
+          "archive_sha256": "95c131c053211de8dadf1e39dcad8d8c9c25cb70aba2bf2315eea6f9e258e4a3",
+          "strip_single_root": true,
+          "subfolder": "",
+          "godot_version": ">=4.4.0 <5.0.0"
+        }
+      }
+    },
     "input_controller": {
       "schema_version": 1,
       "name": "input_controller",
@@ -7196,6 +7285,28 @@
           "strip_single_root": true,
           "subfolder": "addons/kanban_tasks",
           "godot_version": ">=4.4.0 <5.0.0"
+        }
+      }
+    },
+    "layer-string-helper": {
+      "schema_version": 1,
+      "name": "layer-string-helper",
+      "description": "Convert an ordered list of collision layer names into bitmasks. Configure names to match project settings before applying masks to a target node. Version from the Godot Asset Library.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/nullstate-assets/layerstringhelper",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4847,
+        "asset_url": "https://godotengine.org/asset-library/asset/4847"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/nullstate-assets/layerstringhelper/zip/6d005461bca34732961b3e8135e9ebd70daf310d",
+          "archive_sha256": "00cbaecb70c2b46738bb6ab6f14c159597bc3297dd7cff6d4c3aca0dbeeee30d",
+          "strip_single_root": true,
+          "subfolder": "",
+          "godot_version": ">=4.0.0 <5.0.0"
         }
       }
     },
@@ -9930,6 +10041,28 @@
           "subfolder": "addons/shipkit_public_demo_readiness",
           "godot_version": ">=4.2.0 <5.0.0",
           "requires_editor": true
+        }
+      }
+    },
+    "signal-graph-visualizer": {
+      "schema_version": 1,
+      "name": "signal-graph-visualizer",
+      "description": "Inspect live signal connections between nodes in a runtime Window. Select a scan root and refresh after connections change. Version from the Godot Asset Library.",
+      "latest": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/nullstate-assets/signalgraphvisualizer",
+      "bridge": {
+        "type": "assetlib",
+        "asset_id": 4849,
+        "asset_url": "https://godotengine.org/asset-library/asset/4849"
+      },
+      "versions": {
+        "1.0.0": {
+          "download_url": "https://codeload.github.com/nullstate-assets/signalgraphvisualizer/zip/5c97cd18d5640f46daeda4a476bbcc926c6132b3",
+          "archive_sha256": "51914d8e3692ed00f0c31d7de5b48e8a5f14f60dc9198be91d3489ccfe2d33c4",
+          "strip_single_root": true,
+          "subfolder": "",
+          "godot_version": ">=4.0.0 <5.0.0"
         }
       }
     },
